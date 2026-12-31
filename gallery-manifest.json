@@ -1,0 +1,502 @@
+{
+  "manifestVersion": 1,
+  "updatedAt": "2026-12-31T23:56:36.655Z",
+  "baseUrl": "https://sachin-imt.github.io/mantra-darshan-art",
+  "notes": "Primary free GitHub Pages artwork library (zero app update required for new art).",
+  "images": {
+    "hanuman": [
+      {
+        "src": "deities/hanuman_upload_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/hanuman_drive_2.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/hanuman_drive_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/hanuman_2.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/hanuman_1.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "shiva": [
+      {
+        "src": "deities/shiva_drive_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/shiva_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/shiva_2.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "ganesha": [
+      {
+        "src": "deities/ganesha_1.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "krishna": [
+      {
+        "src": "deities/krishna_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/krishna_2.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "durga": [
+      {
+        "src": "deities/durga_drive_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/durga_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/durga_2.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "lakshmi": [
+      {
+        "src": "deities/lakshmi_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/lakshmi_2.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "saraswati": [
+      {
+        "src": "deities/saraswati_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saraswati.jpg"
+      }
+    ],
+    "kali": [
+      {
+        "src": "deities/kali_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kali_by_Raja_Ravi_Varma.jpg"
+      }
+    ],
+    "rama": [
+      {
+        "src": "deities/rama_1.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "vishnu": [
+      {
+        "src": "deities/vishnu_upload_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/vishnu_upload_3.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/vishnu_upload_4.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/vishnu_upload_2.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/vishnu_1.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "brahma": [
+      {
+        "src": "deities/brahma_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brahma,_dal_soffitto_del_tempio_di_huchchappaiyya_gudi,_aihole_(balgakot),_karnataka,_VII_secolo_(cropped).jpg"
+      }
+    ],
+    "kartikeya": [
+      {
+        "src": "deities/kartikeya_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Batu_Caves,_Lord_Murugan_Statue._2019-12-01_10-49-22.jpg"
+      }
+    ],
+    "narasimha": [
+      {
+        "src": "deities/narasimha_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Narasimha"
+      }
+    ],
+    "dattatreya": [
+      {
+        "src": "deities/dattatreya_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ravi_Varma-Dattatreya.jpg"
+      }
+    ],
+    "parvati": [
+      {
+        "src": "deities/parvati_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/parvati_2.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "radha": [
+      {
+        "src": "deities/radha_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radharani_10.JPG"
+      }
+    ],
+    "gayatri": [
+      {
+        "src": "deities/gayatri_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gayatri1.jpg"
+      }
+    ],
+    "lalita": [
+      {
+        "src": "deities/lalita_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lalita_sm.JPG"
+      }
+    ],
+    "annapurna": [
+      {
+        "src": "deities/annapurna_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goddess_Annapurna_1.jpeg"
+      }
+    ],
+    "bagalamukhi": [
+      {
+        "src": "deities/bagalamukhi_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagala.JPG"
+      }
+    ],
+    "kaal_bhairav": [
+      {
+        "src": "deities/kaal_bhairav_drive_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/kaal_bhairav_upload_2.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/kaal_bhairav_upload_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/kaal_bhairav_1.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "batuk_bhairav": [
+      {
+        "src": "deities/batuk_bhairav_drive_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/batuk_bhairav_upload_2.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/batuk_bhairav_upload_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/batuk_bhairav_1.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "surya": [
+      {
+        "src": "deities/surya_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/surya_2.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/surya_upload_2.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/surya_upload_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/surya_upload_3.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "chandra": [
+      {
+        "src": "deities/chandra_drive_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/chandra_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/chandra_2.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "mangala": [
+      {
+        "src": "deities/mangala_drive_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/mangala_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/mangala_2.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "budha": [
+      {
+        "src": "deities/budha_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budha_graha.JPG"
+      }
+    ],
+    "brihaspati": [
+      {
+        "src": "deities/brihaspati_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brihaspati_graha.JPG"
+      }
+    ],
+    "shukra": [
+      {
+        "src": "deities/shukra_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shukra_cropped.jpg"
+      }
+    ],
+    "shani": [
+      {
+        "src": "deities/shani_drive_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/shani_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/shani_2.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "rahu": [
+      {
+        "src": "deities/rahu_drive_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/rahu_upload_3.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/rahu_upload_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/rahu_upload_2.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/rahu_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/rahu_2.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "ketu": [
+      {
+        "src": "deities/ketu_drive_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/ketu_upload_3.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/ketu_upload_2.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/ketu_upload_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/ketu_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/ketu_2.jpg",
+        "sourceUrl": ""
+      }
+    ],
+    "avalokiteshvara": [
+      {
+        "src": "deities/avalokiteshvara_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khasarpana_Lokesvara.jpg"
+      }
+    ],
+    "green_tara": [
+      {
+        "src": "deities/green_tara_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Green_Tara.JPG"
+      }
+    ],
+    "white_tara": [
+      {
+        "src": "deities/white_tara_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Green_Tara.JPG"
+      }
+    ],
+    "medicine_buddha": [
+      {
+        "src": "deities/medicine_buddha_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Paradise_of_Bhaisajyaguru%22_Buddha_wall_mural_in_the_Met_museum.JPG"
+      }
+    ],
+    "manjushri": [
+      {
+        "src": "deities/manjushri_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manjusri_Kumara_(bodhisattva_of_wisdom),_India,_Pala_dynesty,_9th_century,_stone,_Honolulu_Academy_of_Arts.jpg"
+      }
+    ],
+    "padmasambhava": [
+      {
+        "src": "deities/padmasambhava_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guru_Rinpoche_in_mist_2.jpg"
+      }
+    ],
+    "shakyamuni": [
+      {
+        "src": "deities/shakyamuni_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg"
+      }
+    ],
+    "amitabha": [
+      {
+        "src": "deities/amitabha_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamakura_Budda_Daibutsu_front_1885.jpg"
+      }
+    ],
+    "waheguru": [
+      {
+        "src": "deities/waheguru_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg"
+      }
+    ],
+    "guru_nanak": [
+      {
+        "src": "deities/guru_nanak_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mural_painting_of_Guru_Nanak_from_Gurdwara_Baba_Atal_Rai.jpg"
+      }
+    ],
+    "guru_gobind_singh": [
+      {
+        "src": "deities/guru_gobind_singh_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Painting_of_Guru_Gobind_Singh,_found_within_the_Anandpuri_Hazuri_Bir_codex_of_the_Dasam_Granth,_ca.1690%27s%E2%80%931700%27s_(detail).jpg"
+      }
+    ],
+    "vivekananda": [
+      {
+        "src": "deities/vivekananda_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda-1893-09-signed.jpg"
+      }
+    ],
+    "yogananda": [
+      {
+        "src": "deities/yogananda_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paramahansa_Yogananda_Standard_Pose.jpg"
+      }
+    ],
+    "ramana_maharshi": [
+      {
+        "src": "deities/ramana_maharshi_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Ramana_Maharshi_-_Portrait_-_G._G_Welling_-_1948.jpg"
+      }
+    ],
+    "neem_karoli_baba": [
+      {
+        "src": "deities/neem_karoli_baba_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neemkaroli_14.jpg"
+      }
+    ],
+    "anandamayi_ma": [
+      {
+        "src": "deities/anandamayi_ma_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Anandamayi_Ma.jpg"
+      }
+    ],
+    "ramakrishna": [
+      {
+        "src": "deities/ramakrishna_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramakrishna.jpg"
+      }
+    ],
+    "sai_baba": [
+      {
+        "src": "deities/sai_baba_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirdi_Sai_Baba_3.jpg"
+      }
+    ],
+    "tulsidas": [
+      {
+        "src": "deities/tulsidas_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tulusidas_17th_century.jpg"
+      }
+    ],
+    "kabir": [
+      {
+        "src": "deities/kabir_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kabir004.jpg"
+      }
+    ],
+    "meerabai": [
+      {
+        "src": "deities/meerabai_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kangra_painting_of_Mirabai,_the_female_Bhakti_saint.jpg"
+      }
+    ],
+    "adi_shankaracharya": [
+      {
+        "src": "deities/adi_shankaracharya_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma_-_Sankaracharya.jpg"
+      }
+    ],
+    "varkari_saints": [
+      {
+        "src": "deities/varkari_saints_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tukaram_by_Raja_Ravi_Varma.jpg"
+      }
+    ],
+    "sri_m": [
+      {
+        "src": "deities/sri_m_wiki_1.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_M.jpg"
+      }
+    ]
+  }
+}
