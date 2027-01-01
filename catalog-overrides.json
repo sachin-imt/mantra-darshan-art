@@ -1,10 +1,14 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T23:15:08.897Z",
+  "updatedAt": "2027-01-01T23:41:46.779Z",
   "addedDeities": [],
   "updatedDeities": {},
   "deletedDeityIds": [],
-  "deletedImageSrcs": {},
+  "deletedImageSrcs": {
+    "rama": [
+      "rama_custom_1798846869113.jpg"
+    ]
+  },
   "primaryImageSrcs": {},
   "addedPrayers": {
     "durga": [
