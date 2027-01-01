@@ -1,0 +1,1680 @@
+{
+  "generatedAt": "2027-01-01T12:50:38.221Z",
+  "deities": [
+    {
+      "id": "hanuman",
+      "name": "Lord Hanuman",
+      "sanskritName": "श्री हनुमान",
+      "category": "hindu",
+      "primaryMantra": "Om Shri Hanumate Namaha",
+      "devanagariMantra": "ॐ श्री हनुमते नमः",
+      "images": [
+        {
+          "file": "hanuman_2.jpg",
+          "src": "./assets/deities/hanuman_2.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "hanuman_upload_1.jpg",
+          "src": "./assets/deities/hanuman_upload_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "hanuman_drive_2.jpg",
+          "src": "./assets/deities/hanuman_drive_2.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "hanuman_1.jpg",
+          "src": "./assets/deities/hanuman_1.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Chalisa",
+          "title": "Hanuman Chalisa",
+          "nativeTitle": "श्री हनुमान चालीसा"
+        },
+        {
+          "tabLabel": "Aarti",
+          "title": "Hanuman Aarti",
+          "nativeTitle": "श्री हनुमान आरती"
+        },
+        {
+          "tabLabel": "Bajrang Baan",
+          "title": "Bajrang Baan",
+          "nativeTitle": "श्री बजरंग बाण"
+        },
+        {
+          "tabLabel": "Sankat Mochan",
+          "title": "Sankat Mochan Hanumanashtak",
+          "nativeTitle": "संकट मोचन हनुमानाष्टक"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Hanuman Beej Mantra",
+          "nativeTitle": "श्री हनुमान बीज मंत्र"
+        }
+      ]
+    },
+    {
+      "id": "shiva",
+      "name": "Lord Shiva",
+      "sanskritName": "भगवान शिव",
+      "category": "hindu",
+      "primaryMantra": "Om Namah Shivaya",
+      "devanagariMantra": "ॐ नमः शिवाय",
+      "images": [
+        {
+          "file": "shiva_drive_1.jpg",
+          "src": "./assets/deities/shiva_drive_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "shiva_1.jpg",
+          "src": "./assets/deities/shiva_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "shiva_2.jpg",
+          "src": "./assets/deities/shiva_2.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Om Jai Shiv",
+          "title": "Om Jai Shiv Omkara",
+          "nativeTitle": "श्री शिव आरती (ॐ जय शिव ओंकारा)"
+        },
+        {
+          "tabLabel": "Mahamrityunjaya",
+          "title": "Maha Mrityunjaya Mantra",
+          "nativeTitle": "महामृत्युंजय महामंत्र"
+        },
+        {
+          "tabLabel": "Rudrashtakam",
+          "title": "Sri Rudrashtakam",
+          "nativeTitle": "श्री रुद्राष्टकम्"
+        },
+        {
+          "tabLabel": "Panchakshara",
+          "title": "Shiva Panchakshara Stotram",
+          "nativeTitle": "श्री शिव पंचाक्षर स्तोत्रम्"
+        },
+        {
+          "tabLabel": "Shiv Tandava",
+          "title": "Shiv Tandava Stotram",
+          "nativeTitle": "श्री शिव ताण्डव स्तोत्रम्"
+        }
+      ]
+    },
+    {
+      "id": "ganesha",
+      "name": "Lord Ganesha",
+      "sanskritName": "श्री गणेश",
+      "category": "hindu",
+      "primaryMantra": "Om Gam Ganapataye Namaha",
+      "devanagariMantra": "ॐ गं गणपतये नमः",
+      "images": [
+        {
+          "file": "ganesha_1.jpg",
+          "src": "./assets/deities/ganesha_1.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Jai Ganesh",
+          "title": "Ganesh Aarti (Jai Ganesh Deva)",
+          "nativeTitle": "श्री गणेश आरती (जय गणेश देवा)"
+        },
+        {
+          "tabLabel": "Sukh Karta",
+          "title": "Sukh Karta Dukh Harta",
+          "nativeTitle": "सुखकर्ता दुखहर्ता आरती"
+        },
+        {
+          "tabLabel": "Chalisa",
+          "title": "Ganesh Chalisa",
+          "nativeTitle": "श्री गणेश चालीसा"
+        },
+        {
+          "tabLabel": "Sankat Nashan",
+          "title": "Sankat Nashan Ganesh Stotram",
+          "nativeTitle": "संकटनाशन गणेश स्तोत्रम्"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Ganesh Beej & Vandana",
+          "nativeTitle": "गणेश बीज मंत्र एवं वन्दना"
+        }
+      ]
+    },
+    {
+      "id": "krishna",
+      "name": "Lord Krishna",
+      "sanskritName": "श्री कृष्ण",
+      "category": "hindu",
+      "primaryMantra": "Om Namo Bhagavate Vasudevaya",
+      "devanagariMantra": "ॐ नमो भगवते वासुदेवाय",
+      "images": [
+        {
+          "file": "krishna_1.jpg",
+          "src": "./assets/deities/krishna_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "krishna_2.jpg",
+          "src": "./assets/deities/krishna_2.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Kunj Bihari",
+          "title": "Aarti Kunj Bihari Ki",
+          "nativeTitle": "आरती कुंज बिहारी की"
+        },
+        {
+          "tabLabel": "Hare Krishna",
+          "title": "Hare Krishna Mahamantra",
+          "nativeTitle": "हरे कृष्ण महामंत्र"
+        },
+        {
+          "tabLabel": "Madhurashtakam",
+          "title": "Madhurashtakam",
+          "nativeTitle": "श्री मधुराष्टकम्"
+        },
+        {
+          "tabLabel": "Achyutam",
+          "title": "Achyutam Keshavam",
+          "nativeTitle": "अच्युतम केशवम्"
+        }
+      ]
+    },
+    {
+      "id": "durga",
+      "name": "Goddess Durga",
+      "sanskritName": "माँ दुर्गा",
+      "category": "hindu",
+      "primaryMantra": "Om Dum Durgayei Namaha",
+      "devanagariMantra": "ॐ दुं दुर्गायै नमः",
+      "images": [
+        {
+          "file": "durga_drive_1.jpg",
+          "src": "./assets/deities/durga_drive_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "durga_1.jpg",
+          "src": "./assets/deities/durga_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "durga_2.jpg",
+          "src": "./assets/deities/durga_2.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Jai Ambe Gauri",
+          "title": "Jai Ambe Gauri (Durga Aarti)",
+          "nativeTitle": "श्री दुर्गा आरती (जय अम्बे गौरी)"
+        },
+        {
+          "tabLabel": "Navarna",
+          "title": "Navarna Mantra",
+          "nativeTitle": "नवार्ण मंत्र"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Durga Gayatri Mantra",
+          "nativeTitle": "दुर्गा गायत्री मंत्र"
+        },
+        {
+          "tabLabel": "Ya Devi",
+          "title": "Ya Devi Sarva Bhuteshu (Devi Stuti)",
+          "nativeTitle": "या देवी सर्वभूतेषु (देवी स्तुति)"
+        }
+      ]
+    },
+    {
+      "id": "lakshmi",
+      "name": "Goddess Lakshmi",
+      "sanskritName": "माँ लक्ष्मी",
+      "category": "hindu",
+      "primaryMantra": "Om Shreem Mahalakshmiyei Namaha",
+      "devanagariMantra": "ॐ श्रीं महालक्ष्म्यै नमः",
+      "images": [
+        {
+          "file": "lakshmi_1.jpg",
+          "src": "./assets/deities/lakshmi_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "lakshmi_2.jpg",
+          "src": "./assets/deities/lakshmi_2.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Jai Lakshmi",
+          "title": "Om Jai Lakshmi Mata",
+          "nativeTitle": "ॐ जय लक्ष्मी माता"
+        },
+        {
+          "tabLabel": "Ashtakam",
+          "title": "Mahalakshmi Ashtakam",
+          "nativeTitle": "श्री महालक्ष्म्यष्टकम्"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Mahalakshmi Beej Mantra",
+          "nativeTitle": "महालक्ष्मी बीज मंत्र"
+        }
+      ]
+    },
+    {
+      "id": "saraswati",
+      "name": "Goddess Saraswati",
+      "sanskritName": "माँ सरस्वती",
+      "category": "hindu",
+      "primaryMantra": "Om Aim Saraswatyai Namaha",
+      "devanagariMantra": "ॐ ऐं सरस्वत्यै नमः",
+      "images": [
+        {
+          "file": "saraswati_wiki_1.jpg",
+          "src": "./assets/deities/saraswati_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Vandana",
+          "title": "Saraswati Vandana",
+          "nativeTitle": "सरस्वती वन्दना"
+        },
+        {
+          "tabLabel": "Aarti",
+          "title": "Jai Saraswati Mata",
+          "nativeTitle": "जय सरस्वती माता"
+        }
+      ]
+    },
+    {
+      "id": "kali",
+      "name": "Goddess Kali",
+      "sanskritName": "माँ काली",
+      "category": "hindu",
+      "primaryMantra": "Om Krim Kalikayei Namaha",
+      "devanagariMantra": "ॐ क्रीं कालिकायै नमः",
+      "images": [
+        {
+          "file": "kali_wiki_1.jpg",
+          "src": "./assets/deities/kali_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Maha Kali",
+          "title": "Goddess Kali · Maha Kali",
+          "nativeTitle": "माँ काली · Maha Kali"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Goddess Kali · Gayatri",
+          "nativeTitle": "माँ काली · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "rama",
+      "name": "Lord Rama",
+      "sanskritName": "श्री राम",
+      "category": "hindu",
+      "primaryMantra": "Om Shri Ramaya Namaha",
+      "devanagariMantra": "ॐ श्री रामाय नमः",
+      "images": [
+        {
+          "file": "rama_1.jpg",
+          "src": "./assets/deities/rama_1.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Ram Stuti",
+          "title": "Shri Ramchandra Kripalu (Ram Stuti)",
+          "nativeTitle": "श्री रामचन्द्र कृपालु भजुमन"
+        },
+        {
+          "tabLabel": "Taraka",
+          "title": "Shri Ram Taraka Mantra",
+          "nativeTitle": "श्री राम तारक मंत्र"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Ram Beej Mantra",
+          "nativeTitle": "राम बीज मंत्र"
+        },
+        {
+          "tabLabel": "Raghupati",
+          "title": "Raghupati Raghav Raja Ram",
+          "nativeTitle": "रघुपति राघव राजा राम"
+        }
+      ]
+    },
+    {
+      "id": "vishnu",
+      "name": "Lord Vishnu",
+      "sanskritName": "भगवान विष्णु",
+      "category": "hindu",
+      "primaryMantra": "Om Namo Narayanaya",
+      "devanagariMantra": "ॐ नमो नारायणाय",
+      "images": [
+        {
+          "file": "vishnu_upload_1.jpg",
+          "src": "./assets/deities/vishnu_upload_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "vishnu_upload_3.jpg",
+          "src": "./assets/deities/vishnu_upload_3.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "vishnu_upload_4.jpg",
+          "src": "./assets/deities/vishnu_upload_4.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "vishnu_upload_2.jpg",
+          "src": "./assets/deities/vishnu_upload_2.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "vishnu_1.jpg",
+          "src": "./assets/deities/vishnu_1.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Om Jai Jagdish",
+          "title": "Om Jai Jagdish Hare",
+          "nativeTitle": "ॐ जय जगदीश हरे"
+        },
+        {
+          "tabLabel": "Shantakaram",
+          "title": "Vishnu Dhyana Shloka",
+          "nativeTitle": "श्री विष्णु ध्यान श्लोक"
+        },
+        {
+          "tabLabel": "Narayan",
+          "title": "Ashtakshari Narayan Mantra",
+          "nativeTitle": "अष्टाक्षरी नारायण मंत्र"
+        },
+        {
+          "tabLabel": "Vasudevaya",
+          "title": "Dwadashakshari Mantra",
+          "nativeTitle": "द्वादशाक्षरी मंत्र"
+        }
+      ]
+    },
+    {
+      "id": "brahma",
+      "name": "Lord Brahma",
+      "sanskritName": "भगवान ब्रह्मा",
+      "category": "hindu",
+      "primaryMantra": "Om Brahmane Namaha",
+      "devanagariMantra": "ॐ ब्रह्मणे नमः",
+      "images": [
+        {
+          "file": "brahma_wiki_1.jpg",
+          "src": "./assets/deities/brahma_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Gayatri",
+          "title": "Lord Brahma · Gayatri",
+          "nativeTitle": "भगवान ब्रह्मा · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "kartikeya",
+      "name": "Lord Kartikeya (Murugan)",
+      "sanskritName": "श्री कार्तिकेय",
+      "category": "hindu",
+      "primaryMantra": "Om Saravana Bhavaya Namaha",
+      "devanagariMantra": "ॐ शरवण भवाय नमः",
+      "images": [
+        {
+          "file": "kartikeya_wiki_1.jpg",
+          "src": "./assets/deities/kartikeya_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Gayatri",
+          "title": "Lord Kartikeya (Murugan) · Gayatri",
+          "nativeTitle": "श्री कार्तिकेय · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "narasimha",
+      "name": "Lord Narasimha",
+      "sanskritName": "श्री नरसिंह",
+      "category": "hindu",
+      "primaryMantra": "Om Namo Bhagavate Narasimhaya",
+      "devanagariMantra": "ॐ नमो भगवते नरसिंहाय",
+      "images": [
+        {
+          "file": "narasimha_wiki_1.jpg",
+          "src": "./assets/deities/narasimha_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Ugram Viram",
+          "title": "Lord Narasimha · Ugram Viram",
+          "nativeTitle": "श्री नरसिंह · Ugram Viram"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Lord Narasimha · Gayatri",
+          "nativeTitle": "श्री नरसिंह · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "dattatreya",
+      "name": "Lord Dattatreya",
+      "sanskritName": "श्री दत्तात्रेय",
+      "category": "hindu",
+      "primaryMantra": "Om Dram Dattatreyaya Namaha",
+      "devanagariMantra": "ॐ द्रां दत्तात्रेयाय नमः",
+      "images": [
+        {
+          "file": "dattatreya_wiki_1.jpg",
+          "src": "./assets/deities/dattatreya_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Gayatri",
+          "title": "Lord Dattatreya · Gayatri",
+          "nativeTitle": "श्री दत्तात्रेय · Gayatri"
+        },
+        {
+          "tabLabel": "Gurudev Datta",
+          "title": "Lord Dattatreya · Gurudev Datta",
+          "nativeTitle": "श्री दत्तात्रेय · Gurudev Datta"
+        }
+      ]
+    },
+    {
+      "id": "parvati",
+      "name": "Goddess Parvati",
+      "sanskritName": "माँ पार्वती",
+      "category": "hindu",
+      "primaryMantra": "Om Uma Maheswarabhyam Namaha",
+      "devanagariMantra": "ॐ उमा महेश्वराभ्यां नमः",
+      "images": [
+        {
+          "file": "parvati_1.jpg",
+          "src": "./assets/deities/parvati_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "parvati_2.jpg",
+          "src": "./assets/deities/parvati_2.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Gauri Mantra",
+          "title": "Goddess Parvati · Gauri Mantra",
+          "nativeTitle": "माँ पार्वती · Gauri Mantra"
+        },
+        {
+          "tabLabel": "Swayamvara Parva",
+          "title": "Goddess Parvati · Swayamvara Parva",
+          "nativeTitle": "माँ पार्वती · Swayamvara Parva"
+        }
+      ]
+    },
+    {
+      "id": "radha",
+      "name": "Goddess Radha",
+      "sanskritName": "श्री राधा",
+      "category": "hindu",
+      "primaryMantra": "Om Hreem Radhikayei Namaha",
+      "devanagariMantra": "ॐ ह्रीं राधिकायै नमः",
+      "images": [
+        {
+          "file": "radha_wiki_1.jpg",
+          "src": "./assets/deities/radha_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Goddess Radha Mantra",
+          "nativeTitle": "श्री राधा"
+        }
+      ]
+    },
+    {
+      "id": "gayatri",
+      "name": "Goddess Gayatri",
+      "sanskritName": "गायत्री माता",
+      "category": "hindu",
+      "primaryMantra": "Om Bhur Bhuvah Svah Tat Savitur Varenyam",
+      "devanagariMantra": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं",
+      "images": [
+        {
+          "file": "gayatri_wiki_1.jpg",
+          "src": "./assets/deities/gayatri_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Goddess Gayatri Mantra",
+          "nativeTitle": "गायत्री माता"
+        }
+      ]
+    },
+    {
+      "id": "lalita",
+      "name": "Lalita Tripura Sundari",
+      "sanskritName": "ललिता त्रिपुर सुन्दरी",
+      "category": "hindu",
+      "primaryMantra": "Om Aim Hreem Shreem Lalita Ambikayai Namaha",
+      "devanagariMantra": "ॐ ऐं ह्रीं श्रीं ललिताम्बिकायै नमः",
+      "images": [
+        {
+          "file": "lalita_wiki_1.jpg",
+          "src": "./assets/deities/lalita_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Tripura Sundari",
+          "title": "Lalita Tripura Sundari · Tripura Sundari",
+          "nativeTitle": "ललिता त्रिपुर सुन्दरी · Tripura Sundari"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Lalita Tripura Sundari · Gayatri",
+          "nativeTitle": "ललिता त्रिपुर सुन्दरी · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "annapurna",
+      "name": "Goddess Annapurna",
+      "sanskritName": "माँ अन्नपूर्णा",
+      "category": "hindu",
+      "primaryMantra": "Om Annapurnaye Namaha",
+      "devanagariMantra": "ॐ अन्नपूर्णायै नमः",
+      "images": [
+        {
+          "file": "annapurna_wiki_1.jpg",
+          "src": "./assets/deities/annapurna_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Goddess Annapurna Mantra",
+          "nativeTitle": "माँ अन्नपूर्णा"
+        }
+      ]
+    },
+    {
+      "id": "bagalamukhi",
+      "name": "Goddess Bagalamukhi",
+      "sanskritName": "माँ बगलामुखी",
+      "category": "hindu",
+      "primaryMantra": "Om Hlreem Bagalamukhi Sarva Dushtanam",
+      "devanagariMantra": "ॐ ह्लीं बगलामुखि सर्वदुष्टानां",
+      "images": [
+        {
+          "file": "bagalamukhi_wiki_1.jpg",
+          "src": "./assets/deities/bagalamukhi_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Goddess Bagalamukhi · Beej Mantra",
+          "nativeTitle": "माँ बगलामुखी · Beej Mantra"
+        }
+      ]
+    },
+    {
+      "id": "kaal_bhairav",
+      "name": "Kaal Bhairav",
+      "sanskritName": "श्री काल भैरव",
+      "category": "hindu",
+      "primaryMantra": "Om Kaal Bhairavaya Namaha",
+      "devanagariMantra": "ॐ काल भैरवाय नमः",
+      "images": [
+        {
+          "file": "kaal_bhairav_drive_1.jpg",
+          "src": "./assets/deities/kaal_bhairav_drive_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "kaal_bhairav_upload_2.jpg",
+          "src": "./assets/deities/kaal_bhairav_upload_2.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "kaal_bhairav_upload_1.jpg",
+          "src": "./assets/deities/kaal_bhairav_upload_1.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "kaal_bhairav_1.jpg",
+          "src": "./assets/deities/kaal_bhairav_1.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Bhairavashtakam",
+          "title": "Kalabhairavashtakam",
+          "nativeTitle": "श्री कालभैरवाष्टकम्"
+        }
+      ]
+    },
+    {
+      "id": "batuk_bhairav",
+      "name": "Batuk Bhairav",
+      "sanskritName": "श्री बटुक भैरव",
+      "category": "hindu",
+      "primaryMantra": "Om Hreem Batukaya Apad Uddharanaya Kuru Kuru Batukaya Hreem Om",
+      "devanagariMantra": "ॐ ह्रीं बटुकाय आपदुद्धारणाय कुरु कुरु बटुकाय ह्रीं ॐ",
+      "images": [
+        {
+          "file": "batuk_bhairav_drive_1.jpg",
+          "src": "./assets/deities/batuk_bhairav_drive_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "batuk_bhairav_upload_2.jpg",
+          "src": "./assets/deities/batuk_bhairav_upload_2.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "batuk_bhairav_upload_1.jpg",
+          "src": "./assets/deities/batuk_bhairav_upload_1.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "batuk_bhairav_1.jpg",
+          "src": "./assets/deities/batuk_bhairav_1.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Apad Uddharana",
+          "title": "Batuk Bhairav Apad Uddharana Mantra",
+          "nativeTitle": "बटुक भैरव आपदुद्धारण मंत्र"
+        }
+      ]
+    },
+    {
+      "id": "surya",
+      "name": "Surya Dev (Sun)",
+      "sanskritName": "सूर्य देव",
+      "category": "navagraha",
+      "primaryMantra": "Om Hram Hreem Hraum Sah Suryaya Namaha",
+      "devanagariMantra": "ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः",
+      "images": [
+        {
+          "file": "surya_1.jpg",
+          "src": "./assets/deities/surya_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "surya_2.jpg",
+          "src": "./assets/deities/surya_2.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "surya_upload_2.jpg",
+          "src": "./assets/deities/surya_upload_2.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "surya_upload_1.jpg",
+          "src": "./assets/deities/surya_upload_1.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "surya_upload_3.jpg",
+          "src": "./assets/deities/surya_upload_3.jpg?v=31",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Gayatri",
+          "title": "Gayatri Mahamantra",
+          "nativeTitle": "गायत्री महामंत्र"
+        },
+        {
+          "tabLabel": "Surya Ashtakam",
+          "title": "Surya Ashtakam",
+          "nativeTitle": "श्री सूर्याष्टकम्"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Surya Beej Mantra",
+          "nativeTitle": "सूर्य बीज मंत्र"
+        }
+      ]
+    },
+    {
+      "id": "chandra",
+      "name": "Chandra Dev (Moon)",
+      "sanskritName": "चन्द्र देव",
+      "category": "navagraha",
+      "primaryMantra": "Om Shram Shreem Shraum Sah Chandraya Namaha",
+      "devanagariMantra": "ॐ श्रां श्रीं श्रौं सः चन्द्राय नमः",
+      "images": [
+        {
+          "file": "chandra_drive_1.jpg",
+          "src": "./assets/deities/chandra_drive_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "chandra_1.jpg",
+          "src": "./assets/deities/chandra_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "chandra_2.jpg",
+          "src": "./assets/deities/chandra_2.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Stotram",
+          "title": "Chandra Navagraha Stotram",
+          "nativeTitle": "चन्द्र नवग्रह स्तोत्रम्"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Chandra Dev (Moon) · Beej Mantra",
+          "nativeTitle": "चन्द्र देव · Beej Mantra"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Chandra Dev (Moon) · Gayatri",
+          "nativeTitle": "चन्द्र देव · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "mangala",
+      "name": "Mangala Dev (Mars)",
+      "sanskritName": "मंगल देव",
+      "category": "navagraha",
+      "primaryMantra": "Om Kram Kreem Kraum Sah Bhaumaya Namaha",
+      "devanagariMantra": "ॐ क्रां क्रीं क्रौं सः भौमाय नमः",
+      "images": [
+        {
+          "file": "mangala_drive_1.jpg",
+          "src": "./assets/deities/mangala_drive_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "mangala_1.jpg",
+          "src": "./assets/deities/mangala_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "mangala_2.jpg",
+          "src": "./assets/deities/mangala_2.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Stotram",
+          "title": "Mangala Navagraha Stotram",
+          "nativeTitle": "मंगल नवग्रह स्तोत्रम्"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Mangala Dev (Mars) · Beej Mantra",
+          "nativeTitle": "मंगल देव · Beej Mantra"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Mangala Dev (Mars) · Gayatri",
+          "nativeTitle": "मंगल देव · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "budha",
+      "name": "Budha Dev (Mercury)",
+      "sanskritName": "बुध देव",
+      "category": "navagraha",
+      "primaryMantra": "Om Bram Breem Braum Sah Budhaya Namaha",
+      "devanagariMantra": "ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः",
+      "images": [
+        {
+          "file": "budha_wiki_1.jpg",
+          "src": "./assets/deities/budha_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Stotram",
+          "title": "Budha Navagraha Stotram",
+          "nativeTitle": "बुध नवग्रह स्तोत्रम्"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Budha Dev (Mercury) · Beej Mantra",
+          "nativeTitle": "बुध देव · Beej Mantra"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Budha Dev (Mercury) · Gayatri",
+          "nativeTitle": "बुध देव · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "brihaspati",
+      "name": "Guru / Brihaspati (Jupiter)",
+      "sanskritName": "गुरु / बृहस्पति देव",
+      "category": "navagraha",
+      "primaryMantra": "Om Gram Greem Graum Sah Gurave Namaha",
+      "devanagariMantra": "ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः",
+      "images": [
+        {
+          "file": "brihaspati_wiki_1.jpg",
+          "src": "./assets/deities/brihaspati_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Guru Stotram",
+          "title": "Guru Stotram (Guru Vandana)",
+          "nativeTitle": "श्री गुरु स्तोत्रम्"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Guru Beej Mantra",
+          "nativeTitle": "गुरु बीज मंत्र"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Guru Gayatri Mantra",
+          "nativeTitle": "गुरु गायत्री मंत्र"
+        }
+      ]
+    },
+    {
+      "id": "shukra",
+      "name": "Shukra Dev (Venus)",
+      "sanskritName": "शुक्र देव",
+      "category": "navagraha",
+      "primaryMantra": "Om Dram Dreem Draum Sah Shukraya Namaha",
+      "devanagariMantra": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
+      "images": [
+        {
+          "file": "shukra_wiki_1.jpg",
+          "src": "./assets/deities/shukra_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Stotram",
+          "title": "Shukra Navagraha Stotram",
+          "nativeTitle": "शुक्र नवग्रह स्तोत्रम्"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Shukra Dev (Venus) · Beej Mantra",
+          "nativeTitle": "शुक्र देव · Beej Mantra"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Shukra Dev (Venus) · Gayatri",
+          "nativeTitle": "शुक्र देव · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "shani",
+      "name": "Shani Dev (Saturn)",
+      "sanskritName": "शनि देव",
+      "category": "navagraha",
+      "primaryMantra": "Om Pram Preem Praum Sah Shanaischaraya Namaha",
+      "devanagariMantra": "ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः",
+      "images": [
+        {
+          "file": "shani_drive_1.jpg",
+          "src": "./assets/deities/shani_drive_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "shani_1.jpg",
+          "src": "./assets/deities/shani_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "shani_2.jpg",
+          "src": "./assets/deities/shani_2.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Shani Stotram",
+          "title": "Dasharatha Shani Stotram",
+          "nativeTitle": "श्री दशरथकृत शनि स्तोत्रम्"
+        },
+        {
+          "tabLabel": "Aarti",
+          "title": "Shri Shani Dev Aarti",
+          "nativeTitle": "श्री शनि देव आरती"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Shani Beej Mantra",
+          "nativeTitle": "शनि बीज मंत्र"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Shani Gayatri Mantra",
+          "nativeTitle": "शनि गायत्री मंत्र"
+        }
+      ]
+    },
+    {
+      "id": "rahu",
+      "name": "Rahu Dev",
+      "sanskritName": "राहु देव",
+      "category": "navagraha",
+      "primaryMantra": "Om Bhram Bhreem Bhraum Sah Rahave Namaha",
+      "devanagariMantra": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+      "images": [
+        {
+          "file": "rahu_drive_1.jpg",
+          "src": "./assets/deities/rahu_drive_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "rahu_upload_3.jpg",
+          "src": "./assets/deities/rahu_upload_3.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "rahu_upload_1.jpg",
+          "src": "./assets/deities/rahu_upload_1.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "rahu_upload_2.jpg",
+          "src": "./assets/deities/rahu_upload_2.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "rahu_1.jpg",
+          "src": "./assets/deities/rahu_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "rahu_2.jpg",
+          "src": "./assets/deities/rahu_2.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Stotram",
+          "title": "Rahu Navagraha Stotram",
+          "nativeTitle": "राहु नवग्रह स्तोत्रम्"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Rahu Dev · Beej Mantra",
+          "nativeTitle": "राहु देव · Beej Mantra"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Rahu Dev · Gayatri",
+          "nativeTitle": "राहु देव · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "ketu",
+      "name": "Ketu Dev",
+      "sanskritName": "केतु देव",
+      "category": "navagraha",
+      "primaryMantra": "Om Stram Streem Straum Sah Ketave Namaha",
+      "devanagariMantra": "ॐ स्त्रां स्त्रीं स्त्रौं सः केतवे नमः",
+      "images": [
+        {
+          "file": "ketu_drive_1.jpg",
+          "src": "./assets/deities/ketu_drive_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "ketu_upload_3.jpg",
+          "src": "./assets/deities/ketu_upload_3.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "ketu_upload_2.jpg",
+          "src": "./assets/deities/ketu_upload_2.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "ketu_upload_1.jpg",
+          "src": "./assets/deities/ketu_upload_1.jpg?v=31",
+          "isRemote": false
+        },
+        {
+          "file": "ketu_1.jpg",
+          "src": "./assets/deities/ketu_1.jpg?v=24",
+          "isRemote": false
+        },
+        {
+          "file": "ketu_2.jpg",
+          "src": "./assets/deities/ketu_2.jpg?v=24",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Stotram",
+          "title": "Ketu Navagraha Stotram",
+          "nativeTitle": "केतु नवग्रह स्तोत्रम्"
+        },
+        {
+          "tabLabel": "Beej Mantra",
+          "title": "Ketu Dev · Beej Mantra",
+          "nativeTitle": "केतु देव · Beej Mantra"
+        },
+        {
+          "tabLabel": "Gayatri",
+          "title": "Ketu Dev · Gayatri",
+          "nativeTitle": "केतु देव · Gayatri"
+        }
+      ]
+    },
+    {
+      "id": "avalokiteshvara",
+      "name": "Avalokiteshvara (Chenrezig)",
+      "sanskritName": "अवलोकितेश्वर · སྤྱན་རས་གཟིགས",
+      "category": "buddhist",
+      "primaryMantra": "Om Mani Padme Hum",
+      "devanagariMantra": "ॐ मणि पद्मे हूँ",
+      "images": [
+        {
+          "file": "avalokiteshvara_wiki_1.jpg",
+          "src": "./assets/deities/avalokiteshvara_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Heart Mantra",
+          "title": "Avalokiteshvara (Chenrezig) · Heart Mantra",
+          "nativeTitle": "अवलोकितेश्वर · Heart Mantra"
+        }
+      ]
+    },
+    {
+      "id": "green_tara",
+      "name": "Green Tara (Syamatara)",
+      "sanskritName": "हरित तारा · སྒྲོལ་ལྗང",
+      "category": "buddhist",
+      "primaryMantra": "Om Tare Tuttare Ture Soha",
+      "devanagariMantra": "ॐ तारे तुत्तारे तुरे स्वाहा",
+      "images": [
+        {
+          "file": "green_tara_wiki_1.jpg",
+          "src": "./assets/deities/green_tara_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Heart Mantra",
+          "title": "Green Tara (Syamatara) · Heart Mantra",
+          "nativeTitle": "हरित तारा · Heart Mantra"
+        }
+      ]
+    },
+    {
+      "id": "white_tara",
+      "name": "White Tara (Sitatara)",
+      "sanskritName": "श्वेत तारा · སྒྲོལ་དཀར",
+      "category": "buddhist",
+      "primaryMantra": "Om Tare Tuttare Ture Mama Ayuh Punya Jnana Pushtim Kuru Soha",
+      "devanagariMantra": "ॐ तारे तुत्तारे तुरे मम आयुः पुण्य ज्ञान पुष्टिं कुरु स्वाहा",
+      "images": [
+        {
+          "file": "white_tara_wiki_1.jpg",
+          "src": "./assets/deities/white_tara_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Longevity Mantra",
+          "title": "White Tara (Sitatara) · Longevity Mantra",
+          "nativeTitle": "श्वेत तारा · Longevity Mantra"
+        }
+      ]
+    },
+    {
+      "id": "medicine_buddha",
+      "name": "Medicine Buddha (Bhaisajyaguru)",
+      "sanskritName": "भैषज्यगुरु · སྨན་བླ",
+      "category": "buddhist",
+      "primaryMantra": "Tayata Om Bekandze Bekandze Maha Bekandze Radza Samudgate Soha",
+      "devanagariMantra": "तद्यथा ॐ भैषज्ये भैषज्ये महाभैषज्ये राज समुद्गते स्वाहा",
+      "images": [
+        {
+          "file": "medicine_buddha_wiki_1.jpg",
+          "src": "./assets/deities/medicine_buddha_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Medicine Buddha (Bhaisajyaguru) Mantra",
+          "nativeTitle": "भैषज्यगुरु · སྨན་བླ"
+        }
+      ]
+    },
+    {
+      "id": "manjushri",
+      "name": "Manjushri (Wisdom Bodhisattva)",
+      "sanskritName": "मञ्जुश्री · འཇམ་དཔལ་དབྱངས",
+      "category": "buddhist",
+      "primaryMantra": "Om A Ra Pa Ca Na Dhih",
+      "devanagariMantra": "ॐ अ र प च न धीः",
+      "images": [
+        {
+          "file": "manjushri_wiki_1.jpg",
+          "src": "./assets/deities/manjushri_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Wisdom Mantra",
+          "title": "Manjushri (Wisdom Bodhisattva) · Wisdom Mantra",
+          "nativeTitle": "मञ्जुश्री · Wisdom Mantra"
+        }
+      ]
+    },
+    {
+      "id": "padmasambhava",
+      "name": "Padmasambhava (Guru Rinpoche)",
+      "sanskritName": "पद्मसम्भव · གུ་རུ་རིན་པོ་ཆེ",
+      "category": "buddhist",
+      "primaryMantra": "Om Ah Hum Vajra Guru Padma Siddhi Hum",
+      "devanagariMantra": "ॐ आः हूँ वज्र गुरु पद्म सिद्धि हूँ",
+      "images": [
+        {
+          "file": "padmasambhava_wiki_1.jpg",
+          "src": "./assets/deities/padmasambhava_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Padmasambhava (Guru Rinpoche) Mantra",
+          "nativeTitle": "पद्मसम्भव · གུ་རུ་རིན་པོ་ཆེ"
+        }
+      ]
+    },
+    {
+      "id": "shakyamuni",
+      "name": "Shakyamuni Buddha",
+      "sanskritName": "शाक्यमुनि बुद्ध",
+      "category": "buddhist",
+      "primaryMantra": "Om Muni Muni Maha Muniye Soha",
+      "devanagariMantra": "ॐ मुनि मुनि महामुनये स्वाहा",
+      "images": [
+        {
+          "file": "shakyamuni_wiki_1.jpg",
+          "src": "./assets/deities/shakyamuni_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Heart Mantra",
+          "title": "Shakyamuni Buddha · Heart Mantra",
+          "nativeTitle": "शाक्यमुनि बुद्ध · Heart Mantra"
+        },
+        {
+          "tabLabel": "Three Refuges",
+          "title": "Shakyamuni Buddha · Three Refuges",
+          "nativeTitle": "शाक्यमुनि बुद्ध · Three Refuges"
+        }
+      ]
+    },
+    {
+      "id": "amitabha",
+      "name": "Amitabha Buddha",
+      "sanskritName": "अमिताभ बुद्ध · འོད་དཔག་མེད",
+      "category": "buddhist",
+      "primaryMantra": "Om Ami Dewa Hrih",
+      "devanagariMantra": "ॐ अमि देवा ह्रीः",
+      "images": [
+        {
+          "file": "amitabha_wiki_1.jpg",
+          "src": "./assets/deities/amitabha_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Heart Mantra",
+          "title": "Amitabha Buddha · Heart Mantra",
+          "nativeTitle": "अमिताभ बुद्ध · Heart Mantra"
+        },
+        {
+          "tabLabel": "Pure Land",
+          "title": "Amitabha Buddha · Pure Land",
+          "nativeTitle": "अमिताभ बुद्ध · Pure Land"
+        }
+      ]
+    },
+    {
+      "id": "waheguru",
+      "name": "Waheguru (Ek Onkar)",
+      "sanskritName": "ੴ ਵਾਹਿਗੁਰੂ",
+      "category": "sikh",
+      "primaryMantra": "Ik Onkar Satnam Karta Purakh",
+      "devanagariMantra": "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ · वाहेगुरु",
+      "images": [
+        {
+          "file": "waheguru_wiki_1.jpg",
+          "src": "./assets/deities/waheguru_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mool Mantar",
+          "title": "Mool Mantar",
+          "nativeTitle": "ਮੂਲ ਮੰਤਰ"
+        }
+      ]
+    },
+    {
+      "id": "guru_nanak",
+      "name": "Guru Nanak Dev Ji",
+      "sanskritName": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ",
+      "category": "sikh",
+      "primaryMantra": "Dhan Guru Nanak · Satguru Nanak Pargatya",
+      "devanagariMantra": "ਧੰਨ ਗੁਰੂ ਨਾਨਕ · धन गुरु नानक",
+      "images": [
+        {
+          "file": "guru_nanak_wiki_1.jpg",
+          "src": "./assets/deities/guru_nanak_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Pavan Guru",
+          "title": "Slok — Pavan Guru Pani Pita",
+          "nativeTitle": "ਸਲੋਕੁ — ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ"
+        }
+      ]
+    },
+    {
+      "id": "guru_gobind_singh",
+      "name": "Guru Gobind Singh Ji",
+      "sanskritName": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ",
+      "category": "sikh",
+      "primaryMantra": "Deh Shiva Bar Mohe Ehai · Bole So Nihal",
+      "devanagariMantra": "ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ · ਬੋਲੇ ਸੋ ਨਿਹਾਲ",
+      "images": [
+        {
+          "file": "guru_gobind_singh_wiki_1.jpg",
+          "src": "./assets/deities/guru_gobind_singh_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Deh Shiva",
+          "title": "Deh Shiva Bar Mohe Ehai",
+          "nativeTitle": "ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ"
+        }
+      ]
+    },
+    {
+      "id": "vivekananda",
+      "name": "Swami Vivekananda",
+      "sanskritName": "स्वामी विवेकानन्द",
+      "category": "saints",
+      "primaryMantra": "Strength is Life · Uttishthat Jagrata",
+      "devanagariMantra": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत",
+      "images": [
+        {
+          "file": "vivekananda_wiki_1.jpg",
+          "src": "./assets/deities/vivekananda_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Swami Vivekananda Mantra",
+          "nativeTitle": "स्वामी विवेकानन्द"
+        }
+      ]
+    },
+    {
+      "id": "yogananda",
+      "name": "Paramahansa Yogananda",
+      "sanskritName": "परमहंस योगानन्द",
+      "category": "saints",
+      "primaryMantra": "Aum Guru · Kriya Inner Light",
+      "devanagariMantra": "ॐ गुरु · अन्तर्ज्योति ध्यान",
+      "images": [
+        {
+          "file": "yogananda_wiki_1.jpg",
+          "src": "./assets/deities/yogananda_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Paramahansa Yogananda Mantra",
+          "nativeTitle": "परमहंस योगानन्द"
+        }
+      ]
+    },
+    {
+      "id": "ramana_maharshi",
+      "name": "Sri Ramana Maharshi",
+      "sanskritName": "श्री रमण महर्षि",
+      "category": "saints",
+      "primaryMantra": "Who Am I? · Arunachala Stillness",
+      "devanagariMantra": "कोऽहम् · अरुणाचल शान्ति",
+      "images": [
+        {
+          "file": "ramana_maharshi_wiki_1.jpg",
+          "src": "./assets/deities/ramana_maharshi_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Sri Ramana Maharshi Mantra",
+          "nativeTitle": "श्री रमण महर्षि"
+        }
+      ]
+    },
+    {
+      "id": "neem_karoli_baba",
+      "name": "Neem Karoli Baba",
+      "sanskritName": "नीम करोली बाबा",
+      "category": "saints",
+      "primaryMantra": "Ram Ram · Sub Ek",
+      "devanagariMantra": "राम राम · सब एक",
+      "images": [
+        {
+          "file": "neem_karoli_baba_wiki_1.jpg",
+          "src": "./assets/deities/neem_karoli_baba_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Ram Ram",
+          "title": "Ram Ram — Grace Anchor",
+          "nativeTitle": "नीम करोली बाबा — राम राम"
+        }
+      ]
+    },
+    {
+      "id": "anandamayi_ma",
+      "name": "Anandamayi Ma",
+      "sanskritName": "श्री आनन्दमयी माँ",
+      "category": "saints",
+      "primaryMantra": "Om · Quiet Surrender & Peace",
+      "devanagariMantra": "ॐ · सहज समर्पण और शान्ति",
+      "images": [
+        {
+          "file": "anandamayi_ma_wiki_1.jpg",
+          "src": "./assets/deities/anandamayi_ma_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Anandamayi Ma Mantra",
+          "nativeTitle": "श्री आनन्दमयी माँ"
+        }
+      ]
+    },
+    {
+      "id": "ramakrishna",
+      "name": "Ramakrishna Paramahansa",
+      "sanskritName": "श्री रामकृष्ण परमहंस",
+      "category": "saints",
+      "primaryMantra": "Om Shri Ramakrishnaya Namaha",
+      "devanagariMantra": "ॐ श्री रामकृष्णाय नमः",
+      "images": [
+        {
+          "file": "ramakrishna_wiki_1.jpg",
+          "src": "./assets/deities/ramakrishna_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Ramakrishna Paramahansa Mantra",
+          "nativeTitle": "श्री रामकृष्ण परमहंस"
+        }
+      ]
+    },
+    {
+      "id": "sai_baba",
+      "name": "Shirdi Sai Baba",
+      "sanskritName": "शिरडी साईं बाबा",
+      "category": "saints",
+      "primaryMantra": "Om Sai Ram · Sabka Malik Ek",
+      "devanagariMantra": "ॐ साईं राम · सबका मालिक एक",
+      "images": [
+        {
+          "file": "sai_baba_wiki_1.jpg",
+          "src": "./assets/deities/sai_baba_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Sai Invocation",
+          "title": "Shirdi Sai Invocation",
+          "nativeTitle": "शिरडी साईं प्रार्थना"
+        }
+      ]
+    },
+    {
+      "id": "tulsidas",
+      "name": "Goswami Tulsidas",
+      "sanskritName": "गोस्वामी तुलसीदास",
+      "category": "saints",
+      "primaryMantra": "Shri Ram Jai Ram Jai Jai Ram",
+      "devanagariMantra": "श्री राम जय राम जय जय राम",
+      "images": [
+        {
+          "file": "tulsidas_wiki_1.jpg",
+          "src": "./assets/deities/tulsidas_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Goswami Tulsidas Mantra",
+          "nativeTitle": "गोस्वामी तुलसीदास"
+        }
+      ]
+    },
+    {
+      "id": "kabir",
+      "name": "Sant Kabir Das",
+      "sanskritName": "सन्त कबीर दास",
+      "category": "saints",
+      "primaryMantra": "Sahaj Samadhi · Direct Truth",
+      "devanagariMantra": "सहज समाधि · सत्य भीतर है",
+      "images": [
+        {
+          "file": "kabir_wiki_1.jpg",
+          "src": "./assets/deities/kabir_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Sant Kabir Das Mantra",
+          "nativeTitle": "सन्त कबीर दास"
+        }
+      ]
+    },
+    {
+      "id": "meerabai",
+      "name": "Sant Meerabai",
+      "sanskritName": "सन्त मीराबाई",
+      "category": "saints",
+      "primaryMantra": "Mere To Giridhar Gopal",
+      "devanagariMantra": "मेरे तो गिरिधर गोपाल दूसरा न कोई",
+      "images": [
+        {
+          "file": "meerabai_wiki_1.jpg",
+          "src": "./assets/deities/meerabai_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Giridhar Gopal",
+          "title": "Mere To Giridhar Gopal",
+          "nativeTitle": "मेरे तो गिरिधर गोपाल"
+        }
+      ]
+    },
+    {
+      "id": "adi_shankaracharya",
+      "name": "Adi Shankaracharya",
+      "sanskritName": "आदि शङ्कराचार्य",
+      "category": "saints",
+      "primaryMantra": "Chidananda Rupah Shivoham Shivoham",
+      "devanagariMantra": "चिदानन्दरूपः शिवोऽहं शिवोऽहम्",
+      "images": [
+        {
+          "file": "adi_shankaracharya_wiki_1.jpg",
+          "src": "./assets/deities/adi_shankaracharya_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Nirvana Shatakam",
+          "title": "Nirvana Shatakam (Atma Shatakam)",
+          "nativeTitle": "निर्वाण षटकम् (आत्म षटकम्)"
+        }
+      ]
+    },
+    {
+      "id": "varkari_saints",
+      "name": "Sant Dnyaneshwar & Tukaram",
+      "sanskritName": "सन्त ज्ञानेश्वर एवं तुकाराम",
+      "category": "saints",
+      "primaryMantra": "Jai Jai Ram Krishna Hari · Vitthal",
+      "devanagariMantra": "विठ्ठल विठ्ठल · ज्ञानबा तुकाराम",
+      "images": [
+        {
+          "file": "varkari_saints_wiki_1.jpg",
+          "src": "./assets/deities/varkari_saints_wiki_1.jpg?v=40",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Mantra",
+          "title": "Sant Dnyaneshwar & Tukaram Mantra",
+          "nativeTitle": "सन्त ज्ञानेश्वर एवं तुकाराम"
+        }
+      ]
+    },
+    {
+      "id": "sri_m",
+      "name": "Sri M",
+      "sanskritName": "श्री एम (मधुकरनाथ)",
+      "category": "saints",
+      "primaryMantra": "Om · Kriya & Oneness (Manav Ekta)",
+      "devanagariMantra": "ॐ · हम सब एक हैं (मानव एकता)",
+      "images": [
+        {
+          "file": "sri_m_wiki_1.jpg",
+          "src": "./assets/deities/sri_m_wiki_1.jpg?v=49",
+          "isRemote": false
+        }
+      ],
+      "prayers": [
+        {
+          "tabLabel": "Quiet Oneness",
+          "title": "Sri M — Quiet Oneness Anchor",
+          "nativeTitle": "श्री एम — मानव एकता एवं ध्यान"
+        }
+      ]
+    }
+  ]
+}

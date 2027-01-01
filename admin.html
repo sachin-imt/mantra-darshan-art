@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0705" />
+  <title>Mantra Darshan — Admin Studio</title>
+  <style>
+    :root {
+      --bg: #0b0705;
+      --surface: #15100c;
+      --surface-2: #1f1711;
+      --border: rgba(242, 200, 122, 0.22);
+      --border-strong: rgba(242, 200, 122, 0.45);
+      --gold: #f5d38c;
+      --gold-dim: #cfa559;
+      --text: #f7efe2;
+      --dim: rgba(247, 239, 226, 0.68);
+      --danger: #e26d5a;
+      --ok: #78c98e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, #24160c, var(--bg) 52%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 20px 16px 80px; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-badge {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: linear-gradient(145deg, #3b2714, #1b1109);
+      border: 1px solid var(--border-strong);
+      display: grid; place-items: center;
+      font-size: 22px; color: var(--gold);
+    }
+    h1 { margin: 0; font-family: Georgia, serif; font-size: 22px; color: var(--gold); letter-spacing: 0.4px; }
+    .sub { font-size: 12.5px; color: var(--dim); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 18px 44px rgba(0,0,0,0.35);
+    }
+    h2 { margin: 0 0 10px; font-family: Georgia, serif; font-size: 18px; color: var(--gold); }
+    h3 { margin: 18px 0 8px; font-size: 14px; color: var(--gold); text-transform: uppercase; letter-spacing: 0.8px; }
+    p, li { color: var(--dim); font-size: 13.5px; }
+    .btn {
+      appearance: none; border: 1px solid var(--border-strong);
+      background: linear-gradient(180deg, #f3cd80, #cf9841);
+      color: #1c1208; font-weight: 700; font-size: 13.5px;
+      padding: 10px 16px; border-radius: 999px; cursor: pointer;
+    }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-ghost {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+      font-weight: 600;
+    }
+    .btn-danger {
+      background: rgba(226, 109, 90, 0.14); color: #ffaba0; border: 1px solid rgba(226, 109, 90, 0.45);
+      padding: 6px 12px; font-size: 12px; border-radius: 999px; cursor: pointer; font-weight: 600;
+    }
+    .btn-restore {
+      background: rgba(120, 201, 142, 0.14); color: #a7ebb8; border: 1px solid rgba(120, 201, 142, 0.4);
+      padding: 5px 11px; font-size: 12px; border-radius: 999px; cursor: pointer; font-weight: 600;
+    }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+    .tab {
+      background: var(--surface); color: var(--dim); border: 1px solid var(--border);
+      padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer;
+    }
+    .tab.active {
+      background: linear-gradient(180deg, #f3cd80, #cf9841); color: #1c1208; border-color: transparent;
+    }
+    .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+    label { display: block; font-size: 12.5px; color: var(--gold); margin-bottom: 4px; font-weight: 600; }
+    input, select, textarea {
+      width: 100%; background: #0e0a07; color: var(--text);
+      border: 1px solid var(--border); border-radius: 12px;
+      padding: 10px 12px; font-size: 14px; font-family: inherit;
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); }
+    .img-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 12px; margin-top: 14px;
+    }
+    .img-tile {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .img-tile img { width: 100%; aspect-ratio: 3/4; object-fit: cover; background: #0b0705; display: block; }
+    .img-meta {
+      padding: 8px 10px; display: flex; justify-content: space-between; align-items: center; gap: 6px;
+      font-size: 11.5px; color: var(--dim);
+    }
+    .img-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .list-item {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px;
+      padding: 12px 14px; margin-top: 10px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .item-title { font-weight: 700; color: var(--text); font-size: 14.5px; }
+    .item-sub { font-size: 12.5px; color: var(--dim); }
+    .badge {
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px;
+      background: rgba(245,211,140,0.14); color: var(--gold); border: 1px solid var(--border); margin-left: 6px;
+    }
+    .badge-ok { background: rgba(120,201,142,0.14); color: var(--ok); border-color: rgba(120,201,142,0.35); }
+    .hidden { display: none !important; }
+    .toast {
+      position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%);
+      background: #231910; border: 1px solid var(--border-strong); color: var(--gold);
+      padding: 11px 18px; border-radius: 999px; font-size: 13.5px; font-weight: 600;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.55); z-index: 100; max-width: 92vw; text-align: center;
+    }
+    .note {
+      background: rgba(245,211,140,0.07); border: 1px solid var(--border);
+      border-radius: 12px; padding: 10px 14px; font-size: 12.5px; color: var(--dim); margin-top: 12px;
+    }
+    code { background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 6px; color: var(--gold); }
+    .deleted-box { margin-top: 16px; border-top: 1px dashed var(--border); padding-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="brand-badge">ॐ</div>
+        <div>
+          <h1>Mantra Darshan Admin</h1>
+          <div class="sub">Manage pictures, prayers &amp; deities — live for all users with zero app updates</div>
+        </div>
+      </div>
+      <div class="row">
+        <span id="status-pill" class="badge">Not signed in</span>
+        <button id="btn-reload" class="btn btn-ghost hidden" type="button">↻ Refresh</button>
+        <button id="btn-logout" class="btn btn-ghost hidden" type="button">Sign out</button>
+      </div>
+    </header>
+
+    <!-- AUTH SCREEN -->
+    <section id="auth-card" class="card">
+      <h2>Connect to your Content Library</h2>
+      <p>Enter your private GitHub access token once. It is stored <strong>only in this browser</strong> and talks directly to <code>sachin-imt/mantra-darshan-art</code> (free forever — no backend server needed).</p>
+      <div class="row" style="margin-top:12px;">
+        <div style="flex:1; min-width:260px;">
+          <label for="token-input">GitHub Fine-Grained Token</label>
+          <input id="token-input" type="password" placeholder="github_pat_..." autocomplete="off" />
+        </div>
+        <div style="padding-top:20px;">
+          <button id="btn-connect" class="btn" type="button">Connect &amp; Open Admin</button>
+        </div>
+      </div>
+      <div class="note">
+        <strong>How to create your token (one time, ~30 seconds):</strong>
+        <ol style="margin:6px 0 0; padding-left:18px;">
+          <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener" style="color:var(--gold);">GitHub → Fine-grained tokens → Generate new token</a>.</li>
+          <li>Under <strong>Repository access</strong>, pick <strong>Only select repositories</strong> → <code>sachin-imt/mantra-darshan-art</code>.</li>
+          <li>Under <strong>Permissions → Contents</strong>, set <strong>Read and write</strong>, then click Generate and paste it above.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- MAIN APP -->
+    <main id="admin-main" class="hidden">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="pictures" type="button">🖼 Pictures</button>
+        <button class="tab" data-tab="prayers" type="button">📖 Prayers</button>
+        <button class="tab" data-tab="deities" type="button">ॐ Deities</button>
+      </div>
+
+      <!-- TAB: PICTURES -->
+      <section id="tab-pictures" class="card">
+        <div class="row" style="justify-content:space-between;">
+          <div style="flex:1; min-width:240px;">
+            <label for="pic-deity-select">Choose Deity / Guru</label>
+            <select id="pic-deity-select"></select>
+          </div>
+          <div style="padding-top:18px;">
+            <input id="pic-file-input" type="file" accept="image/*" multiple class="hidden" />
+            <button id="btn-upload-pic" class="btn" type="button">+ Upload Picture(s)</button>
+          </div>
+        </div>
+        <div class="note">New pictures are automatically resized for fast mobile loading and go live globally in ~1 minute. Deleting any photo hides it for all users without requiring an app update.</div>
+        <div id="pic-grid" class="img-grid"></div>
+        <div id="pic-deleted-wrap" class="deleted-box hidden">
+          <h3>Hidden / Deleted Pictures (Click to Restore)</h3>
+          <div id="pic-deleted-list"></div>
+        </div>
+      </section>
+
+      <!-- TAB: PRAYERS -->
+      <section id="tab-prayers" class="card hidden">
+        <div style="max-width:360px;">
+          <label for="prayer-deity-select">Choose Deity / Guru</label>
+          <select id="prayer-deity-select"></select>
+        </div>
+
+        <h3>Current Prayers</h3>
+        <div id="prayer-list"></div>
+        <div id="prayer-deleted-wrap" class="deleted-box hidden">
+          <h3>Hidden / Deleted Prayers (Click to Restore)</h3>
+          <div id="prayer-deleted-list"></div>
+        </div>
+
+        <h3>Add New Prayer</h3>
+        <form id="form-add-prayer" style="margin-top:8px;">
+          <div class="grid-2">
+            <div>
+              <label for="pr-tab">Short Button Label *</label>
+              <input id="pr-tab" required placeholder="e.g. Aarti, Chalisa, Stotram" />
+            </div>
+            <div>
+              <label for="pr-title">English Title *</label>
+              <input id="pr-title" required placeholder="e.g. Hanuman Stuti" />
+            </div>
+            <div>
+              <label for="pr-native-title">Hindi / Native Title</label>
+              <input id="pr-native-title" placeholder="e.g. हनुमान स्तुति" />
+            </div>
+            <div>
+              <label for="pr-lang-label">Script Button Label</label>
+              <input id="pr-lang-label" value="हिंदी" />
+            </div>
+          </div>
+          <div class="grid-2" style="margin-top:12px;">
+            <div>
+              <label for="pr-native">Hindi / Sanskrit / Gurmukhi Text</label>
+              <textarea id="pr-native" placeholder="Enter full prayer verses here..."></textarea>
+            </div>
+            <div>
+              <label for="pr-en">English Transliteration / Text</label>
+              <textarea id="pr-en" placeholder="Enter English verses here..."></textarea>
+            </div>
+          </div>
+          <div style="margin-top:12px;">
+            <button class="btn" type="submit">+ Save Prayer Live</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- TAB: DEITIES -->
+      <section id="tab-deities" class="card hidden">
+        <h2>Add New Deity / Saint / Guru</h2>
+        <form id="form-add-deity">
+          <div class="grid-2">
+            <div>
+              <label for="d-name">English Name *</label>
+              <input id="d-name" required placeholder="e.g. Sant Ravidas" />
+            </div>
+            <div>
+              <label for="d-sanskrit">Hindi / Native Name</label>
+              <input id="d-sanskrit" placeholder="e.g. संत रविदास" />
+            </div>
+            <div>
+              <label for="d-cat">Tradition *</label>
+              <select id="d-cat">
+                <option value="hindu">Hindu</option>
+                <option value="navagraha">Navagraha</option>
+                <option value="saints">Saints &amp; Sages</option>
+                <option value="sikh">Sikh</option>
+                <option value="buddhist">Buddhist</option>
+              </select>
+            </div>
+            <div>
+              <label for="d-mantra">Primary Mantra (English) *</label>
+              <input id="d-mantra" required placeholder="e.g. Om Gurudevaya Namaha" />
+            </div>
+            <div>
+              <label for="d-deva">Primary Mantra (Hindi / Sanskrit)</label>
+              <input id="d-deva" placeholder="e.g. ॐ गुरुदेवाय नमः" />
+            </div>
+            <div>
+              <label for="d-phrases">Voice Keywords (comma-separated)</label>
+              <input id="d-phrases" placeholder="e.g. ravidas, sant ravidas, raidas" />
+            </div>
+          </div>
+          <div style="margin-top:12px;">
+            <button class="btn" type="submit">+ Add Deity Live</button>
+          </div>
+        </form>
+
+        <h3 style="margin-top:24px;">All Active Deities (<span id="deity-count">0</span>)</h3>
+        <input id="deity-filter" placeholder="Search deity or tradition..." style="max-width:340px; margin-bottom:6px;" />
+        <div id="deity-list"></div>
+        <div id="deity-deleted-wrap" class="deleted-box hidden">
+          <h3>Hidden / Deleted Deities (Click to Restore)</h3>
+          <div id="deity-deleted-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const OWNER = 'sachin-imt';
+    const REPO = 'mantra-darshan-art';
+    const BRANCH = 'main';
+    const PAGES_BASE = `https://${OWNER}.github.io/${REPO}`;
+    const TOKEN_KEY = 'md_admin_gh_pat';
+
+    const state = {
+      token: '',
+      seed: { deities: [] },
+      manifest: { manifestVersion: 1, baseUrl: PAGES_BASE, images: {} },
+      manifestSha: null,
+      overrides: { version: 1, updatedAt: '', addedDeities: [], deletedDeityIds: [], deletedImageSrcs: {}, addedPrayers: {}, deletedPrayerLabels: {} },
+      overridesSha: null,
+      selectedDeityId: 'hanuman'
+    };
+
+    const $ = (id) => document.getElementById(id);
+    let toastTimer = null;
+    function toast(msg, ms = 3400) {
+      const t = $('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), ms);
+    }
+
+    function escapeHtml(s) {
+      return String(s || '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+    }
+
+    function b64EncodeUtf8(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      for (const b of bytes) bin += String.fromCharCode(b);
+      return btoa(bin);
+    }
+    function b64DecodeUtf8(b64) {
+      const bin = atob(b64.replace(/\s+/g, ''));
+      const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
+      return new TextDecoder().decode(bytes);
+    }
+    function baseName(src) {
+      return String(src || '').split('?')[0].split('/').pop().toLowerCase();
+    }
+
+    async function ghFetch(path, opts = {}) {
+      const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}${path}`, {
+        ...opts,
+        headers: {
+          Accept: 'application/vnd.github+json',
+          Authorization: `Bearer ${state.token}`,
+          ...(opts.body ? { 'Content-Type': 'application/json' } : {}),
+          ...(opts.headers || {})
+        }
+      });
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err.message || `GitHub API error (${res.status})`);
+      }
+      return res.json();
+    }
+
+    async function loadJsonFile(filePath, fallback) {
+      try {
+        const res = await ghFetch(`/contents/${filePath}?ref=${BRANCH}&t=${Date.now()}`);
+        return { data: JSON.parse(b64DecodeUtf8(res.content)), sha: res.sha };
+      } catch (e) {
+        if (String(e.message).includes('404') || String(e.message).includes('Not Found')) {
+          return { data: fallback, sha: null };
+        }
+        throw e;
+      }
+    }
+
+    async function saveJsonFile(filePath, data, sha, message) {
+      const payload = {
+        message,
+        branch: BRANCH,
+        content: b64EncodeUtf8(JSON.stringify(data, null, 2) + '\n'),
+        ...(sha ? { sha } : {})
+      };
+      const res = await ghFetch(`/contents/${filePath}`, { method: 'PUT', body: JSON.stringify(payload) });
+      return res.content.sha;
+    }
+
+    async function saveOverrides(message) {
+      state.overrides.updatedAt = new Date().toISOString();
+      state.overridesSha = await saveJsonFile('catalog-overrides.json', state.overrides, state.overridesSha, message);
+    }
+
+    async function saveManifest(message) {
+      state.manifest.updatedAt = new Date().toISOString();
+      state.manifest.manifestVersion = Number(state.manifest.manifestVersion || 1) + 1;
+      state.manifestSha = await saveJsonFile('gallery-manifest.json', state.manifest, state.manifestSha, message);
+    }
+
+    function getAllDeities(includeDeleted = false) {
+      const delSet = new Set(state.overrides.deletedDeityIds || []);
+      const combined = [
+        ...(state.seed.deities || []).map((d) => ({ ...d, isRemoteAdded: false })),
+        ...(state.overrides.addedDeities || []).map((d) => ({ ...d, images: d.images || [], prayers: d.prayers || [], isRemoteAdded: true }))
+      ];
+      return includeDeleted ? combined : combined.filter((d) => !delSet.has(d.id));
+    }
+
+    async function loadAll() {
+      $('status-pill').textContent = 'Loading…';
+      const [seedRes, manRes, ovRes] = await Promise.all([
+        loadJsonFile('admin-catalog-seed.json', { deities: [] }),
+        loadJsonFile('gallery-manifest.json', { manifestVersion: 1, baseUrl: PAGES_BASE, images: {} }),
+        loadJsonFile('catalog-overrides.json', { version: 1, addedDeities: [], deletedDeityIds: [], deletedImageSrcs: {}, addedPrayers: {}, deletedPrayerLabels: {} })
+      ]);
+      state.seed = seedRes.data;
+      state.manifest = manRes.data;
+      state.manifestSha = manRes.sha;
+      state.overrides = {
+        version: 1,
+        updatedAt: ovRes.data.updatedAt || '',
+        addedDeities: ovRes.data.addedDeities || [],
+        deletedDeityIds: ovRes.data.deletedDeityIds || [],
+        deletedImageSrcs: ovRes.data.deletedImageSrcs || {},
+        addedPrayers: ovRes.data.addedPrayers || {},
+        deletedPrayerLabels: ovRes.data.deletedPrayerLabels || {}
+      };
+      state.overridesSha = ovRes.sha;
+
+      const pill = $('status-pill');
+      pill.textContent = `Connected · ${getAllDeities().length} active deities`;
+      pill.classList.add('badge-ok');
+      $('auth-card').classList.add('hidden');
+      $('admin-main').classList.remove('hidden');
+      $('btn-reload').classList.remove('hidden');
+      $('btn-logout').classList.remove('hidden');
+      renderAll();
+    }
+
+    function populateDeitySelects() {
+      const deities = getAllDeities();
+      if (!deities.find((d) => d.id === state.selectedDeityId) && deities.length) {
+        state.selectedDeityId = deities[0].id;
+      }
+      const opts = deities.map((d) => `<option value="${escapeHtml(d.id)}" ${d.id === state.selectedDeityId ? 'selected' : ''}>${escapeHtml(d.name)} (${escapeHtml(d.category)})</option>`).join('');
+      $('pic-deity-select').innerHTML = opts;
+      $('prayer-deity-select').innerHTML = opts;
+    }
+
+    function renderPictures() {
+      const id = state.selectedDeityId;
+      const deity = getAllDeities(true).find((d) => d.id === id);
+      if (!deity) return;
+
+      const delList = state.overrides.deletedImageSrcs[id] || [];
+      const delSet = new Set(delList.map(baseName));
+      const seen = new Set();
+      const allImgs = [];
+
+      const pushImg = (rawSrc, isRemote) => {
+        if (!rawSrc) return;
+        const file = baseName(rawSrc);
+        if (seen.has(file)) return;
+        seen.add(file);
+        const url = /^https?:\/\//i.test(rawSrc)
+          ? rawSrc
+          : `${PAGES_BASE}/${rawSrc.replace(/^\.\//, '').replace(/^assets\//, '')}`;
+        allImgs.push({ file, url, rawSrc, isRemote });
+      };
+
+      (deity.images || []).forEach((img) => pushImg(typeof img === 'string' ? img : `deities/${img.file || baseName(img.src)}`, false));
+      (state.manifest.images[id] || []).forEach((item) => pushImg(typeof item === 'string' ? item : item.src, true));
+
+      const active = allImgs.filter((i) => !delSet.has(i.file));
+      $('pic-grid').innerHTML = active.length
+        ? active.map((img) => `
+          <div class="img-tile">
+            <img src="${escapeHtml(img.url)}" alt="${escapeHtml(img.file)}" loading="lazy" onerror="this.src='https://sachin-imt.github.io/mantra-darshan/assets/deities/${escapeHtml(img.file)}'" />
+            <div class="img-meta">
+              <span class="img-name" title="${escapeHtml(img.file)}">${escapeHtml(img.file)}</span>
+              <button class="btn-danger" data-del-img="${escapeHtml(img.file)}" type="button">Delete</button>
+            </div>
+          </div>`).join('')
+        : '<p>No pictures yet for this deity. Upload one above!</p>';
+
+      $('pic-grid').querySelectorAll('[data-del-img]').forEach((btn) => {
+        btn.addEventListener('click', () => deleteImage(id, btn.dataset.delImg));
+      });
+
+      const delWrap = $('pic-deleted-wrap');
+      if (delList.length) {
+        delWrap.classList.remove('hidden');
+        $('pic-deleted-list').innerHTML = delList.map((f) => `
+          <div class="list-item">
+            <span class="item-sub">${escapeHtml(f)}</span>
+            <button class="btn-restore" data-res-img="${escapeHtml(f)}" type="button">Restore</button>
+          </div>`).join('');
+        $('pic-deleted-list').querySelectorAll('[data-res-img]').forEach((btn) => {
+          btn.addEventListener('click', () => restoreImage(id, btn.dataset.resImg));
+        });
+      } else {
+        delWrap.classList.add('hidden');
+      }
+    }
+
+    async function deleteImage(deityId, fileName) {
+      if (!confirm(`Hide "${fileName}" for all users?`)) return;
+      try {
+        toast('Removing picture…');
+        // Record in deletedImageSrcs so bundled images also hide immediately
+        state.overrides.deletedImageSrcs[deityId] = state.overrides.deletedImageSrcs[deityId] || [];
+        if (!state.overrides.deletedImageSrcs[deityId].some((s) => baseName(s) === baseName(fileName))) {
+          state.overrides.deletedImageSrcs[deityId].push(fileName);
+        }
+        await saveOverrides(`Admin: hide ${fileName} for ${deityId}`);
+
+        // Also remove from manifest if present
+        const list = state.manifest.images[deityId] || [];
+        const filtered = list.filter((item) => baseName(typeof item === 'string' ? item : item.src) !== baseName(fileName));
+        if (filtered.length !== list.length) {
+          state.manifest.images[deityId] = filtered;
+          await saveManifest(`Admin: remove ${fileName} from manifest`);
+        }
+        renderPictures();
+        toast('Picture removed! Live for all users in ~1 min.');
+      } catch (e) {
+        toast(`Failed: ${e.message}`, 5000);
+      }
+    }
+
+    async function restoreImage(deityId, fileName) {
+      try {
+        toast('Restoring picture…');
+        state.overrides.deletedImageSrcs[deityId] = (state.overrides.deletedImageSrcs[deityId] || [])
+          .filter((s) => baseName(s) !== baseName(fileName));
+        await saveOverrides(`Admin: restore ${fileName} for ${deityId}`);
+        renderPictures();
+        toast('Picture restored!');
+      } catch (e) {
+        toast(`Failed: ${e.message}`, 5000);
+      }
+    }
+
+    async function resizeImageToJpegBase64(file, maxDim = 1280) {
+      const bitmap = await createImageBitmap(file);
+      const scale = Math.min(1, maxDim / Math.max(bitmap.width, bitmap.height));
+      const w = Math.max(1, Math.round(bitmap.width * scale));
+      const h = Math.max(1, Math.round(bitmap.height * scale));
+      const canvas = document.createElement('canvas');
+      canvas.width = w; canvas.height = h;
+      canvas.getContext('2d').drawImage(bitmap, 0, 0, w, h);
+      const dataUrl = canvas.toDataURL('image/jpeg', 0.86);
+      return dataUrl.split(',')[1];
+    }
+
+    async function uploadImages(files) {
+      const deityId = state.selectedDeityId;
+      for (const file of files) {
+        try {
+          toast(`Uploading ${file.name}…`);
+          const b64 = await resizeImageToJpegBase64(file);
+          const fileName = `${deityId}_custom_${Date.now()}.jpg`;
+          const repoPath = `deities/${fileName}`;
+          await ghFetch(`/contents/${repoPath}`, {
+            method: 'PUT',
+            body: JSON.stringify({
+              message: `Admin: upload ${fileName}`,
+              branch: BRANCH,
+              content: b64
+            })
+          });
+          state.manifest.images[deityId] = state.manifest.images[deityId] || [];
+          state.manifest.images[deityId].push({ src: repoPath, sourceUrl: '' });
+          await saveManifest(`Admin: add ${fileName} to gallery`);
+
+          // If this deity is newly added remotely, also add thumbnail reference
+          const addedDeity = (state.overrides.addedDeities || []).find((d) => d.id === deityId);
+          if (addedDeity) {
+            addedDeity.images = addedDeity.images || [];
+            addedDeity.images.push(repoPath);
+            await saveOverrides(`Admin: link ${fileName} to new deity ${deityId}`);
+          }
+          renderPictures();
+          toast('Uploaded! Live for all users in ~1 min.');
+        } catch (e) {
+          toast(`Upload failed: ${e.message}`, 5000);
+        }
+      }
+    }
+
+    function renderPrayers() {
+      const id = state.selectedDeityId;
+      const deity = getAllDeities(true).find((d) => d.id === id);
+      if (!deity) return;
+      const delLabels = state.overrides.deletedPrayerLabels[id] || [];
+      const delSet = new Set(delLabels.map((s) => s.toLowerCase()));
+      const builtIn = (deity.prayers || []).filter((p) => !delSet.has(String(p.tabLabel).toLowerCase()) && !delSet.has(String(p.title).toLowerCase()));
+      const custom = state.overrides.addedPrayers[id] || [];
+
+      const rows = [
+        ...builtIn.map((p) => ({ ...p, isCustom: false })),
+        ...custom.map((p) => ({ ...p, isCustom: true }))
+      ];
+
+      $('prayer-list').innerHTML = rows.length
+        ? rows.map((p) => `
+          <div class="list-item">
+            <div>
+              <div class="item-title">${escapeHtml(p.title)} <span class="badge">${escapeHtml(p.tabLabel)}</span>${p.isCustom ? '<span class="badge badge-ok">Custom</span>' : ''}</div>
+              <div class="item-sub">${escapeHtml(p.nativeTitle || '')}</div>
+            </div>
+            <button class="btn-danger" data-del-pr="${escapeHtml(p.tabLabel)}" data-custom="${p.isCustom ? '1' : '0'}" type="button">Delete</button>
+          </div>`).join('')
+        : '<p>No prayers listed yet for this deity.</p>';
+
+      $('prayer-list').querySelectorAll('[data-del-pr]').forEach((btn) => {
+        btn.addEventListener('click', () => deletePrayer(id, btn.dataset.delPr, btn.dataset.custom === '1'));
+      });
+
+      const delWrap = $('prayer-deleted-wrap');
+      if (delLabels.length) {
+        delWrap.classList.remove('hidden');
+        $('prayer-deleted-list').innerHTML = delLabels.map((lbl) => `
+          <div class="list-item">
+            <span class="item-sub">${escapeHtml(lbl)}</span>
+            <button class="btn-restore" data-res-pr="${escapeHtml(lbl)}" type="button">Restore</button>
+          </div>`).join('');
+        $('prayer-deleted-list').querySelectorAll('[data-res-pr]').forEach((btn) => {
+          btn.addEventListener('click', () => restorePrayer(id, btn.dataset.resPr));
+        });
+      } else {
+        delWrap.classList.add('hidden');
+      }
+    }
+
+    async function deletePrayer(deityId, label, isCustom) {
+      if (!confirm(`Delete prayer "${label}" for all users?`)) return;
+      try {
+        toast('Removing prayer…');
+        if (isCustom) {
+          state.overrides.addedPrayers[deityId] = (state.overrides.addedPrayers[deityId] || [])
+            .filter((p) => p.tabLabel !== label);
+        } else {
+          state.overrides.deletedPrayerLabels[deityId] = state.overrides.deletedPrayerLabels[deityId] || [];
+          if (!state.overrides.deletedPrayerLabels[deityId].includes(label)) {
+            state.overrides.deletedPrayerLabels[deityId].push(label);
+          }
+        }
+        await saveOverrides(`Admin: delete prayer ${label} (${deityId})`);
+        renderPrayers();
+        toast('Prayer removed! Live in ~1 min.');
+      } catch (e) {
+        toast(`Failed: ${e.message}`, 5000);
+      }
+    }
+
+    async function restorePrayer(deityId, label) {
+      try {
+        state.overrides.deletedPrayerLabels[deityId] = (state.overrides.deletedPrayerLabels[deityId] || [])
+          .filter((l) => l !== label);
+        await saveOverrides(`Admin: restore prayer ${label} (${deityId})`);
+        renderPrayers();
+        toast('Prayer restored!');
+      } catch (e) {
+        toast(`Failed: ${e.message}`, 5000);
+      }
+    }
+
+    function renderDeities() {
+      const q = ($('deity-filter').value || '').trim().toLowerCase();
+      const active = getAllDeities().filter((d) => !q || d.name.toLowerCase().includes(q) || d.category.toLowerCase().includes(q) || d.id.toLowerCase().includes(q));
+      $('deity-count').textContent = String(getAllDeities().length);
+      $('deity-list').innerHTML = active.map((d) => `
+        <div class="list-item">
+          <div>
+            <div class="item-title">${escapeHtml(d.name)} <span class="badge">${escapeHtml(d.category)}</span>${d.isRemoteAdded ? '<span class="badge badge-ok">Added</span>' : ''}</div>
+            <div class="item-sub">${escapeHtml(d.sanskritName || '')} · ${escapeHtml(d.primaryMantra || '')}</div>
+          </div>
+          <button class="btn-danger" data-del-d="${escapeHtml(d.id)}" data-custom="${d.isRemoteAdded ? '1' : '0'}" type="button">Delete</button>
+        </div>`).join('');
+
+      $('deity-list').querySelectorAll('[data-del-d]').forEach((btn) => {
+        btn.addEventListener('click', () => deleteDeity(btn.dataset.delD, btn.dataset.custom === '1'));
+      });
+
+      const delIds = state.overrides.deletedDeityIds || [];
+      const delWrap = $('deity-deleted-wrap');
+      if (delIds.length) {
+        delWrap.classList.remove('hidden');
+        $('deity-deleted-list').innerHTML = delIds.map((id) => `
+          <div class="list-item">
+            <span class="item-sub">${escapeHtml(id)}</span>
+            <button class="btn-restore" data-res-d="${escapeHtml(id)}" type="button">Restore</button>
+          </div>`).join('');
+        $('deity-deleted-list').querySelectorAll('[data-res-d]').forEach((btn) => {
+          btn.addEventListener('click', () => restoreDeity(btn.dataset.resD));
+        });
+      } else {
+        delWrap.classList.add('hidden');
+      }
+    }
+
+    async function deleteDeity(id, isCustom) {
+      if (!confirm(`Hide deity "${id}" for all users?`)) return;
+      try {
+        toast('Removing deity…');
+        if (isCustom) {
+          state.overrides.addedDeities = state.overrides.addedDeities.filter((d) => d.id !== id);
+        } else {
+          state.overrides.deletedDeityIds = state.overrides.deletedDeityIds || [];
+          if (!state.overrides.deletedDeityIds.includes(id)) state.overrides.deletedDeityIds.push(id);
+        }
+        await saveOverrides(`Admin: delete deity ${id}`);
+        renderAll();
+        toast('Deity removed! Live in ~1 min.');
+      } catch (e) {
+        toast(`Failed: ${e.message}`, 5000);
+      }
+    }
+
+    async function restoreDeity(id) {
+      try {
+        state.overrides.deletedDeityIds = (state.overrides.deletedDeityIds || []).filter((x) => x !== id);
+        await saveOverrides(`Admin: restore deity ${id}`);
+        renderAll();
+        toast('Deity restored!');
+      } catch (e) {
+        toast(`Failed: ${e.message}`, 5000);
+      }
+    }
+
+    function renderAll() {
+      populateDeitySelects();
+      renderPictures();
+      renderPrayers();
+      renderDeities();
+      $('status-pill').textContent = `Connected · ${getAllDeities().length} active deities`;
+    }
+
+    // Event bindings
+    $('btn-connect').addEventListener('click', async () => {
+      const tok = $('token-input').value.trim();
+      if (!tok) return toast('Paste your GitHub token first');
+      state.token = tok;
+      try {
+        await loadAll();
+        localStorage.setItem(TOKEN_KEY, tok);
+        toast('Connected to Mantra Darshan content library!');
+      } catch (e) {
+        state.token = '';
+        toast(`Could not connect: ${e.message}`, 5000);
+      }
+    });
+
+    $('btn-logout').addEventListener('click', () => {
+      localStorage.removeItem(TOKEN_KEY);
+      state.token = '';
+      location.reload();
+    });
+    $('btn-reload').addEventListener('click', () => loadAll().then(() => toast('Refreshed!')));
+
+    document.querySelectorAll('.tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach((t) => t.classList.remove('active'));
+        btn.classList.add('active');
+        ['pictures', 'prayers', 'deities'].forEach((id) => {
+          $(`tab-${id}`).classList.toggle('hidden', id !== btn.dataset.tab);
+        });
+      });
+    });
+
+    $('pic-deity-select').addEventListener('change', (e) => { state.selectedDeityId = e.target.value; populateDeitySelects(); renderPictures(); renderPrayers(); });
+    $('prayer-deity-select').addEventListener('change', (e) => { state.selectedDeityId = e.target.value; populateDeitySelects(); renderPictures(); renderPrayers(); });
+    $('btn-upload-pic').addEventListener('click', () => $('pic-file-input').click());
+    $('pic-file-input').addEventListener('change', (e) => { if (e.target.files?.length) uploadImages(e.target.files); e.target.value = ''; });
+    $('deity-filter').addEventListener('input', renderDeities);
+
+    $('form-add-prayer').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const id = state.selectedDeityId;
+      const tabLabel = $('pr-tab').value.trim();
+      const title = $('pr-title').value.trim();
+      const nativeTitle = $('pr-native-title').value.trim() || title;
+      const nativeLangLabel = $('pr-lang-label').value.trim() || 'हिंदी';
+      const native = $('pr-native').value.trim();
+      const en = $('pr-en').value.trim();
+      if (!native && !en) return toast('Enter prayer text in Hindi or English');
+      try {
+        toast('Saving prayer…');
+        state.overrides.addedPrayers[id] = state.overrides.addedPrayers[id] || [];
+        state.overrides.addedPrayers[id].push({
+          id: `remote_${Date.now()}`,
+          tabLabel, title, nativeTitle, nativeLangLabel, native, en
+        });
+        await saveOverrides(`Admin: add prayer ${title} for ${id}`);
+        e.target.reset();
+        $('pr-lang-label').value = 'हिंदी';
+        renderPrayers();
+        toast('Prayer saved! Live for all users in ~1 min.');
+      } catch (err) {
+        toast(`Failed: ${err.message}`, 5000);
+      }
+    });
+
+    $('form-add-deity').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = $('d-name').value.trim();
+      const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '');
+      if (!slug) return toast('Enter a valid name');
+      try {
+        toast('Adding deity…');
+        state.overrides.addedDeities.push({
+          id: slug,
+          name,
+          sanskritName: $('d-sanskrit').value.trim() || name,
+          category: $('d-cat').value,
+          primaryMantra: $('d-mantra').value.trim(),
+          devanagariMantra: $('d-deva').value.trim() || $('d-mantra').value.trim(),
+          phrases: $('d-phrases').value.split(',').map((s) => s.trim().toLowerCase()).filter(Boolean),
+          keywords: [name.toLowerCase()],
+          images: []
+        });
+        await saveOverrides(`Admin: add deity ${name}`);
+        e.target.reset();
+        state.selectedDeityId = slug;
+        renderAll();
+        toast(`Added ${name}! Go to Pictures tab to upload photos.`);
+      } catch (err) {
+        toast(`Failed: ${err.message}`, 5000);
+      }
+    });
+
+    // Auto-connect if saved token exists
+    const saved = localStorage.getItem(TOKEN_KEY);
+    if (saved) {
+      state.token = saved;
+      loadAll().catch(() => {
+        localStorage.removeItem(TOKEN_KEY);
+        state.token = '';
+      });
+    }
+  </script>
+</body>
+</html>
