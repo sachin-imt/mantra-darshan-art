@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:50:38.221Z",
+  "generatedAt": "2027-01-01T23:01:55.316Z",
   "deities": [
     {
       "id": "hanuman",
@@ -8,6 +8,113 @@
       "category": "hindu",
       "primaryMantra": "Om Shri Hanumate Namaha",
       "devanagariMantra": "ॐ श्री हनुमते नमः",
+      "phrases": [
+        "hanumate namaha",
+        "hanumate namah",
+        "om ham hanumate",
+        "om han hanumate",
+        "om hum hanumate",
+        "hanuman they namah",
+        "han uma te",
+        "hanu mate",
+        "om anumate",
+        "anumate namah",
+        "hanuman chalisa",
+        "jai hanuman",
+        "jai bajrang bali",
+        "bajrang bali",
+        "sankat mochan",
+        "anjani putra",
+        "pavan putra",
+        "om hanumate",
+        "shri hanumate",
+        "हनुमते नमः",
+        "ॐ हं हनुमते नमः",
+        "जय हनुमान",
+        "बजरंग बली"
+      ],
+      "keywords": [
+        {
+          "word": "hanumate",
+          "weight": 13
+        },
+        {
+          "word": "hanuman",
+          "weight": 12
+        },
+        {
+          "word": "hanumanta",
+          "weight": 10
+        },
+        {
+          "word": "anumate",
+          "weight": 12
+        },
+        {
+          "word": "hanumathi",
+          "weight": 12
+        },
+        {
+          "word": "anjaneyaya",
+          "weight": 11
+        },
+        {
+          "word": "anjaneya",
+          "weight": 10
+        },
+        {
+          "word": "bajrang",
+          "weight": 10
+        },
+        {
+          "word": "bajrangbali",
+          "weight": 12
+        },
+        {
+          "word": "maruti",
+          "weight": 9
+        },
+        {
+          "word": "pavanputra",
+          "weight": 10
+        },
+        {
+          "word": "kesarinandan",
+          "weight": 10
+        },
+        {
+          "word": "sankatmochan",
+          "weight": 10
+        },
+        {
+          "word": "ramdoot",
+          "weight": 9
+        },
+        {
+          "word": "mahavir",
+          "weight": 7
+        },
+        {
+          "word": "हनुमान",
+          "weight": 12
+        },
+        {
+          "word": "हनुमते",
+          "weight": 12
+        },
+        {
+          "word": "आंजनेय",
+          "weight": 10
+        },
+        {
+          "word": "बजरंग",
+          "weight": 10
+        },
+        {
+          "word": "मारुति",
+          "weight": 9
+        }
+      ],
       "images": [
         {
           "file": "hanuman_2.jpg",
@@ -34,27 +141,42 @@
         {
           "tabLabel": "Chalisa",
           "title": "Hanuman Chalisa",
-          "nativeTitle": "श्री हनुमान चालीसा"
+          "nativeTitle": "श्री हनुमान चालीसा",
+          "nativeLangLabel": "हिंदी",
+          "native": "दोहा\nश्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।\nबरनऊँ रघुबर बिमल जसु, जो दायकु फल चारि॥\nबुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।\nबल बुधि बिद्या देहु मोहिं, हरहु कलेस बिकार॥\n\nचौपाई\n१. जय हनुमान ज्ञान गुन सागर।\nजय कपीस तिहुँ लोक उजागर॥\n\n२. राम दूत अतुलित बल धामा।\nअंजनि-पुत्र पवनसुत नामा॥\n\n३. महाबीर बिक्रम बजरंगी।\nकुमति निवार सुमति के संगी॥\n\n४. कंचन बरन बिराज सुबेसा।\nकानन कुण्डल कुंचित केसा॥\n\n५. हाथ बज्र औ ध्वजा बिराजै।\nकाँधे मूँज जनेऊ साजै॥\n\n६. संकर सुवन केसरीनंदन।\nतेज प्रताप महा जग बंदन॥\n\n७. बिद्यावान गुनी अति चातुर।\nराम काज करिबे को आतुर॥\n\n८. प्रभु चरित्र सुनिबे को रसिया।\nराम लखन सीता मन बसिया॥\n\n९. सूक्ष्म रूप धरि सियहिं दिखावा।\nबिकट रूप धरि लंक जरावा॥\n\n१०. भीम रूप धरि असुर सँहारे।\nरामचन्द्र के काज सँवारे॥\n\n११. लाय सजीवन लखन जियाये।\nश्रीरघुबीर हरषि उर लाये॥\n\n१२. रघुपति कीन्ही बहुत बड़ाई।\nतुम मम प्रिय भरतहि सम भाई॥\n\n१३. सहस बदन तुम्हरो जस गावैं।\nअस कहि श्रीपति कण्ठ लगावैं॥\n\n१४. सनकादिक ब्रह्मादि मुनीसा।\nनारद सारद सहित अहीसा॥\n\n१५. जम कुबेर दिगपाल जहाँ ते।\nकबि कोबिद कहि सके कहाँ ते॥\n\n१६. तुम उपकार सुग्रीवहिं कीन्हा।\nराम मिलाय राज पद दीन्हा॥\n\n१७. तुम्हरो मंत्र बिभीषन माना।\nलंकेस्वर भए सब जग जाना॥\n\n१८. जुग सहस्र जोजन पर भानू।\nलील्यो ताहि मधुर फल जानू॥\n\n१९. प्रभु मुद्रिका मेलि मुख माहीं।\nजलधि लाँघि गये अचरज नाहीं॥\n\n२०. दुर्गम काज जगत के जेते।\nसुगम अनुग्रह तुम्हरे तेते॥\n\n२१. राम दुआरे तुम रखवारे।\nहोत न आज्ञा बिनु पैसारे॥\n\n२२. सब सुख लहै तुम्हारी सरना।\nतुम रच्छक काहू को डर ना॥\n\n२३. आपन तेज सम्हारो आपै।\nतीनों लोक हाँक तें काँपै॥\n\n२४. भूत पिसाच निकट नहिं आवै।\nमहाबीर जब नाम सुनावै॥\n\n२५. नासै रोग हरै सब पीरा।\nजपत निरंतर हनुमत बीरा॥\n\n२६. संकट तें हनुमान छुड़ावै।\nमन क्रम बचन ध्यान जो लावै॥\n\n२७. सब पर राम तपस्वी राजा।\nतिन के काज सकल तुम साजा॥\n\n२८. और मनोरथ जो कोई लावै।\nसोइ अमित जीवन फल पावै॥\n\n२९. चारों जुग परताप तुम्हारा।\nहै परसिद्ध जगत उजियारा॥\n\n३०. साधु-संत के तुम रखवारे।\nअसुर निकन्दन राम दुलारे॥\n\n३१. अष्ट सिद्धि नौ निधि के दाता।\nअस बर दीन जानकी माता॥\n\n३२. राम रसायन तुम्हरे पासा।\nसदा रहो रघुपति के दासा॥\n\n३३. तुम्हरे भजन राम को पावै।\nजनम-जनम के दुख बिसरावै॥\n\n३४. अंतकाल रघुबर पुर जाई।\nजहाँ जन्म हरि-भक्त कहाई॥\n\n३५. और देवता चित्त न धरई।\nहनुमत सेइ सर्ब सुख करई॥\n\n३६. संकट कटै मिटै सब पीरा।\nजो सुमिरै हनुमत बलबीरा॥\n\n३७. जै जै जै हनुमान गोसाईं।\nकृपा करहु गुरुदेव की नाईं॥\n\n३८. जो सत बार पाठ कर कोई।\nछूटहि बंदि महा सुख होई॥\n\n३९. जो यह पढ़ै हनुमान चालीसा।\nहोय सिद्धि साखी गौरीसा॥\n\n४०. तुलसीदास सदा हरि चेरा।\nकीजै नाथ हृदय मँह डेरा॥\n\nदोहा\nपवनतनय संकट हरन, मंगल मूरति रूप।\nराम लखन सीता सहित, हृदय बसहु सुर भूप॥",
+          "en": "Doha\nShri Guru Charan Saroj Raj, Nij Man Mukur Sudhari\nBarnau Raghubar Bimal Jasu, Jo Dayaku Phal Chari\nBuddhiheen Tanu Janike, Sumirau Pavan Kumar\nBal Buddhi Vidya Dehu Mohi, Harahu Kalesh Vikar\n\nChaupai\n1. Jai Hanuman Gyan Gun Sagar\nJai Kapis Tihun Lok Ujagar\n\n2. Ram Doot Atulit Bal Dhama\nAnjani Putra Pavan Sut Nama\n\n3. Mahabir Bikram Bajrangi\nKumati Nivar Sumati Ke Sangi\n\n4. Kanchan Baran Biraj Subesa\nKanan Kundal Kunchit Kesa\n\n5. Hath Bajra Aur Dhwaja Birajai\nKandhe Moonj Janeu Sajai\n\n6. Shankar Suvan Kesari Nandan\nTej Pratap Maha Jag Bandan\n\n7. Vidyavan Guni Ati Chatur\nRam Kaj Karibe Ko Aatur\n\n8. Prabhu Charitra Sunibe Ko Rasiya\nRam Lakhan Sita Man Basiya\n\n9. Sukshma Roop Dhari Siyahi Dikhava\nBikat Roop Dhari Lanka Jarava\n\n10. Bhim Roop Dhari Asur Sanhare\nRamachandra Ke Kaj Sanware\n\n11. Laye Sanjivan Lakhan Jiyaye\nShri Raghubir Harashi Ur Laye\n\n12. Raghupati Kinhi Bahut Badai\nTum Mama Priya Bharat Hi Sam Bhai\n\n13. Sahas Badan Tumharo Jas Gavai\nAsa Kahi Shripati Kanth Lagavai\n\n14. Sanakadik Brahmadi Munisa\nNarad Sarad Sahit Ahisa\n\n15. Jam Kuber Digpal Jahan Te\nKabi Kobid Kahi Sake Kahan Te\n\n16. Tum Upkar Sugrivahi Kinha\nRam Milaye Rajpad Dinha\n\n17. Tumharo Mantra Vibhishan Mana\nLankeshwar Bhaye Sab Jag Jana\n\n18. Jug Sahastra Jojan Par Bhanu\nLilyo Tahi Madhur Phal Janu\n\n19. Prabhu Mudrika Meli Mukh Mahi\nJaladhi Langhi Gaye Achraj Nahi\n\n20. Durgam Kaj Jagat Ke Jete\nSugam Anugraha Tumhare Tete\n\n21. Ram Duare Tum Rakhware\nHota Na Agya Binu Paisare\n\n22. Sab Sukh Lahai Tumhari Sarna\nTum Rakshak Kahu Ko Darna\n\n23. Aapan Tej Samharo Aapai\nTeenon Lok Hank Te Kanpai\n\n24. Bhoot Pisach Nikat Nahi Aavai\nMahabir Jab Naam Sunavai\n\n25. Nasai Rog Harai Sab Peera\nJapat Nirantar Hanumat Beera\n\n26. Sankat Te Hanuman Chhudavai\nMan Kram Bachan Dhyan Jo Lavai\n\n27. Sab Par Ram Tapasvi Raja\nTin Ke Kaj Sakal Tum Saja\n\n28. Aur Manorath Jo Koi Lavai\nSoi Amit Jivan Phal Pavai\n\n29. Charon Jug Partap Tumhara\nHai Parsiddh Jagat Ujiyara\n\n30. Sadhu Sant Ke Tum Rakhware\nAsur Nikandan Ram Dulare\n\n31. Ashtasidhi Nau Nidhi Ke Data\nAsa Bar Din Janaki Mata\n\n32. Ram Rasayan Tumhare Pasa\nSada Raho Raghupati Ke Dasa\n\n33. Tumhare Bhajan Ram Ko Pavai\nJanam Janam Ke Dukh Bisravai\n\n34. Anta Kal Raghubar Pur Jayi\nJahan Janam Hari-Bhakt Kahayi\n\n35. Aur Devta Chitt Na Dharai\nHanumat Sei Sarb Sukh Karai\n\n36. Sankat Katai Mitai Sab Peera\nJo Sumirai Hanumat Balbeera\n\n37. Jai Jai Jai Hanuman Gosai\nKripa Karahu Gurudev Ki Nai\n\n38. Jo Sat Bar Path Kar Koi\nChhutahi Bandi Maha Sukh Hoi\n\n39. Jo Yah Padhai Hanuman Chalisa\nHoye Siddhi Sakhi Gaurisa\n\n40. Tulsidas Sada Hari Chera\nKijai Nath Hriday Mah Dera\n\nDoha\nPavan Tanay Sankat Haran, Mangal Murti Roop\nRam Lakhan Sita Sahit, Hriday Basahu Sur Bhoop"
         },
         {
           "tabLabel": "Aarti",
           "title": "Hanuman Aarti",
-          "nativeTitle": "श्री हनुमान आरती"
+          "nativeTitle": "श्री हनुमान आरती",
+          "nativeLangLabel": "हिंदी",
+          "native": "आरती कीजै हनुमान लला की।\nदुष्ट दलन रघुनाथ कला की॥\n\nजाके बल से गिरिवर काँपै।\nरोग दोष जाके निकट न झाँपै॥\n\nअंजनि पुत्र महा बलदाई।\nसन्तन के प्रभु सदा सहाई॥\n\nदे बीरा रघुनाथ पठाए।\nलंका जारि सिया सुधि लाए॥\n\nलंका सो कोट समुद्र सी खाई।\nजात पवनसुत बार न लाई॥\n\nलंका जारि असुर संहारे।\nसियाराम जी के काज सँवारे॥\n\nलक्ष्मण मूर्छित पड़े सकारे।\nआनि सजीवन प्राण उबारे॥\n\nपैठि पाताल तोरि जम-कारे।\nअहिरावण की भुजा उखारे॥\n\nबाएँ भुजा असुर दल मारे।\nदाहिने भुजा सन्तजन तारे॥\n\nसुर नर मुनि आरती उतारैं।\nजय जय जय हनुमान उचारैं॥\n\nकंचन थार कपूर लौ छाई।\nआरती करत अंजना माई॥\n\nजो हनुमान जी की आरती गावै।\nबसि बैकुण्ठ परम पद पावै॥\n\nलंक बिध्वंस कियो रघुनन्द।\nसकल दुख हरहु पवन नन्दन॥\n\nआरती कीजै हनुमान लला की।\nदुष्ट दलन रघुनाथ कला की॥",
+          "en": "Aarti Kije Hanuman Lala Ki\nDusht Dalan Raghunath Kala Ki\n\nJake Bal Se Girivar Kampe\nRog Dosh Jake Nikat Na Jhanke\n\nAnjani Putra Maha Baldayi\nSantan Ke Prabhu Sada Sahayi\n\nDe Bira Raghunath Pathaye\nLanka Jari Siya Sudhi Laye\n\nLanka So Kot Samudra Si Khai\nJaat Pavan Sut Baar Na Lai\n\nLanka Jari Asur Sanhare\nSiyaram Ji Ke Kaj Sanvare\n\nLakshman Murchit Pade Sakare\nAani Sanjivan Pran Ubare\n\nPaithi Patal Tori Jam-Kare\nAhiravan Ki Bhuja Ukhare\n\nBaye Bhuja Asur Dal Mare\nDahine Bhuja Sant Jan Tare\n\nSur Nar Muni Jan Aarti Utare\nJai Jai Jai Hanuman Uchare\n\nKanchan Thal Kapoor Lau Chhai\nAarti Karat Anjana Mai\n\nJo Hanuman Ji Ki Aarti Gave\nBasi Baikunth Param Pad Pave\n\nLanka Bidhvans Kiyo Raghunand\nSakal Dukh Harahu Pavan Nandan\nAarti Kije Hanuman Lala Ki\nDusht Dalan Raghunath Kala Ki"
         },
         {
           "tabLabel": "Bajrang Baan",
           "title": "Bajrang Baan",
-          "nativeTitle": "श्री बजरंग बाण"
+          "nativeTitle": "श्री बजरंग बाण",
+          "nativeLangLabel": "हिंदी",
+          "native": "दोहा\nनिश्चय प्रेम प्रतीति ते, बिनय करैं सनमान।\nतेहि के कारज सकल शुभ, सिद्ध करैं हनुमान॥\n\nचौपाई\nजय हनुमन्त सन्त हितकारी।\nसुन लीजै प्रभु अरज हमारी॥\n\nजन के काज बिलम्ब न कीजै।\nआतुर दौरि महा सुख दीजै॥\n\nजैसे कूदि सिन्धु के पारा।\nसुरसा बदन पैठि बिस्तारा॥\n\nआगे जाय लंकिनी रोका।\nमारेहु लात गई सुर लोका॥\n\nजाय बिभीषन को सुख दीन्हा।\nसीता निरखि परम पद लीन्हा॥\n\nबाग उजारि सिन्धु मँह बोरा।\nअति आतुर जम कातर तोरा॥\n\nअक्षय कुमार मारि संहारा।\nलूम लपेटि लंक को जारा॥\n\nलाह समान लंक जरि गई।\nजय जय धुनि सुरपुर नभ भई॥\n\nअब बिलम्ब केहि कारण स्वामी।\nकृपा करहु उर अन्तर्यामी॥\n\nजय जय लखन प्राण के दाता।\nआतुर ह्वै दुख करहु निपाता॥\n\nजय हनुमान जयति बल-सागर।\nसुर समूह समरथ भट नागर॥\n\nॐ हनु हनु हनु हनुमन्त हठीले।\nबैरिहि मारु बज्र की कीले॥\n\nॐ ह्रीं ह्रीं ह्रीं हनुमन्त कपीसा।\nॐ हुं हुं हुं अरि उर शीशा॥\n\nसत्य होहु हरि शपथ पाय के।\nराम दूत धरु मारु धाय के॥\n\nजय जय जय हनुमन्त अगाधा।\nदुख पावत जन केहि अपराधा॥\n\nपूजा जप तप नेम अचारा।\nनहिं जानत कछु दास तुम्हारा॥\n\nबन उपबन मग गिरि गृह माहीं।\nतुम्हरे बल हम डरपत नाहीं॥\n\nजनकसुता हरि दास कहावौं।\nताकी शपथ बिलम्ब न लावौं॥\n\nजय जय जय धुनि होत अकासा।\nसुमिरत होय दुसह दुख नासा॥\n\nचरन सरन करि जोरि मनावौं।\nयहि अवसर अब केहि गोहरावौं॥\n\nउठु उठु चलु तोहि राम दुहाई।\nपायन परौं कर जोरि मनाई॥\n\nॐ चं चं चं चं चपल चलन्ता।\nॐ हनु हनु हनु हनु हनुमन्ता॥\n\nॐ हं हं हाँक देत कपि चंचल।\nॐ सं सं सहमि पराने खल-दल॥\n\nअपने जन को तुरत उबारो।\nसुमिरत होय आनन्द हमारो॥\n\nयह बजरंग बाण जेहि मारै।\nताहि कहौ फिरि कवन उबारै॥\n\nपाठ करै बजरंग बाण की।\nहनुमत रक्षा करै प्राण की॥\n\nयह बजरंग बाण जो जापै।\nताते भूत प्रेत सब काँपै॥\n\nधूप देय जो जपै हमेसा।\nताके तन नहिं रहै कलेसा॥\n\nदोहा\nप्रेम प्रतीतिहि कपि भजै, सदा धरै उर ध्यान।\nतेहि के कारज सकल शुभ, सिद्ध करैं हनुमान॥",
+          "en": "Doha\nNishchay Prem Prateet Te, Binay Karai Sanman\nTehi Ke Karaj Sakal Shubh, Siddh Karai Hanuman\n\nChaupai\nJai Hanumant Sant Hitkari\nSun Lije Prabhu Araj Hamari\n\nJan Ke Kaj Bilamb Na Kije\nAatur Dauri Maha Sukh Dije\n\nJaise Koodi Sindhu Ke Para\nSursa Badan Paithi Bistara\n\nAage Jaya Lankini Roka\nMarehu Laat Gayi Sur Loka\n\nJaye Vibhishan Ko Sukh Dinha\nSita Nirakhi Param Pad Linha\n\nBagh Ujari Sindhu Mah Bora\nAti Aatur Jam Katar Tora\n\nAkshay Kumar Mari Sanhara\nLoom Lapeti Lanka Ko Jara\n\nLah Saman Lanka Jari Gayi\nJai Jai Dhuni Surpur Nabha Bhayi\n\nAb Bilamb Kehi Karan Swami\nKripa Karahu Ur Antaryami\n\nJai Jai Lakhan Pran Ke Data\nAatur Hoye Dukh Karahu Nipata\n\nJai Hanuman Jayati Bal Sagar\nSur Samuh Samarth Bhat Nagar\n\nOm Hanu Hanu Hanu Hanumant Hathile\nBairihi Maru Bajra Ki Kile\n\nOm Hreem Hreem Hreem Hanumant Kapisa\nOm Hum Hum Hum Ari Ur Shisha\n\nSatya Hohu Hari Shapath Paye Ke\nRam Doot Dharu Maru Dhaye Ke\n\nJai Jai Jai Hanumant Agadha\nDukh Pavat Jan Kehi Aparadha\n\nPuja Jap Tap Nem Achara\nNahi Janat Kachhu Das Tumhara\n\nBan Upaban Mag Giri Griha Mahi\nTumhare Bal Ham Darpat Nahi\n\nJanaksuta Hari Das Kahavau\nTaki Shapath Bilamb Na Lavau\n\nJai Jai Jai Dhuni Hot Akasa\nSumirat Hoye Dusah Dukh Nasa\n\nCharan Sharan Kari Jori Manavau\nYahi Avasar Ab Kehi Goharavau\n\nUthu Uthu Chalu Tohi Ram Duhai\nPayan Parau Kar Jori Manai\n\nOm Cham Cham Cham Cham Chapal Chalanta\nOm Hanu Hanu Hanu Hanu Hanumanta\n\nOm Ham Ham Hank Det Kapi Chanchal\nOm Sam Sam Sahami Parane Khal Dal\n\nApne Jan Ko Turat Ubaro\nSumirat Hoye Anand Hamaro\n\nYah Bajrang Baan Jehi Marai\nTahi Kaho Phir Kaun Ubarai\n\nPath Karai Bajrang Baan Ki\nHanumat Raksha Karai Pran Ki\n\nYah Bajrang Baan Jo Japahi\nTate Bhoot Pret Sab Kanpahi\n\nDhoop Dey Jo Japahi Hamesa\nTake Tan Nahi Rahai Kalesa\n\nDoha\nPrem Prateetihi Kapi Bhajai, Sada Dharai Ur Dhyan\nTehi Ke Karaj Sakal Shubh, Siddh Karai Hanuman"
         },
         {
           "tabLabel": "Sankat Mochan",
           "title": "Sankat Mochan Hanumanashtak",
-          "nativeTitle": "संकट मोचन हनुमानाष्टक"
+          "nativeTitle": "संकट मोचन हनुमानाष्टक",
+          "nativeLangLabel": "हिंदी",
+          "native": "१. बाल समय रवि भक्षी लियो तब, तीनहुँ लोक भयो अँधियारो।\nताहि सों त्रास भयो जग को, यह संकट काहु सों जात न टारो।\nदेवन आनि करी बिनती तब, छाड़ि दियो रवि कष्ट निवारो।\nको नहिं जानत है जग में कपि, संकटमोचन नाम तिहारो॥\n\n२. बालि की त्रास कपीस बसै गिरि, जात महाप्रभु पन्थ निहारो।\nचौंकि महामुनि शाप दियो तब, चाहिए कौन बिचार बिचारो।\nकै द्विज रूप लिवाय महाप्रभु, सो तुम दास के शोक निवारो।\nको नहिं जानत है जग में कपि, संकटमोचन नाम तिहारो॥\n\n३. अंगद के संग लेन गए सिय, खोज कपीस यह बैन उचारो।\nजीवत ना बचिहौ हम सो जु, बिना सुधि लाए इहाँ पगु धारो।\nहेरि थके तट सिन्धु सबै तब, लाए सिया-सुधि प्राण उबारो।\nको नहिं जानत है जग में कपि, संकटमोचन नाम तिहारो॥\n\n४. रावण त्रास दई सिय को सब, राक्षसी सों कही शोक निवारो।\nताहि समय हनुमान महाप्रभु, जाए महा रजनीचर मारो।\nचाहत सिय असोक सों आगि सु, दै प्रभु मुद्रिका शोक निवारो।\nको नहिं जानत है जग में कपि, संकटमोचन नाम तिहारो॥\n\n५. बान लग्यो उर लछिमन के तब, प्राण तजे सुत रावण मारो।\nलै गृह बैद्य सुषेण समेत, तबै गिरि द्रोण सु बीर उपारो।\nआनि सजीवन हाथ दै तब, लछिमन के तुम प्राण उबारो।\nको नहिं जानत है जग में कपि, संकटमोचन नाम तिहारो॥\n\n६. रावण युद्ध अजान कियो तब, नाग की फाँस सबै सिर डारो।\nश्रीरघुनाथ समेत सबै दल, मोह भयो यह संकट भारो।\nआनि खगेश तबै हनुमान जु, बन्धन काटि सु त्रास निवारो।\nको नहिं जानत है जग में कपि, संकटमोचन नाम तिहारो॥\n\n७. बन्धु समेत जबै अहिरावण, लै रघुनाथ पाताल सिधारो।\nदेबिहिं पूजि भली विधि सों बलि, देउ सबै मिलि मन्त्र बिचारो।\nजाए सहाय भयो तब ही, अहिरावण सैन्य समेत संहारो।\nको नहिं जानत है जग में कपि, संकटमोचन नाम तिहारो॥\n\n८. काज किए बड़ देवन के तुम, बीर महाप्रभु देखि बिचारो।\nकौन सो संकट मोर गरीब को, जो तुमसों नहिं जात है टारो।\nबेगि हरो हनुमान महाप्रभु, जो कछु संकट होय हमारो।\nको नहिं जानत है जग में कपि, संकटमोचन नाम तिहारो॥\n\nदोहा\nलाल देह लाली लसे, अरु धरि लाल लंगूर।\nवज्र देह दानव दलन, जय जय जय कपि सूर॥",
+          "en": "1. Bal Samay Ravi Bhakshi Liyo Tab, Tinhun Lok Bhayo Andhiyaro\nTahi So Tras Bhayo Jag Ko, Yah Sankat Kahu So Jaat Na Taro\nDevan Aani Kari Binati Tab, Chhadi Diyo Ravi Kasht Nivaro\nKo Nahi Janat Hai Jag Mein Kapi, Sankatmochan Naam Tiharo\n\n2. Bali Ki Tras Kapis Basai Giri, Jat Mahaprabhu Panth Niharo\nChaunki Mahamuni Shap Diyo Tab, Chahiye Kaun Bichar Bicharo\nKai Dwij Roop Livaya Mahaprabhu, So Tum Das Ke Shok Nivaro\nKo Nahi Janat Hai Jag Mein Kapi, Sankatmochan Naam Tiharo\n\n3. Angad Ke Sang Len Gaye Siya, Khoj Kapis Yah Bain Ucharo\nJeevat Na Bachihau Ham So Ju, Bina Sudhi Laye Ihan Pagu Dharo\nHeri Thake Tat Sindhu Sabai Tab, Laye Siya Sudhi Pran Ubaro\nKo Nahi Janat Hai Jag Mein Kapi, Sankatmochan Naam Tiharo\n\n4. Ravan Tras Dai Siya Ko Sab, Rakshasi So Kahi Shok Nivaro\nTahi Samay Hanuman Mahaprabhu, Jaye Maha Rajnichar Maro\nChahat Siya Asok So Aagi Su, Dai Prabhu Mudrika Shok Nivaro\nKo Nahi Janat Hai Jag Mein Kapi, Sankatmochan Naam Tiharo\n\n5. Ban Lagyo Ur Lachhiman Ke Tab, Pran Taje Sut Ravan Maro\nLai Griha Baidya Sushena Sameta, Tabai Giri Drona Su Beera Uparo\nAani Sanjivan Haath Dai Tab, Lachhiman Ke Tum Pran Ubaro\nKo Nahi Janat Hai Jag Mein Kapi, Sankatmochan Naam Tiharo\n\n6. Ravan Yuddha Ajan Kiyo Tab, Naag Ki Phans Sabai Sir Daro\nShri Raghunath Sameta Sabai Dal, Moha Bhayo Yah Sankat Bharo\nAani Khagesh Tabai Hanuman Ju, Bandhan Kati Su Tras Nivaro\nKo Nahi Janat Hai Jag Mein Kapi, Sankatmochan Naam Tiharo\n\n7. Bandhu Sameta Jabai Ahiravan, Lai Raghunath Patal Sidharo\nDevihi Puji Bhali Vidhi So Bali, Deu Sabai Mili Mantra Bicharo\nJaye Sahay Bhayo Tab Hi, Ahiravan Sainya Sameta Sanharo\nKo Nahi Janat Hai Jag Mein Kapi, Sankatmochan Naam Tiharo\n\n8. Kaj Kiye Bad Devan Ke Tum, Beer Mahaprabhu Dekhi Bicharo\nKaun So Sankat Mor Garib Ko, Jo Tumso Nahi Jat Hai Taro\nBegi Haro Hanuman Mahaprabhu, Jo Kachhu Sankat Hoye Hamaro\nKo Nahi Janat Hai Jag Mein Kapi, Sankatmochan Naam Tiharo\n\nDoha\nLal Deh Lali Lase, Aru Dhari Lal Langur\nBajra Deh Danav Dalan, Jai Jai Jai Kapi Sur"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Hanuman Beej Mantra",
-          "nativeTitle": "श्री हनुमान बीज मंत्र"
+          "nativeTitle": "श्री हनुमान बीज मंत्र",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ हं हनुमते नमः॥\nॐ श्री हनुमते नमः॥\n\nमनोजवं मारुततुल्यवेगं\nजितेन्द्रियं बुद्धिमतां वरिष्ठम्।\nवातात्मजं वानरयूथमुख्यं\nश्रीरामदूतं शरणं प्रपद्ये॥",
+          "en": "Om Ham Hanumate Namaha\nOm Shri Hanumate Namaha\n\nManojavam Maruta Tulya Vegam\nJitendriyam Buddhimatam Varishtham\nVatatmajam Vanara Yutha Mukhyam\nShriramadutam Sharanam Prapadye"
         }
       ]
     },
@@ -65,6 +187,127 @@
       "category": "hindu",
       "primaryMantra": "Om Namah Shivaya",
       "devanagariMantra": "ॐ नमः शिवाय",
+      "phrases": [
+        "om namah shivaya",
+        "om hraum namah shivaya",
+        "namah shivay",
+        "namah shiva",
+        "har har mahadev",
+        "om nushwa",
+        "om nushva",
+        "om nama shiva",
+        "om nam shivaya",
+        "om tryambakam yajamahe",
+        "mahamrityunjaya",
+        "jai bholenath",
+        "bam bam bhole",
+        "नमः शिवाय",
+        "हर हर महादेव",
+        "त्र्यम्बकं यजामहे",
+        "भोलेनाथ"
+      ],
+      "keywords": [
+        {
+          "word": "shivaya",
+          "weight": 12
+        },
+        {
+          "word": "shivay",
+          "weight": 12
+        },
+        {
+          "word": "shiva",
+          "weight": 11
+        },
+        {
+          "word": "shiv",
+          "weight": 10
+        },
+        {
+          "word": "nushwa",
+          "weight": 12
+        },
+        {
+          "word": "nushva",
+          "weight": 12
+        },
+        {
+          "word": "namashiva",
+          "weight": 13
+        },
+        {
+          "word": "namshiva",
+          "weight": 13
+        },
+        {
+          "word": "mahadev",
+          "weight": 12
+        },
+        {
+          "word": "mahadeva",
+          "weight": 12
+        },
+        {
+          "word": "bholenath",
+          "weight": 11
+        },
+        {
+          "word": "shankar",
+          "weight": 10
+        },
+        {
+          "word": "shambho",
+          "weight": 11
+        },
+        {
+          "word": "neelkanth",
+          "weight": 10
+        },
+        {
+          "word": "tryambakam",
+          "weight": 12
+        },
+        {
+          "word": "rudra",
+          "weight": 10
+        },
+        {
+          "word": "rudraya",
+          "weight": 10
+        },
+        {
+          "word": "maheshwara",
+          "weight": 10
+        },
+        {
+          "word": "nataraja",
+          "weight": 10
+        },
+        {
+          "word": "mrityunjaya",
+          "weight": 10
+        },
+        {
+          "word": "शिव",
+          "weight": 12
+        },
+        {
+          "word": "शिवाय",
+          "weight": 12
+        },
+        {
+          "word": "महादेव",
+          "weight": 12
+        },
+        {
+          "word": "शंकर",
+          "weight": 10
+        },
+        {
+          "word": "रुद्र",
+          "weight": 10
+        }
+      ],
       "images": [
         {
           "file": "shiva_drive_1.jpg",
@@ -86,27 +329,42 @@
         {
           "tabLabel": "Om Jai Shiv",
           "title": "Om Jai Shiv Omkara",
-          "nativeTitle": "श्री शिव आरती (ॐ जय शिव ओंकारा)"
+          "nativeTitle": "श्री शिव आरती (ॐ जय शिव ओंकारा)",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ जय शिव ओंकारा, स्वामी जय शिव ओंकारा।\nब्रह्मा, विष्णु, सदाशिव, अर्द्धांगी धारा॥\nॐ जय शिव ओंकारा॥\n\nएकानन चतुरानन पंचानन राजे।\nहंसासन गरुड़ासन वृषवाहन साजे॥\nॐ जय शिव ओंकारा॥\n\nदो भुज चार चतुर्भुज दसभुज अति सोहे।\nतीनों रूप निरखते त्रिभुवन जन मोहे॥\nॐ जय शिव ओंकारा॥\n\nअक्षमाला वनमाला मुण्डमाला धारी।\nत्रिपुरारी कंसारी कर माला धारी॥\nॐ जय शिव ओंकारा॥\n\nश्वेताम्बर पीताम्बर बाघम्बर अंगे।\nसनकादिक ब्रह्मादिक भूतादिक संगे॥\nॐ जय शिव ओंकारा॥\n\nकर के मध्य कमण्डलु चक्र त्रिशूल धारी।\nसुखकर्ता दुखहर्ता जगपालनकारी॥\nॐ जय शिव ओंकारा॥\n\nब्रह्मा विष्णु सदाशिव जानत अविवेका।\nप्रणवाक्षर के मध्ये ये तीनों एका॥\nॐ जय शिव ओंकारा॥\n\nकाशी में विश्वनाथ बिराजें, नन्दी ब्रह्मचारी।\nनित उठ भोग लगावत, महिमा अति भारी॥\nॐ जय शिव ओंकारा॥\n\nत्रिगुणस्वामी जी की आरती जो कोई नर गावे।\nकहत शिवानन्द स्वामी मनवाँछित फल पावे॥\nॐ जय शिव ओंकारा॥",
+          "en": "Om Jai Shiv Omkara, Swami Jai Shiv Omkara\nBrahma Vishnu Sadashiva, Ardhangi Dhara\nOm Jai Shiv Omkara\n\nEkanan Chaturanan, Panchanan Raje\nHamsanan Garudasan, Vrishvahan Saje\nOm Jai Shiv Omkara\n\nDo Bhuj Char Chaturbhuj, Dash Bhuj Ati Sohe\nTinon Roop Nirakhta, Tribhuvan Jan Mohe\nOm Jai Shiv Omkara\n\nAkshamala Vanmala, Mundmala Dhari\nTripurari Kansari, Kar Mala Dhari\nOm Jai Shiv Omkara\n\nShvetambar Pitambar, Baghambar Ange\nSanakadik Brahmadik, Bhutadik Sange\nOm Jai Shiv Omkara\n\nKar Ke Madhya Kamandalu, Chakra Trishul Dhari\nSukh Karta Dukh Harta, Jag Palan Kari\nOm Jai Shiv Omkara\n\nBrahma Vishnu Sadashiva, Janat Aviveka\nPranavakshar Ke Madhye, Ye Tinon Eka\nOm Jai Shiv Omkara\n\nKashi Mein Vishwanath Biraje, Nandi Brahmachari\nNit Uth Bhog Lagavat, Mahima Ati Bhari\nOm Jai Shiv Omkara\n\nTrigun Swami Ki Aarti, Jo Koi Nar Gave\nKahat Shivanand Swami, Manvanchhit Phal Pave\nOm Jai Shiv Omkara"
         },
         {
           "tabLabel": "Mahamrityunjaya",
           "title": "Maha Mrityunjaya Mantra",
-          "nativeTitle": "महामृत्युंजय महामंत्र"
+          "nativeTitle": "महामृत्युंजय महामंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ त्र्यम्बकं यजामहे\nसुगन्धिं पुष्टिवर्धनम्।\nउर्वारुकमिव बन्धनान्\nमृत्योर्मुक्षीय मामृतात्॥\n\nॐ शान्तिः शान्तिः शान्तिः॥",
+          "en": "Om Tryambakam Yajamahe\nSugandhim Pushtivardhanam\nUrvarukamiva Bandhanan\nMrityor Mukshiya Maamritat\n\nOm Shanti Shanti Shantih"
         },
         {
           "tabLabel": "Rudrashtakam",
           "title": "Sri Rudrashtakam",
-          "nativeTitle": "श्री रुद्राष्टकम्"
+          "nativeTitle": "श्री रुद्राष्टकम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. नमामीशमीशान निर्वाणरूपं\nविभुं व्यापकं ब्रह्मवेदस्वरूपम्।\nनिजं निर्गुणं निर्विकल्पं निरीहं\nचिदाकाशमाकाशवासं भजेऽहम्॥\n\n२. निराकारमोंकारमूलं तुरीयं\nगिरा ज्ञान गोतीतमीशं गिरीशम्।\nकरालं महाकालकालं कृपालं\nगुणागारसंसारपारं नतोऽहम्॥\n\n३. तुषाराद्रिसंकाशगौरं गम्भीरं\nमनोभूतकोटिप्रभाश्रीशरीरम्।\nस्फुरन्मौलिकल्लोलिनी चारुगङ्गा\nलसद्भालबालेन्दु कण्ठे भुजङ्गा॥\n\n४. चलत्कुण्डलं भ्रूसुनेत्रं विशालं\nप्रसन्नाननं नीलकण्ठं दयालम्।\nमृगाधीशचर्माम्बरं मुण्डमालं\nप्रियं शंकरं सर्वनाथं भजामि॥\n\n५. प्रचण्डं प्रकृष्टं प्रगल्भं परेशं\nअखण्डं अजं भानुकोटिप्रकाशम्।\nत्रयः शूलनिर्मूलनं शूलपाणिं\nभजेऽहं भवानीपतिं भावगम्यम्॥\n\n६. कलातीत कल्याण कल्पान्तकारी\nसदा सज्जनानन्ददाता पुरारी।\nचिदानन्दसन्दोह मोहापहारी\nप्रसीद प्रसीद प्रभो मन्मथारी॥\n\n७. न यावद् उमानाथपादारविन्दं\nभजन्तीह लोके परे वा नराणाम्।\nन तावत्सुखं शान्ति सन्तापनाशं\nप्रसीद प्रभो सर्वभूताधिवासम्॥\n\n८. न जानामि योगं जपं नैव पूजां\nनतोऽहं सदा सर्वदा शम्भु तुभ्यम्।\nजराजन्मदुःखौघतातप्यमानं\nप्रभो पाहि आपन्नमामीश शम्भो॥\n\nफलश्रुति\nरुद्राष्टकमिदं प्रोक्तं विप्रेण हरतोषये।\nये पठन्ति नरा भक्त्या तेषां शम्भुः प्रसीदति॥",
+          "en": "1. Namamisha Mishana Nirvana Rupam\nVibhum Vyapakam Brahma Veda Svarupam\nNijam Nirgunam Nirvikalpam Niriham\nChidakasha Makasha Vasam Bhaje Ham\n\n2. Nirakara Monkara Mulam Turiyam\nGira Gnana Gotita Misham Girisham\nKaralam Maha Kala Kalam Kripalam\nGunagara Samsara Param Nato Ham\n\n3. Tusharadri Sankasha Gauram Gambhiram\nManobhuta Koti Prabha Shri Shariram\nSphuran Mauli Kallolini Charu Ganga\nLasad Bhala Balendu Kanthe Bhujanga\n\n4. Chalat Kundalam Bhru Sunetram Vishalam\nPrasannananam Nilakantham Dayalam\nMrigadhisha Charmambaram Mundamalam\nPriyam Shankaram Sarvanatham Bhajami\n\n5. Prachandam Prakrishtam Pragalbham Paresham\nAkhandam Ajam Bhanukoti Prakasham\nTrayah Shula Nirmulanam Shula Panim\nBhaje Ham Bhavanipatim Bhava Gamyam\n\n6. Kalatita Kalyana Kalpanta Kari\nSada Satchidananda Data Purari\nChidananda Sandoha Mohapahari\nPrasida Prasida Prabho Manmathari\n\n7. Na Yavad Umanatha Padaravindam\nBhajantiha Loke Pare Va Naranam\nNa Tavat Sukham Shanti Santapa Nasham\nPrasida Prabho Sarva Bhutadhivasam\n\n8. Na Janami Yogam Japam Naiva Pujam\nNato Ham Sada Sarvada Shambhu Tubhyam\nJara Janma Dukhaugha Tatapyamanam\nPrabho Pahi Apanna Mamisha Shambho\n\nPhala Shruti\nRudrashtakam Idam Proktam Viprena Hara Toshaye\nYe Pathanti Nara Bhaktya Tesham Shambhuh Prasidati"
         },
         {
           "tabLabel": "Panchakshara",
           "title": "Shiva Panchakshara Stotram",
-          "nativeTitle": "श्री शिव पंचाक्षर स्तोत्रम्"
+          "nativeTitle": "श्री शिव पंचाक्षर स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. नागेन्द्रहाराय त्रिलोचनाय\nभस्माङ्गरागाय महेश्वराय।\nनित्याय शुद्धाय दिगम्बराय\nतस्मै नकाराय नमः शिवाय॥\n\n२. मन्दाकिनीसलिलचन्दनचर्चिताय\nनन्दीश्वरप्रमथनाथमहेश्वराय।\nमन्दारपुष्पबहुपुष्पसुपूजिताय\nतस्मै मकाराय नमः शिवाय॥\n\n३. शिवाय गौरीवदनाब्जवृन्द\nसूर्याय दक्षाध्वरनाशकाय।\nश्रीनीलकण्ठाय वृषध्वजाय\nतस्मै शिकाराय नमः शिवाय॥\n\n४. वसिष्ठकुम्भोद्भवगौतमाद्य\nमुनीन्द्रदेवार्चितशेखराय।\nचन्द्रार्कवैश्वानरलोचनाय\nतस्मै वकाराय नमः शिवाय॥\n\n५. यक्षस्वरूपाय जटाधराय\nपिनाकहस्ताय सनातनाय।\nदिव्याय देवाय दिगम्बराय\nतस्मै यकाराय नमः शिवाय॥\n\nफलश्रुति\nपञ्चाक्षरमिदं पुण्यं यः पठेच्छिवसंनिधौ।\nशिवलोकमवाप्नोति शिवेन सह मोदते॥",
+          "en": "1. Nagendra Haraya Trilochanaya\nBhasmanga Ragaya Maheshvaraya\nNityaya Shuddhaya Digambaraya\nTasmai Na Karaya Namah Shivaya\n\n2. Mandakini Salila Chandana Charchitaya\nNandishvara Pramathanatha Maheshvaraya\nMandara Pushpa Bahupushpa Supujitaya\nTasmai Ma Karaya Namah Shivaya\n\n3. Shivaya Gauri Vadanabja Vrinda\nSuryaya Dakshadhvara Nashakaya\nShri Nilakanthaya Vrishadhvajaya\nTasmai Shi Karaya Namah Shivaya\n\n4. Vasishtha Kumbhodbhava Gautamadya\nMunindra Devarchita Shekharaya\nChandrarka Vaishvanara Lochanaya\nTasmai Va Karaya Namah Shivaya\n\n5. Yaksha Svarupaya Jata Dharaya\nPinaka Hastaya Sanatanaya\nDivyaya Devaya Digambaraya\nTasmai Ya Karaya Namah Shivaya\n\nPhala Shruti\nPanchaksharam Idam Punyam Yah Pathet Shiva Sannidhau\nShivalokam Avapnoti Shivena Saha Modate"
         },
         {
           "tabLabel": "Shiv Tandava",
           "title": "Shiv Tandava Stotram",
-          "nativeTitle": "श्री शिव ताण्डव स्तोत्रम्"
+          "nativeTitle": "श्री शिव ताण्डव स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. जटाटवीगलज्जलप्रवाहपावितस्थले\nगलेऽवलम्ब्य लम्बितां भुजङ्गतुङ्गमालिकाम्।\nडमड्डमड्डमड्डमन्निनादवड्डमर्वयं\nचकार चण्डताण्डवं तनोतु नः शिवः शिवम्॥\n\n२. जटाकटाहसम्भ्रमभ्रमन्निलिम्पनिर्झरी\nविलोलवीचिवल्लरीविराजमानमूर्धनि।\nधगद्धगद्धगज्ज्वलल्ललाटपट्टपावके\nकिशोरचन्द्रशेखरे रतिः प्रतिक्षणं मम॥\n\n३. धराधरेन्द्रनन्दिनीविलासबन्धुबन्धुर\nस्फुरद्दिगन्तसन्ततिप्रमोदमानमानसे।\nकृपाकटाक्षधोरणीनिरुद्धदुर्धरापदि\nक्वचिद्दिगम्बरे मनो विनोदमेतु वस्तुनि॥\n\n४. जटाभुजङ्गपिङ्गलस्फुरत्फणामणिप्रभा\nकदम्बकुङ्कुमद्रवप्रलिप्तदिग्वधूमुखे।\nमदान्धसिन्धुरस्फुरत्त्वगुत्तरीयमेदुरे\nमनो विनोदमद्भुतं बिभर्तु भूतभर्तरि॥\n\n५. सहस्रलोचनप्रभृत्यशेषलेखशेखर\nप्रसूनधूलिधोरणीविधूसराङ्घ्रिपीठभूः।\nभुजङ्गराजमालया निबद्धजाटजूटकः\nश्रियै चिराय जायतां चकोरबन्धुशेखरः॥\n\n६. ललाटचत्वरज्वलद्धनञ्जयस्फुलिङ्गभा\nनिपीतपञ्चसायकं नमन्निलिम्पनायकम्।\nसुधामयूखलेखया विराजमानशेखरं\nमहाकपालिसम्पदे शिरोजटालमस्तु नः॥\n\n७. करालभालपट्टिकाधगद्धगद्धगज्ज्वलत्\nधनञ्जयाहुतीकृतप्रचण्डपञ्चसायके।\nधराधरेन्द्रनन्दिनीकुचाग्रचित्रपत्रक\nप्रकल्पनैकशिल्पिनि त्रिलोचने रतिर्मम॥\n\n८. नवीनमेघमण्डली निरुद्धदुर्धरस्फुरत्\nकुहूनिशीथिनीतमःप्रबन्धबद्धकन्धरः।\nनिलिम्पनिर्झरीधरस्तनोतु कृत्तिसिन्धुरः\nकलानिधानबन्धुरः श्रियं जगद्धुरन्धरः॥\n\n९. प्रफुल्लनीलपङ्कजप्रपञ्चकालिमप्रभा\nवलम्बिकण्ठकन्दलीरुचिप्रबद्धकन्धरम्।\nस्मरच्छिदं पुरच्छिदं भवच्छिदं मखच्छिदं\nगजच्छिदान्धकच्छिदं तमन्तकच्छिदं भजे॥\n\n१०. अखर्वसर्वमङ्गलाकलाकदम्बमञ्जरी\nरसप्रवाहमाधुरीविजृम्भणामधुव्रतम्।\nस्मरान्तकं पुरान्तकं भवान्तकं मखान्तकं\nगजान्तकान्धकान्तकं तमन्तकान्तकं भजे॥\n\n११. जयत्वदभ्रविभ्रमभ्रमद्भुजङ्गमश्वसत्\nविनिर्गमत्क्रमस्फुरत्करालभालहव्यवाट्।\nधिमिद्धिमिद्धिमिध्वनन्मृदङ्गतुङ्गमङ्गल\nध्वनिक्रमप्रवर्तितप्रचण्डताण्डवः शिवः॥\n\n१२. दृषद्विचित्रतल्पयोर्भुजङ्गमौक्तिकस्रजोर्\nगरिष्ठरत्नलोष्ठयोः सुहृद्विपक्षपक्षयोः।\nतृणारविन्दचक्षुषोः प्रजामहीमहेन्द्रयोः\nसमप्रवृत्तिकः कदा सदाशिवं भजाम्यहम्॥\n\n१३. कदा निलिम्पनिर्झरीनिकुञ्जकोटरे वसन्\nविमुक्तदुर्मतिः सदा शिरःस्थमञ्जलिं वहन्।\nविमुक्तलोललोचनो ललामभाललग्नकः\nशिवेति मन्त्रमुच्चरन् कदा सुखी भवाम्यहम्॥\n\n१४. इदं हि नित्यमेवमुक्तमुत्तमोत्तमं स्तवं\nपठन्स्मरन्ब्रुवन्नरो विशुद्धिमेति सन्ततम्।\nहरे गुरौ सुभक्तिमाशु याति नान्यथा गतिं\nविमोहनं हि देहिनां सुशङ्करस्य चिन्तनम्॥\n\n१५. पूजावसानसमये दशवक्त्रगीतं\nयः शम्भुपूजनपरं पठति प्रदोषे।\nतस्य स्थिरां रथगजेन्द्रतुरङ्गयुक्तां\nलक्ष्मीं सदैव सुमुखीं प्रददाति शम्भुः॥",
+          "en": "1. Jatatavi Galajjala Pravaha Pavitasthale\nGalevalambya Lambitam Bhujangatunga Malikam\nDamad Damad Damad Dama Ninada Vadamarvayam\nChakara Chanda Tandavam Tanotu Nah Shivah Shivam\n\n2. Jata Kataha Sambhrama Bhramannilimpa Nirjhari\nVilola Vichi Vallari Virajamana Murdhani\nDhagad Dhagad Dhagajjvalal Lalata Patta Pavake\nKishora Chandra Shekhare Ratih Pratikshanam Mama\n\n3. Dharadharendra Nandini Vilasa Bandhu Bandhura\nSphurad Diganta Santati Pramoda Mana Manase\nKripa Kataksha Dhorani Niruddha Durdharapadi\nKvachid Digambare Mano Vinodam Etu Vastuni\n\n4. Jata Bhujanga Pingala Sphurat Phana Mani Prabha\nKadamba Kunkuma Drava Pralipta Digvadhu Mukhe\nMadandha Sindhurah Sphurattvag Uttariya Medure\nMano Vinodam Adbhutam Bibhartu Bhuta Bhartari\n\n5. Sahasra Lochana Prabhrityashesa Lekha Shekhara\nPrasuna Dhuli Dhorani Vidhusaranghri Pithabhuh\nBhujangaraja Malaya Nibaddha Jata Jutaka\nShriyai Chiraya Jayatam Chakora Bandhu Shekharah\n\n6. Lalata Chatvarajvalad Dhananjaya Sphulingabha\nNipita Panchasayakam Namannilimpa Nayakam\nSudha Mayukha Lekhaya Virajamana Shekharam\nMaha Kapali Sampade Shiro Jatalam Astu Nah\n\n7. Karala Bhala Pattika Dhagad Dhagad Dhagajjvalad\nDhananjaya Ahutikrita Prachanda Panchasayake\nDharadharendra Nandini Kuchagra Chitra Patraka\nPrakalpanaika Shilpini Trilochane Ratir Mama\n\n8. Navina Megha Mandali Niruddha Durdhara Sphurat\nKuhu Nishithini Tamah Prabandha Baddha Kandharah\nNilimpa Nirjhari Dharastanotu Kritti Sindhurah\nKala Nidhana Bandhurah Shriyam Jagad Dhurandharah\n\n9. Praphulla Nila Pankaja Prapancha Kalima Prabha\nValambi Kantha Kandali Ruchiprabaddha Kandharam\nSmarachchhidam Purachchhidam Bhavachchhidam Makhachchhidam\nGajachchhidandhakachchhidam Tamantakachchhidam Bhaje\n\n10. Akharva Sarva Mangala Kala Kadamba Manjari\nRasa Pravaha Madhuri Vijrimbhana Madhuvratam\nSmarantakam Purantakam Bhavantakam Makhantakam\nGajantakandhakantakam Tamantakantakam Bhaje\n\n11. Jayatvadabhra Vibhrama Bhramad Bhujanga Mashvasa\nDvinirgamat Krama Sphurat Karala Bhala Havyavat\nDhimid Dhimid Dhimidhvanan Mridanga Tunga Mangala\nDhvani Krama Pravartita Prachanda Tandavah Shivah\n\n12. Drishad Vichitra Talpayor Bhujanga Mauktika Srajor\nGarishtha Ratna Loshthayoh Suhrid Vipaksha Pakshayoh\nTrinaravinda Chakshushoh Praja Mahimahendrayoh\nSama Pravrittikah Kada Sadashivam Bhajamyaham\n\n13. Kada Nilimpa Nirjhari Nikunja Kotare Vasan\nVimukta Durmatih Sada Shirah Sthamanjalim Vahan\nVimukta Lola Lochano Lalama Bhala Lagnakah\nShiveti Mantram Uchcharan Kada Sukhi Bhavamyaham\n\n14. Idam Hi Nityam Eva Mukta Muttamottamam Stavam\nPathan Smaran Bruvan Naro Vishuddhim Eti Santatam\nHare Gurau Subhaktim Ashu Yati Nanyatha Gatim\nVimohanam Hi Dehinam Sushankarasya Chintanam\n\n15. Puja Vasana Samaye Dashavaktra Gitam\nYah Shambhu Pujana Param Pathati Pradoshe\nTasya Sthiram Ratha Gajendra Turanga Yuktam\nLakshmim Sadaiva Sumukhim Pradadati Shambhuh"
         }
       ]
     },
@@ -117,6 +375,134 @@
       "category": "hindu",
       "primaryMantra": "Om Gam Ganapataye Namaha",
       "devanagariMantra": "ॐ गं गणपतये नमः",
+      "phrases": [
+        "gam ganapataye namaha",
+        "ganapataye namah",
+        "om gammam gannapateanamaha",
+        "gannapateanamaha",
+        "om gum ganapataye",
+        "om gum gantapaye",
+        "gantapaye namah",
+        "om gammam",
+        "jaidev jaidev jai mangal murti",
+        "jai dev jai dev jai mangal murti",
+        "jai mangal murti",
+        "mangal murti",
+        "sukharta dokkharata dhyachah vaiknachi",
+        "sukharta dokkharata",
+        "sukh karta dukh harta",
+        "vaiknachi",
+        "vakratunda mahakaya",
+        "ganpati bappa morya",
+        "shri ganeshaya namaha",
+        "om ganeshaya",
+        "गं गणपतये नमः",
+        "वक्रतुण्ड महाकाय",
+        "गणपति बप्पा मोरया",
+        "जय देव जय देव जय मंगल मूर्ति"
+      ],
+      "keywords": [
+        {
+          "word": "ganapataye",
+          "weight": 13
+        },
+        {
+          "word": "gannapateanamaha",
+          "weight": 15
+        },
+        {
+          "word": "gannapate",
+          "weight": 14
+        },
+        {
+          "word": "gantapaye",
+          "weight": 14
+        },
+        {
+          "word": "jaidev",
+          "weight": 14
+        },
+        {
+          "word": "sukharta",
+          "weight": 15
+        },
+        {
+          "word": "dokkharata",
+          "weight": 15
+        },
+        {
+          "word": "vaiknachi",
+          "weight": 15
+        },
+        {
+          "word": "ganpati",
+          "weight": 12
+        },
+        {
+          "word": "ganapati",
+          "weight": 12
+        },
+        {
+          "word": "ganesha",
+          "weight": 12
+        },
+        {
+          "word": "ganesh",
+          "weight": 11
+        },
+        {
+          "word": "ganeshaya",
+          "weight": 12
+        },
+        {
+          "word": "vinayaka",
+          "weight": 11
+        },
+        {
+          "word": "vinayak",
+          "weight": 10
+        },
+        {
+          "word": "vakratunda",
+          "weight": 11
+        },
+        {
+          "word": "vighnaharta",
+          "weight": 11
+        },
+        {
+          "word": "gajanana",
+          "weight": 10
+        },
+        {
+          "word": "lambodara",
+          "weight": 10
+        },
+        {
+          "word": "ekadanta",
+          "weight": 10
+        },
+        {
+          "word": "morya",
+          "weight": 9
+        },
+        {
+          "word": "गणेश",
+          "weight": 12
+        },
+        {
+          "word": "गणपतये",
+          "weight": 13
+        },
+        {
+          "word": "गणपति",
+          "weight": 12
+        },
+        {
+          "word": "विनायक",
+          "weight": 10
+        }
+      ],
       "images": [
         {
           "file": "ganesha_1.jpg",
@@ -128,27 +514,42 @@
         {
           "tabLabel": "Jai Ganesh",
           "title": "Ganesh Aarti (Jai Ganesh Deva)",
-          "nativeTitle": "श्री गणेश आरती (जय गणेश देवा)"
+          "nativeTitle": "श्री गणेश आरती (जय गणेश देवा)",
+          "nativeLangLabel": "हिंदी",
+          "native": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥\n\nजय गणेश, जय गणेश, जय गणेश देवा।\nमाता जाकी पार्वती, पिता महादेवा॥\n\nएक दन्त दयावन्त, चार भुजा धारी।\nमाथे सिन्दूर सोहै, मूसे की सवारी॥\n\nपान चढ़े फल चढ़े, और चढ़े मेवा।\nलड्डुअन का भोग लगे, सन्त करें सेवा॥\n\nअन्धन को आँख देत, कोढ़ियन को काया।\nबाँझन को पुत्र देत, निर्धन को माया॥\n\nसूर श्याम शरण आए, सफल कीजे सेवा।\nमाता जाकी पार्वती, पिता महादेवा॥\nजय गणेश, जय गणेश, जय गणेश देवा॥",
+          "en": "Vakratunda Mahakaya Suryakoti Samaprabha\nNirvighnam Kuru Me Deva Sarvakaryeshu Sarvada\n\nJai Ganesh Jai Ganesh Jai Ganesh Deva\nMata Jaki Parvati, Pita Mahadeva\n\nEkadant Dayavant Char Bhuja Dhari\nMathe Sindoor Sohe, Muse Ki Savari\n\nPaan Chadhe Phool Chadhe, Aur Chadhe Mewa\nLadduan Ka Bhog Lage, Sant Karein Seva\n\nAndhan Ko Aankh Det, Kodhiyan Ko Kaya\nBanjhan Ko Putra Det, Nirdhan Ko Maya\n\nSoor Shyam Sharan Aaye, Safal Kije Seva\nMata Jaki Parvati, Pita Mahadeva\nJai Ganesh Jai Ganesh Jai Ganesh Deva"
         },
         {
           "tabLabel": "Sukh Karta",
           "title": "Sukh Karta Dukh Harta",
-          "nativeTitle": "सुखकर्ता दुखहर्ता आरती"
+          "nativeTitle": "सुखकर्ता दुखहर्ता आरती",
+          "nativeLangLabel": "हिंदी / मराठी",
+          "native": "१. सुखकर्ता दुखहर्ता, वार्ता विघ्नाची।\nनुरवी पुरवी प्रेम, कृपा जयाची॥\nसर्वांगी सुन्दर, उटी शेंदुराची।\nकंठी झळके माळ, मुक्ताफळांची॥\n\nजय देव जय देव, जय मंगल मूर्ति।\nदर्शनमात्रे मन कामना पूर्ति॥\n\n२. रत्नखचित फरा, तुज गौरीकुमरा।\nचंदनाची उटी, कुमकुम केशरा॥\nहिरे जडित मुकुट, शोभतो बरा।\nरुणझुणती नूपुरे, चरणी घागरिया॥\n\nजय देव जय देव, जय मंगल मूर्ति।\nदर्शनमात्रे मन कामना पूर्ति॥\n\n३. लंबोदर पीतांबर, फणिवर वंदना।\nसरल सोंड वक्रतुंड, त्रिनयना॥\nदास रामाचा, वाट पाहे सदना।\nसंकटी पावावे, निर्वाणी रक्षावे, सुरवर वंदना॥\n\nजय देव जय देव, जय मंगल मूर्ति।\nदर्शनमात्रे मन कामना पूर्ति॥",
+          "en": "1. Sukh Karta Dukh Harta, Varta Vighnachi\nNurvi Purvi Prem, Krupa Jayachi\nSarvangi Sundar, Uti Shendurachi\nKanthi Jhalke Mal, Muktafalanchi\n\nJaidev Jaidev, Jai Mangal Murti\nDarshan Matre, Man Kamna Purti\n\n2. Ratnakhachit Phara, Tujh Gaurikumra\nChandanachi Uti, Kumkum Keshara\nHirejadit Mukut, Shobhato Bara\nRunjhunati Nupure, Charani Ghagariya\n\nJaidev Jaidev, Jai Mangal Murti\nDarshan Matre, Man Kamna Purti\n\n3. Lambodar Pitambar, Phanivar Bandhana\nSaral Sond Vakratunda, Trinayana\nDas Ramacha, Vat Pahe Sadna\nSankati Pavave, Nirvani Rakshave, Suravar Vandana\n\nJaidev Jaidev, Jai Mangal Murti\nDarshan Matre, Man Kamna Purti"
         },
         {
           "tabLabel": "Chalisa",
           "title": "Ganesh Chalisa",
-          "nativeTitle": "श्री गणेश चालीसा"
+          "nativeTitle": "श्री गणेश चालीसा",
+          "nativeLangLabel": "हिंदी",
+          "native": "दोहा\nजय गणपति सदगुण सदन, कविवर बदन कृपाल।\nविघ्न हरण मंगल करण, जय जय गिरिजालाल॥\n\nचौपाई\n१. जय जय जय गणपति गणराजू।\nमंगल भरण करण शुभ काजू॥\n\n२. जै गजबदन सदन सुखदाता।\nविश्व विनायक बुद्धि विधाता॥\n\n३. वक्र तुण्ड शुचि शुण्ड सुहावन।\nतिलक त्रिपुण्ड भाल मन भावन॥\n\n४. राजत मणि मुक्तन उर माला।\nस्वर्ण मुकुट शिर नयन विशाला॥\n\n५. पुस्तक पाणि कुठार त्रिशूलं।\nमोदक भोग सुगन्धित फूलं॥\n\n६. सुन्दर पीताम्बर तन साजित।\nचरण पादुका मुनि मन राजित॥\n\n७. धनि शिव सुवन षडानन भ्राता।\nगौरी ललन विश्व विख्याता॥\n\n८. ऋद्धि-सिद्धि तव चँवर सुधारे।\nमूषक वाहन सोहत द्वारे॥\n\n९. कहौं जन्म शुभ कथा तुम्हारी।\nअति शुचि पावन मंगलकारी॥\n\n१०. एक समय गिरिराज कुमारी।\nपुत्र हेतु तप कीन्हा भारी॥\n\n११. भयो यज्ञ जब पूर्ण अनूपा।\nतब पहुँच्यो तुम धरि द्विज रूपा॥\n\n१२. अतिथि जानि कै गौरी सुखारी।\nबहुविधि सेवा करी तुम्हारी॥\n\n१३. अति प्रसन्न ह्वै तुम वर दीन्हा।\nमातु पुत्र हित जो तप कीन्हा॥\n\n१४. मिलहि पुत्र तुहि बुद्धि विशाला।\nबिना गर्भ धारण यहि काला॥\n\n१५. गणनायक गुण ज्ञान निधाना।\nपूजित प्रथम रूप भगवाना॥\n\n१६. अस कहि अन्तर्धान रूप ह्वै।\nपालना पर बालक स्वरूप ह्वै॥\n\n१७. बनि शिशु रुदन जबहिं तुम ठाना।\nलखि मुख सुख नहिं गौरी समाना॥\n\n१८. सकल मगन सुख मंगल गावहिं।\nनभ ते सुमन वृष्टि बरसावहिं॥\n\n१९. शम्भु उमा बहु दान लुटावहिं।\nसुर मुनिजन सुत देखन आवहिं॥\n\n२०. लखि अति आनन्द मंगल साजा।\nदेखन भी आए शनि राजा॥\n\n२१. निज अवगुण गुनि शनि मन माहीं।\nबालक देखन चाहत नाहीं॥\n\n२२. गिरिजा कछु मन भेद बढ़ायो।\nउत्सव मोर न शनि तुहि भायो॥\n\n२३. कहन लगे शनि मन सकुचाई।\nका करिहौ शिशु मोहि दिखाई॥\n\n२४. नहिं विश्वास उमा कर भयऊ।\nशनि सों बालक देखन कहयऊ॥\n\n२५. पड़तहि शनि दृग कोण प्रकाशा।\nबालक शिर उड़ि गयो अकाशा॥\n\n२६. गिरिजा गिरीं विकल ह्वै धरणी।\nसो दुख दशा गयो नहिं बरणी॥\n\n२७. हाहाकार मच्यो कैलाशा।\nशनि कीन्ह्यो लखि सुत को नाशा॥\n\n२८. तुरत गरुड़ चढ़ि विष्णु सिधाए।\nकाटि चक्र सो गज शिर लाए॥\n\n२९. बालक के धड़ ऊपर धारयो।\nप्राण मन्त्र पढ़ि शंकर डारयो॥\n\n३०. नाम गणेश शम्भु तब कीन्हे।\nप्रथम पूज्य बुद्धि निधि वर दीन्हे॥\n\n३१. बुद्धि परीक्षा जब शिव कीन्हा।\nपृथ्वी कर प्रदक्षिणा लीन्हा॥\n\n३२. चले षडानन भरमि भुलाई।\nरच्यो बैठ तुम बुद्धि उपाई॥\n\n३३. चरण मातु-पितु के धर लीन्हे।\nतिनके सात प्रदक्षिणा कीन्हे॥\n\n३४. धनि गणेश कहि शिव हिय हरषे।\nनभ ते सुरन सुमन बहु बरसे॥\n\n३५. तुम्हारी महिमा बुद्धि बड़ाई।\nशेष सहस मुख सकै न गाई॥\n\n३६. मैं मतिहीन मलीन दुखारी।\nकरहुँ कौन विधि विनय तुम्हारी॥\n\n३७. भजत रामसुन्दर प्रभुदासा।\nलख प्रयाग ककरा दुर्वासा॥\n\n३८. अब प्रभु दया दीन पर कीजै।\nअपनी शक्ति भक्ति कुछ दीजै॥\n\n३९. श्री गणेश यह चालीसा, पाठ करै कर ध्यान।\n४०. नित नव मंगल गृह बसै, लहै जगत सनमान॥\n\nदोहा\nसम्बन्ध अपनो दश दिश, सकल जगत पर छाये।\nजो नित पाठ करै यह, ऋद्धि सिद्धि फल पाये॥",
+          "en": "Doha\nJai Ganapati Sadgun Sadan, Kavi Var Badan Kripal\nVighna Haran Mangal Karan, Jai Jai Girijalal\n\nChaupai\n1. Jai Jai Jai Ganapati Ganaraju\nMangal Bharan Karan Shubh Kaju\n\n2. Jai Gajabadan Sadan Sukhdata\nVishva Vinayak Buddhi Vidhata\n\n3. Vakra Tund Shuchi Shund Suhavana\nTilak Tripund Bhal Man Bhavana\n\n4. Rajat Mani Muktan Ur Mala\nSwarn Mukut Shir Nayan Vishala\n\n5. Pustak Pani Kuthar Trishulam\nModak Bhog Sugandhit Phulam\n\n6. Sundar Pitambar Tan Sajit\nCharan Paduka Muni Man Rajit\n\n7. Dhani Shiv Suvan Shadanana Bhrata\nGauri Lalan Vishva Vikhyata\n\n8. Riddhi Siddhi Tav Chavar Sudhare\nMooshak Vahan Sohat Dware\n\n9. Kaha Janam Shubh Katha Tumhari\nAti Shuchi Pavan Mangal Kari\n\n10. Ek Samay Giriraj Kumari\nPutra Hetu Tap Kinha Bhari\n\n11. Bhayo Yagya Jab Purna Anupa\nTab Pahunchyo Tum Dhari Dwij Rupa\n\n12. Atithi Jani Ke Gauri Sukhari\nBahu Vidhi Seva Kari Tumhari\n\n13. Ati Prasanna Hvai Tum Bar Dinha\nMatu Putra Hit Jo Tap Kinha\n\n14. Milahi Putra Tuhi Buddhi Vishala\nBina Garbha Dharan Yahi Kala\n\n15. Gananayak Gun Gyan Nidhana\nPujit Pratham Roop Bhagwana\n\n16. As Kahi Antardhyan Roop Hvai\nPalana Par Balak Swaroop Hvai\n\n17. Bani Shishu Rudan Jabahi Tum Thana\nLakhi Mukh Sukh Nahi Gauri Samana\n\n18. Sakal Magan Sukh Mangal Gavahein\nNabh Te Suman Vrishti Barasavahein\n\n19. Shambhu Uma Bahu Dan Lutavahein\nSur Munijan Sut Dekhan Aavahein\n\n20. Lakhi Ati Anand Mangal Saja\nDekhan Bhi Aaye Shani Raja\n\n21. Nij Avagun Gani Shani Man Mahi\nBalak Dekhan Chahat Nahi\n\n22. Girija Kachhu Man Bhed Badhayo\nUtsav Mor Na Shani Tuhi Bhayo\n\n23. Kahan Lage Shani Man Sakuchai\nKa Karihau Shishu Mohi Dikhai\n\n24. Nahi Vishvas Uma Kar Bhayau\nShani So Balak Dekhan Kahyau\n\n25. Padat Hi Shani Drig Kon Prakasha\nBalak Shir Udi Gayo Akasha\n\n26. Girija Girin Vikali Hvai Dharani\nSo Dukh Dasha Gayo Nahi Barani\n\n27. Hahakar Machyo Kailasha\nShani Kinhyo Lakhi Sut Ko Nasha\n\n28. Turat Garud Chadhi Vishnu Sidhaye\nKati Chakra So Gaj Shir Laye\n\n29. Balak Ke Dhad Upar Dharayo\nPran Mantra Padhi Shankar Darayo\n\n30. Naam Ganesh Shambhu Tab Kinhe\nPratham Pujya Buddhi Nidhi Var Dinhe\n\n31. Buddhi Pariksha Jab Shiv Kinha\nPrithvi Kar Pradakshina Linha\n\n32. Chale Shadanana Bharami Bhulai\nRachyo Baith Tum Buddhi Upai\n\n33. Charan Matu Pitu Ke Dhar Linhe\nTinke Saat Pradakshina Kinhe\n\n34. Dhani Ganesh Kahi Shiv Hiya Harashe\nNabh Te Suran Suman Bahu Barase\n\n35. Tumhari Mahima Buddhi Badai\nShesh Sahas Mukh Sake Na Gai\n\n36. Main Matihin Malin Dukhara\nKarahu Kaun Vidhi Vinay Tumhara\n\n37. Bhajat Ramsundar Prabhudasa\nLakh Prayag Kakara Durvasa\n\n38. Ab Prabhu Daya Dina Par Kijai\nApni Shakti Bhakti Kuchh Dijai\n\n39. Shri Ganesh Yah Chalisa\nPath Karai Kar Dhyan\n\n40. Nit Nav Mangal Griha Basai\nLahe Jagat Sanman\n\nDoha\nSambandh Apno Dash Dish, Sakal Jagat Par Chhaye\nJo Nit Path Karai Yah, Riddhi Siddhi Phal Paye"
         },
         {
           "tabLabel": "Sankat Nashan",
           "title": "Sankat Nashan Ganesh Stotram",
-          "nativeTitle": "संकटनाशन गणेश स्तोत्रम्"
+          "nativeTitle": "संकटनाशन गणेश स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. प्रणम्य शिरसा देवं गौरीपुत्रं विनायकम्।\nभक्तावासं स्मरेन्नित्यमायुःकामार्थसिद्धये॥\n\n२. प्रथमं वक्रतुण्डं च एकदन्तं द्वितीयकम्।\nतृतीयं कृष्णपिङ्गाक्षं गजवक्त्रं चतुर्थकम्॥\n\n३. लम्बोदरं पञ्चमं च षष्ठं विकटमेव च।\nसप्तमं विघ्नराजं च धूम्रवर्णं तथाष्टमम्॥\n\n४. नवमं भालचन्द्रं च दशमं तु विनायकम्।\nएकादशं गणपतिं द्वादशं तु गजाननम्॥\n\n५. द्वादशैतानि नामानि त्रिसन्ध्यं यः पठेन्नरः।\nन च विघ्नभयं तस्य सर्वसिद्धिकरं परम्॥\n\n६. विद्यार्थी लभते विद्यां धनार्थी लभते धनम्।\nपुत्रार्थी लभते पुत्रान्मोक्षार्थी लभते गतिम्॥\n\n७. जपेद्गणपतिस्तोत्रं षड्भिर्मासैः फलं लभेत्।\nसंवत्सरेण सिद्धिं च लभते नात्र संशयः॥\n\n८. अष्टभ्यो ब्राह्मणेभ्यश्च लिखित्वा यः समर्पयेत्।\nतस्य विद्या भवेत्सर्वा गणेशस्य प्रसादतः॥",
+          "en": "1. Pranamya Shirasa Devam, Gauri Putram Vinayakam\nBhaktavasam Smarennityam, Ayuh Kamartha Siddhaye\n\n2. Prathamam Vakratundam Cha, Ekadantam Dvitiyakam\nTritiyam Krishna Pingaksham, Gajavaktram Chaturthakam\n\n3. Lambodaram Panchamam Cha, Shashtham Vikatam Eva Cha\nSaptamam Vighnarajam Cha, Dhumravarnam Tathashtamam\n\n4. Navamam Bhalachandram Cha, Dashamam Tu Vinayakam\nEkadasham Ganapatim, Dvadasham Tu Gajananam\n\n5. Dvadashaitani Namani, Trisandhyam Yah Pathennarah\nNa Cha Vighnabhayam Tasya, Sarvasiddhikaram Param\n\n6. Vidyarthi Labhate Vidyam, Dhanarthi Labhate Dhanam\nPutrarthi Labhate Putran, Moksharthi Labhate Gatim\n\n7. Japed Ganapati Stotram, Shadbhir Masaih Phalam Labhet\nSamvatsarena Siddhim Cha, Labhate Natra Samshayah\n\n8. Ashtabhyo Brahmanebhyash Cha, Likhitva Yah Samarpayet\nTasya Vidya Bhavet Sarva, Ganeshasya Prasadatah"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Ganesh Beej & Vandana",
-          "nativeTitle": "गणेश बीज मंत्र एवं वन्दना"
+          "nativeTitle": "गणेश बीज मंत्र एवं वन्दना",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ गं गणपतये नमः॥\nॐ श्री गणेशाय नमः॥\n\nगजाननं भूतगणादिसेवितं\nकपित्थजम्बूफलसारभक्षितम्।\nउमासुतं शोकविनाशकारणं\nनमामि विघ्नेश्वरपादपङ्कजम्॥",
+          "en": "Om Gam Ganapataye Namaha\nOm Shri Ganeshaya Namaha\n\nGajananam Bhutaganadi Sevitam\nKapittha Jambu Phala Sara Bhakshitam\nUmasutam Shoka Vinasha Karanam\nNamami Vighneshvara Pada Pankajam"
         }
       ]
     },
@@ -159,6 +560,89 @@
       "category": "hindu",
       "primaryMantra": "Om Namo Bhagavate Vasudevaya",
       "devanagariMantra": "ॐ नमो भगवते वासुदेवाय",
+      "phrases": [
+        "namo bhagavate vasudevaya",
+        "hare krishna",
+        "hari krishna",
+        "radhe krishna",
+        "jai shri krishna",
+        "shri krishna govinda",
+        "hare murari",
+        "om kleem krishnaya",
+        "नमो भगवते वासुदेवाय",
+        "हरे कृष्ण",
+        "जय श्री कृष्ण"
+      ],
+      "keywords": [
+        {
+          "word": "krishna",
+          "weight": 12
+        },
+        {
+          "word": "krishnaya",
+          "weight": 12
+        },
+        {
+          "word": "vasudevaya",
+          "weight": 12
+        },
+        {
+          "word": "vasudeva",
+          "weight": 11
+        },
+        {
+          "word": "govinda",
+          "weight": 11
+        },
+        {
+          "word": "govind",
+          "weight": 10
+        },
+        {
+          "word": "gopala",
+          "weight": 10
+        },
+        {
+          "word": "madhava",
+          "weight": 10
+        },
+        {
+          "word": "keshava",
+          "weight": 10
+        },
+        {
+          "word": "murari",
+          "weight": 10
+        },
+        {
+          "word": "kanha",
+          "weight": 10
+        },
+        {
+          "word": "shyama",
+          "weight": 9
+        },
+        {
+          "word": "muralidhar",
+          "weight": 10
+        },
+        {
+          "word": "कृष्ण",
+          "weight": 12
+        },
+        {
+          "word": "वासुदेवाय",
+          "weight": 12
+        },
+        {
+          "word": "गोविन्द",
+          "weight": 11
+        },
+        {
+          "word": "मुरारी",
+          "weight": 10
+        }
+      ],
       "images": [
         {
           "file": "krishna_1.jpg",
@@ -175,22 +659,34 @@
         {
           "tabLabel": "Kunj Bihari",
           "title": "Aarti Kunj Bihari Ki",
-          "nativeTitle": "आरती कुंज बिहारी की"
+          "nativeTitle": "आरती कुंज बिहारी की",
+          "nativeLangLabel": "हिंदी",
+          "native": "आरती कुंज बिहारी की।\nश्री गिरधर कृष्ण मुरारी की॥\n\nगले में बैजन्ती माला, बजावै मुरली मधुर बाला।\nश्रवण में कुण्डल झलकाला, नन्द के आनन्द नन्दलाला।\nगगन सम अंग कान्ति काली, राधिका चमक रही आली।\nलतन में ठाढ़े बनमाली, भ्रमर सी अलक, कस्तूरी तिलक।\nचन्द्र सी झलक, ललित छवि श्यामा प्यारी की॥\n\nकनकमय मोर मुकुट बिलसै, देवता दरशन को तरसैं।\nगगन सों सुमन रासि बरसै, बाजै मुरचंग, मधुर मृदंग।\nग्वालिनी संग, अतुल रति गोप कुमारी की॥\n\nजहाँ ते प्रगट भई गंगा, कलुष कलि हारिणी श्री गंगा।\nस्मरण ते होत मोह भंगा, बसी शिव शीश, जटा के बीच।\nहरै अघ कीच, चरण छवि श्री बनवारी की॥\n\nचमकती उज्ज्वल तट रेनू, बज रही वृन्दावन बेनू।\nचहुँ दिसि गोपी ग्वाल धेनू, हँसत मृदु मन्द, चाँदनी चन्द।\nकटत भव फन्द, टेर सुनु दीन भिखारी की॥\n\nआरती कुंज बिहारी की।\nश्री गिरधर कृष्ण मुरारी की॥",
+          "en": "Aarti Kunj Bihari Ki\nShri Girdhar Krishna Murari Ki\n\nGale Mein Baijanti Mala\nBajave Murli Madhur Bala\nShravan Mein Kundal Jhalakala\nNand Ke Anand Nandlala\nGagan Sam Ang Kanti Kali\nRadhika Chamak Rahi Aali\nLatan Mein Thadhe Banmali\nBhramar Si Alak, Kasturi Tilak\nChandra Si Jhalak, Lalit Chhavi Shyama Pyari Ki\n\nKanakmaya Mor Mukut Bilasai\nDevata Darshan Ko Tarasai\nGagan Son Suman Raasi Barasai\nBaje Murchhang, Madhur Mridang\nGwalini Sang, Atul Rati Gop Kumari Ki\n\nJahan Te Pragat Bhayi Ganga\nKalush Kali Harini Shri Ganga\nSmaran Te Hot Moha Bhanga\nBasi Shiv Shish, Jata Ke Bich\nHarei Agh Kich, Charan Chhavi Shri Banwari Ki\n\nChamakati Ujjval Tat Renu\nBaj Rahi Vrindaban Benu\nChahu Disi Gopi Gwal Dhenu\nHansat Mridu Mand, Chandani Chand\nKatat Bhav Phand, Ter Sunu Deen Bhikhari Ki\n\nAarti Kunj Bihari Ki\nShri Girdhar Krishna Murari Ki"
         },
         {
           "tabLabel": "Hare Krishna",
           "title": "Hare Krishna Mahamantra",
-          "nativeTitle": "हरे कृष्ण महामंत्र"
+          "nativeTitle": "हरे कृष्ण महामंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "हरे कृष्ण हरे कृष्ण\nकृष्ण कृष्ण हरे हरे।\nहरे राम हरे राम\nराम राम हरे हरे॥",
+          "en": "Hare Krishna Hare Krishna\nKrishna Krishna Hare Hare\nHare Rama Hare Rama\nRama Rama Hare Hare"
         },
         {
           "tabLabel": "Madhurashtakam",
           "title": "Madhurashtakam",
-          "nativeTitle": "श्री मधुराष्टकम्"
+          "nativeTitle": "श्री मधुराष्टकम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. अधरं मधुरं वदनं मधुरं\nनयनं मधुरं हसितं मधुरम्।\nहृदयं मधुरं गमनं मधुरं\nमधुराधिपतेरखिलं मधुरम्॥\n\n२. वचनं मधुरं चरितं मधुरं\nवसनं मधुरं वलितं मधुरम्।\nचलितं मधुरं भ्रमितं मधुरं\nमधुराधिपतेरखिलं मधुरम्॥\n\n३. वेणुर्मधुरो रेणुर्मधुरः\nपाणिर्मधुरः पादौ मधुरौ।\nनृत्यं मधुरं सख्यं मधुरं\nमधुराधिपतेरखिलं मधुरम्॥\n\n४. गीतं मधुरं पीतं मधुरं\nभुक्तं मधुरं सुप्तं मधुरम्।\nरूपं मधुरं तिलकं मधुरं\nमधुराधिपतेरखिलं मधुरम्॥\n\n५. करणं मधुरं तरणं मधुरं\nहरणं मधुरं रमणं मधुरम्।\nवमितं मधुरं शमितं मधुरं\nमधुराधिपतेरखिलं मधुरम्॥\n\n६. गुञ्जा मधुरा माला मधुरा\nयमुना मधुरा वीची मधुरा।\nसलिलं मधुरं कमलं मधुरं\nमधुराधिपतेरखिलं मधुरम्॥\n\n७. गोपी मधुरा लीला मधुरा\nयुक्तं मधुरं मुक्तं मधुरम्।\nदृष्टं मधुरं शिष्टं मधुरं\nमधुराधिपतेरखिलं मधुरम्॥\n\n८. गोपा मधुरा गावो मधुरा\nयष्टिर्मधुरा सृष्टिर्मधुरा।\nदलितं मधुरं फलितं मधुरं\nमधुराधिपतेरखिलं मधुरम्॥",
+          "en": "1. Adharam Madhuram Vadanam Madhuram\nNayanam Madhuram Hasitam Madhuram\nHridayam Madhuram Gamanam Madhuram\nMadhuradhipater Akhilam Madhuram\n\n2. Vachanam Madhuram Charitam Madhuram\nVasanam Madhuram Valitam Madhuram\nChalitam Madhuram Bhramitam Madhuram\nMadhuradhipater Akhilam Madhuram\n\n3. Venur Madhuro Renur Madhurah\nPanir Madhurah Padau Madhurau\nNrityam Madhuram Sakhyam Madhuram\nMadhuradhipater Akhilam Madhuram\n\n4. Gitam Madhuram Pitam Madhuram\nBhuktam Madhuram Suptam Madhuram\nRupam Madhuram Tilakam Madhuram\nMadhuradhipater Akhilam Madhuram\n\n5. Karanam Madhuram Taranam Madhuram\nHaranam Madhuram Ramanam Madhuram\nVamitam Madhuram Shamitam Madhuram\nMadhuradhipater Akhilam Madhuram\n\n6. Gunja Madhura Mala Madhura\nYamuna Madhura Vichi Madhura\nSalilam Madhuram Kamalam Madhuram\nMadhuradhipater Akhilam Madhuram\n\n7. Gopi Madhura Lila Madhura\nYuktam Madhuram Muktam Madhuram\nDrishtam Madhuram Shishtam Madhuram\nMadhuradhipater Akhilam Madhuram\n\n8. Gopa Madhura Gavo Madhura\nYashtir Madhura Srishtir Madhura\nDalitam Madhuram Phalitam Madhuram\nMadhuradhipater Akhilam Madhuram"
         },
         {
           "tabLabel": "Achyutam",
           "title": "Achyutam Keshavam",
-          "nativeTitle": "अच्युतम केशवम्"
+          "nativeTitle": "अच्युतम केशवम्",
+          "nativeLangLabel": "हिंदी",
+          "native": "अच्युतं केशवं कृष्ण दामोदरं\nराम नारायणं जानकी वल्लभम्॥\n\nकौन कहते हैं भगवान आते नहीं।\nतुम मीरा के जैसे बुलाते नहीं॥\n\nकौन कहते हैं भगवान खाते नहीं।\nबेर शबरी के जैसे खिलाते नहीं॥\n\nकौन कहते हैं भगवान सोते नहीं।\nमाँ यशोदा के जैसे सुलाते नहीं॥\n\nकौन कहते हैं भगवान नाचते नहीं।\nगोपियों की तरह तुम नचाते नहीं॥\n\nअच्युतं केशवं कृष्ण दामोदरं\nराम नारायणं जानकी वल्लभम्॥",
+          "en": "Achyutam Keshavam Krishna Damodaram\nRama Narayanam Janaki Vallabham\n\nKaun Kehte Hain Bhagwan Aate Nahi\nTum Meera Ke Jaise Bulate Nahi\n\nKaun Kehte Hain Bhagwan Khate Nahi\nBer Shabri Ke Jaise Khilate Nahi\n\nKaun Kehte Hain Bhagwan Sote Nahi\nMaa Yashoda Ke Jaise Sulate Nahi\n\nKaun Kehte Hain Bhagwan Nachte Nahi\nGopiyon Ki Tarah Tum Nachate Nahi\n\nAchyutam Keshavam Krishna Damodaram\nRama Narayanam Janaki Vallabham"
         }
       ]
     },
@@ -201,6 +697,75 @@
       "category": "hindu",
       "primaryMantra": "Om Dum Durgayei Namaha",
       "devanagariMantra": "ॐ दुं दुर्गायै नमः",
+      "phrases": [
+        "dum durgayei namaha",
+        "om durgayai namah",
+        "ya devi sarva bhuteshu",
+        "jai mata di",
+        "jai maa durga",
+        "sarva mangala mangalye",
+        "दुं दुर्गायै नमः",
+        "या देवी सर्वभूतेषु",
+        "जय माता दी"
+      ],
+      "keywords": [
+        {
+          "word": "durgayei",
+          "weight": 13
+        },
+        {
+          "word": "durgayai",
+          "weight": 13
+        },
+        {
+          "word": "durga",
+          "weight": 12
+        },
+        {
+          "word": "durge",
+          "weight": 12
+        },
+        {
+          "word": "bhavani",
+          "weight": 11
+        },
+        {
+          "word": "ambika",
+          "weight": 11
+        },
+        {
+          "word": "ambe",
+          "weight": 10
+        },
+        {
+          "word": "chamundaye",
+          "weight": 12
+        },
+        {
+          "word": "jagadamba",
+          "weight": 11
+        },
+        {
+          "word": "navdurga",
+          "weight": 11
+        },
+        {
+          "word": "devi",
+          "weight": 7
+        },
+        {
+          "word": "दुर्गा",
+          "weight": 12
+        },
+        {
+          "word": "दुर्गायै",
+          "weight": 13
+        },
+        {
+          "word": "भवानी",
+          "weight": 10
+        }
+      ],
       "images": [
         {
           "file": "durga_drive_1.jpg",
@@ -222,22 +787,34 @@
         {
           "tabLabel": "Jai Ambe Gauri",
           "title": "Jai Ambe Gauri (Durga Aarti)",
-          "nativeTitle": "श्री दुर्गा आरती (जय अम्बे गौरी)"
+          "nativeTitle": "श्री दुर्गा आरती (जय अम्बे गौरी)",
+          "nativeLangLabel": "हिंदी",
+          "native": "जय अम्बे गौरी, मैया जय श्यामा गौरी।\nतुमको निशदिन ध्यावत, हरि ब्रह्मा शिवरी॥\n\nमाँग सिन्दूर विराजत, टीको मृगमद को।\nउज्ज्वल से दोउ नैना, चन्द्रवदन नीको॥\n\nकनक समान कलेवर, रक्ताम्बर राजै।\nरक्तपुष्प गल माला, कण्ठन पर साजै॥\n\nकेहरि वाहन राजत, खड्ग खप्पर धारी।\nसुर-नर मुनिजन सेवत, तिनके दुखहारी॥\n\nकानन कुण्डल शोभित, नासाग्रे मोती।\nकोटिक चन्द्र दिवाकर, सम राजत ज्योति॥\n\nशुम्भ-निशुम्भ बिदारे, महिषासुर घाती।\nधूम्र विलोचन नैना, निशदिन मदमाती॥\n\nचण्ड-मुण्ड संहारे, शोणित बीज हरे।\nमधु-कैटभ दोउ मारे, सुर भयहीन करे॥\n\nब्रह्माणी, रुद्राणी, तुम कमला रानी।\nआगम निगम बखानी, तुम शिव पटरानी॥\n\nचौंसठ योगिनी गावत, नृत्य करत भैरूँ।\nबाजत ताल मृदंगा, अरु बाजत डमरू॥\n\nतुम ही जग की माता, तुम ही हो भरता।\nभक्तन की दुःख हरता, सुख सम्पत्ति करता॥\n\nभुजा चार अति शोभित, वर मुद्रा धारी।\nमनवाँछित फल पावत, सेवत नर नारी॥\n\nकंचन थाल विराजत, अगर कपूर बाती।\nश्री मालकेतु में राजत, कोटि रतन ज्योति॥\n\nश्री अम्बे जी की आरती जो कोई नर गावै।\nकहत शिवानन्द स्वामी सुख सम्पत्ति पावै॥",
+          "en": "Jai Ambe Gauri, Maiya Jai Shyama Gauri\nTumko Nishdin Dhyavat, Hari Brahma Shivri\n\nMaang Sindoor Virajat, Tiko Mrigamad Ko\nUjjval Se Do Naina, Chandravadan Niko\n\nKanak Saman Kalevar, Raktambar Raje\nRaktpushp Gal Mala, Kanthan Par Saje\n\nKehari Vahan Rajat, Khadag Khappar Dhari\nSur Nar Munijan Sevat, Tinke Dukh Hari\n\nKanan Kundal Shobhit, Nasagre Moti\nKotik Chandra Divakar, Sam Rajat Jyoti\n\nShumbh Nishumbh Bidare, Mahishasur Ghati\nDhumra Vilochan Naina, Nishdin Madmati\n\nChand Mund Sanhare, Shonit Beej Hare\nMadhu Kaitabh Dou Mare, Sur Bhayheen Kare\n\nBrahmani Rudrani Tum Kamala Rani\nAgam Nigam Bakhani, Tum Shiv Patrani\n\nChausath Yogini Mangal Gavat, Nritya Karat Bhairon\nBajat Tal Mridanga, Aur Bajat Damru\n\nTum Hi Jag Ki Mata, Tum Hi Ho Bharta\nBhaktan Ki Dukh Harta, Sukh Sampati Karta\n\nBhuja Char Ati Shobhit, Var Mudra Dhari\nManvanchhit Phal Pavat, Sevat Nar Nari\n\nKanchan Thal Virajat, Agar Kapur Bati\nShri Malaketu Mein Rajat, Koti Ratan Jyoti\n\nShri Ambe Ji Ki Aarti, Jo Koi Nar Gave\nKahat Shivanand Swami, Sukh Sampati Pave"
         },
         {
           "tabLabel": "Navarna",
           "title": "Navarna Mantra",
-          "nativeTitle": "नवार्ण मंत्र"
+          "nativeTitle": "नवार्ण मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे॥\n\nसर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके।\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते॥",
+          "en": "Om Aim Hreem Kleem Chamundayai Vichche\n\nSarva Mangala Mangalye Shive Sarvartha Sadhike\nSharanye Tryambake Gauri Narayani Namostute"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Durga Gayatri Mantra",
-          "nativeTitle": "दुर्गा गायत्री मंत्र"
+          "nativeTitle": "दुर्गा गायत्री मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ कात्यायन्यै विद्महे\nकन्याकुमार्यै धीमहि।\nतन्नो दुर्गः प्रचोदयात्॥",
+          "en": "Om Katyayanyai Vidmahe\nKanyakumaryai Dheemahi\nTanno Durgah Prachodayat"
         },
         {
           "tabLabel": "Ya Devi",
           "title": "Ya Devi Sarva Bhuteshu (Devi Stuti)",
-          "nativeTitle": "या देवी सर्वभूतेषु (देवी स्तुति)"
+          "nativeTitle": "या देवी सर्वभूतेषु (देवी स्तुति)",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "या देवी सर्वभूतेषु विष्णुमायेति शब्दिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥\n\nया देवी सर्वभूतेषु चेतनेत्यभिधीयते।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥\n\nया देवी सर्वभूतेषु बुद्धिरूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥\n\nया देवी सर्वभूतेषु शक्तिरूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥\n\nया देवी सर्वभूतेषु शान्तिरूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥\n\nया देवी सर्वभूतेषु श्रद्धारूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥\n\nया देवी सर्वभूतेषु दयारूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥\n\nया देवी सर्वभूतेषु मातृरूपेण संस्थिता।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः॥",
+          "en": "Ya Devi Sarva Bhuteshu Vishnu Mayeti Shabdhita\nNamastasyai Namastasyai Namastasyai Namo Namah\n\nYa Devi Sarva Bhuteshu Chetanetyabhidhiyate\nNamastasyai Namastasyai Namastasyai Namo Namah\n\nYa Devi Sarva Bhuteshu Buddhi Rupena Samsthita\nNamastasyai Namastasyai Namastasyai Namo Namah\n\nYa Devi Sarva Bhuteshu Shakti Rupena Samsthita\nNamastasyai Namastasyai Namastasyai Namo Namah\n\nYa Devi Sarva Bhuteshu Shanti Rupena Samsthita\nNamastasyai Namastasyai Namastasyai Namo Namah\n\nYa Devi Sarva Bhuteshu Shraddha Rupena Samsthita\nNamastasyai Namastasyai Namastasyai Namo Namah\n\nYa Devi Sarva Bhuteshu Daya Rupena Samsthita\nNamastasyai Namastasyai Namastasyai Namo Namah\n\nYa Devi Sarva Bhuteshu Matri Rupena Samsthita\nNamastasyai Namastasyai Namastasyai Namo Namah"
         }
       ]
     },
@@ -248,6 +825,61 @@
       "category": "hindu",
       "primaryMantra": "Om Shreem Mahalakshmiyei Namaha",
       "devanagariMantra": "ॐ श्रीं महालक्ष्म्यै नमः",
+      "phrases": [
+        "shreem mahalakshmiyei namaha",
+        "mahalakshmyai namaha",
+        "lakshmi namaha",
+        "jai maa lakshmi",
+        "श्रीम महालक्ष्म्यै नमः",
+        "महालक्ष्म्यै नमः",
+        "जय माँ लक्ष्मी"
+      ],
+      "keywords": [
+        {
+          "word": "mahalakshmiyei",
+          "weight": 13
+        },
+        {
+          "word": "mahalakshmyai",
+          "weight": 13
+        },
+        {
+          "word": "mahalakshmi",
+          "weight": 12
+        },
+        {
+          "word": "lakshmi",
+          "weight": 12
+        },
+        {
+          "word": "laxmi",
+          "weight": 12
+        },
+        {
+          "word": "kamala",
+          "weight": 9
+        },
+        {
+          "word": "padmavati",
+          "weight": 10
+        },
+        {
+          "word": "shreem",
+          "weight": 9
+        },
+        {
+          "word": "लक्ष्मी",
+          "weight": 12
+        },
+        {
+          "word": "महालक्ष्म्यै",
+          "weight": 13
+        },
+        {
+          "word": "श्रीं",
+          "weight": 9
+        }
+      ],
       "images": [
         {
           "file": "lakshmi_1.jpg",
@@ -264,17 +896,26 @@
         {
           "tabLabel": "Jai Lakshmi",
           "title": "Om Jai Lakshmi Mata",
-          "nativeTitle": "ॐ जय लक्ष्मी माता"
+          "nativeTitle": "ॐ जय लक्ष्मी माता",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ जय लक्ष्मी माता, मैया जय लक्ष्मी माता।\nतुमको निशदिन सेवत, हरि विष्णु विधाता॥\n\nउमा, रमा, ब्रह्माणी, तुम ही जग-माता।\nसूर्य-चन्द्रमा ध्यावत, नारद ऋषि गाता॥\n\nदुर्गा रूप निरंजनी, सुख सम्पत्ति दाता।\nजो कोई तुमको ध्यावत, ऋद्धि-सिद्धि धन पाता॥\n\nतुम पाताल-निवासिनी, तुम ही शुभदाता।\nकर्म-प्रभाव-प्रकाशिनी, भवनिधि की त्राता॥\n\nजिस घर में तुम रहतीं, सब सद्गुण आता।\nसब सम्भव हो जाता, मन नहीं घबराता॥\n\nतुम बिन यज्ञ न होते, वस्त्र न कोई पाता।\nखान-पान का वैभव, सब तुमसे आता॥\n\nशुभ-गुण-मन्दिर सुन्दर, क्षीरोदधि-जाता।\nरत्न चतुर्दश तुम बिन, कोई नहीं पाता॥\n\nमहालक्ष्मी जी की आरती जो कोई नर गाता।\nउर आनन्द समाता, पाप उतर जाता॥",
+          "en": "Om Jai Lakshmi Mata, Maiya Jai Lakshmi Mata\nTumko Nishdin Sevat, Hari Vishnu Vidhata\n\nUma Rama Brahmani, Tum Hi Jag Mata\nSurya Chandrama Dhyavat, Narad Rishi Gata\n\nDurga Roop Niranjani, Sukh Sampati Data\nJo Koi Tumko Dhyavat, Riddhi Siddhi Dhan Pata\n\nTum Patal Nivasini, Tum Hi Shubh Data\nKarma Prabhav Prakashini, Bhav Nidhi Ki Trata\n\nJis Ghar Mein Tum Rahti, Sab Sadgun Aata\nSab Sambhav Ho Jata, Man Nahi Ghabrata\n\nTum Bin Yagya Na Hote, Vastra Na Koi Pata\nKhan Paan Ka Vaibhav, Sab Tumse Aata\n\nShubh Gun Mandir Sundar, Kshirodadhi Jata\nRatna Chaturdash Tum Bin, Koi Nahi Pata\n\nMahalakshmi Ji Ki Aarti, Jo Koi Nar Gata\nUr Anand Samata, Paap Utar Jata"
         },
         {
           "tabLabel": "Ashtakam",
           "title": "Mahalakshmi Ashtakam",
-          "nativeTitle": "श्री महालक्ष्म्यष्टकम्"
+          "nativeTitle": "श्री महालक्ष्म्यष्टकम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. नमस्तेऽस्तु महामाये श्रीपीठे सुरपूजिते।\nशङ्खचक्रगदाहस्ते महालक्ष्मि नमोऽस्तु ते॥\n\n२. नमस्ते गरुडारूढे कोलासुरभयङ्करि।\nसर्वपापहरे देवि महालक्ष्मि नमोऽस्तु ते॥\n\n३. सर्वज्ञे सर्ववरदे सर्वदुष्टभयङ्करि।\nसर्वदुःखहरे देवि महालक्ष्मि नमोऽस्तु ते॥\n\n४. सिद्धिबुद्धिप्रदे देवि भुक्तिमुक्तिप्रदायिनि।\nमन्त्रमूर्ते सदा देवि महालक्ष्मि नमोऽस्तु ते॥\n\n५. आद्यन्तरहिते देवि आद्यशक्ति महेश्वरि।\nयोगजे योगसम्भूते महालक्ष्मि नमोऽस्तु ते॥\n\n६. स्थूलसूक्ष्ममहारौद्रे महाशक्ति महोदरे।\nमहापापहरे देवि महालक्ष्मि नमोऽस्तु ते॥\n\n७. पद्मासनस्थिते देवि परब्रह्मस्वरूपिणि।\nपरमेशि जगन्मातर्महालक्ष्मि नमोऽस्तु ते॥\n\n८. श्वेताम्बरधरे देवि नानालंकारभूषिते।\nजगत्स्थिते जगन्मातर्महालक्ष्मि नमोऽस्तु ते॥\n\nफलश्रुति\nमहालक्ष्म्यष्टकं स्तोत्रं यः पठेद्भक्तिमान्नरः।\nसर्वसिद्धिमवाप्नोति राज्यं प्राप्नोति सर्वदा॥",
+          "en": "1. Namastestu Mahamaye Shree Pithe Sura Pujite\nShankha Chakra Gada Haste Mahalakshmi Namostute\n\n2. Namaste Garuda Rudhe Kolasura Bhayankari\nSarva Papa Hare Devi Mahalakshmi Namostute\n\n3. Sarvajne Sarva Varade Sarva Dushta Bhayankari\nSarva Duhkha Hare Devi Mahalakshmi Namostute\n\n4. Siddhi Buddhi Prade Devi Bhukti Mukti Pradayini\nMantra Murte Sada Devi Mahalakshmi Namostute\n\n5. Adyanta Rahite Devi Adyashakti Maheshvari\nYogaje Yoga Sambhute Mahalakshmi Namostute\n\n6. Sthula Sukshma Maha Raudre Maha Shakti Mahodare\nMaha Papa Hare Devi Mahalakshmi Namostute\n\n7. Padmasana Sthite Devi Parabrahma Svarupini\nParameshi Jaganmatar Mahalakshmi Namostute\n\n8. Shvetambara Dhare Devi Nanalankara Bhushite\nJagat Sthite Jaganmatar Mahalakshmi Namostute\n\nPhala Shruti\nMahalakshmyashtakam Stotram Yah Pathed Bhaktiman Narah\nSarva Siddhim Avapnoti Rajyam Prapnoti Sarvada"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Mahalakshmi Beej Mantra",
-          "nativeTitle": "महालक्ष्मी बीज मंत्र"
+          "nativeTitle": "महालक्ष्मी बीज मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ श्रीं ह्रीं श्रीं कमले कमलालये प्रसीद प्रसीद।\nश्रीं ह्रीं श्रीं ॐ महालक्ष्म्यै नमः॥",
+          "en": "Om Shreem Hreem Shreem Kamale Kamalalaye Prasida Prasida\nShreem Hreem Shreem Om Mahalakshmyai Namaha"
         }
       ]
     },
@@ -285,6 +926,52 @@
       "category": "hindu",
       "primaryMantra": "Om Aim Saraswatyai Namaha",
       "devanagariMantra": "ॐ ऐं सरस्वत्यै नमः",
+      "phrases": [
+        "aim saraswatyai namaha",
+        "saraswati namaha",
+        "ya kundendu tushara",
+        "saraswati vandana",
+        "ऐं सरस्वत्यै नमः",
+        "सरस्वती नमः"
+      ],
+      "keywords": [
+        {
+          "word": "saraswatyai",
+          "weight": 13
+        },
+        {
+          "word": "saraswati",
+          "weight": 12
+        },
+        {
+          "word": "sharada",
+          "weight": 10
+        },
+        {
+          "word": "vagdevi",
+          "weight": 11
+        },
+        {
+          "word": "bharati",
+          "weight": 8
+        },
+        {
+          "word": "veena",
+          "weight": 8
+        },
+        {
+          "word": "kundendu",
+          "weight": 10
+        },
+        {
+          "word": "सरस्वती",
+          "weight": 12
+        },
+        {
+          "word": "सरस्वत्यै",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "saraswati_wiki_1.jpg",
@@ -296,12 +983,18 @@
         {
           "tabLabel": "Vandana",
           "title": "Saraswati Vandana",
-          "nativeTitle": "सरस्वती वन्दना"
+          "nativeTitle": "सरस्वती वन्दना",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता\nया वीणावरदण्डमण्डितकरा या श्वेतपद्मासना।\nया ब्रह्माच्युतशंकरप्रभृतिभिर्देवैः सदा वन्दिता\nसा मां पातु सरस्वती भगवती निःशेषजाड्यापहा॥\n\nसरस्वति नमस्तुभ्यं वरदे कामरूपिणि।\nविद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा॥",
+          "en": "Ya Kundendu Tushara Hara Dhavala Ya Shubhra Vastravrita\nYa Vina Vara Danda Mandita Kara Ya Shveta Padmasana\nYa Brahmachyuta Shankara Prabhritibhir Devaih Sada Vandita\nSa Mam Patu Saraswati Bhagavati Nihshesha Jadyapaha\n\nSaraswati Namastubhyam Varade Kamarupini\nVidyarambham Karishyami Siddhir Bhavatu Me Sada"
         },
         {
           "tabLabel": "Aarti",
           "title": "Jai Saraswati Mata",
-          "nativeTitle": "जय सरस्वती माता"
+          "nativeTitle": "जय सरस्वती माता",
+          "nativeLangLabel": "हिंदी",
+          "native": "जय सरस्वती माता, मैया जय सरस्वती माता।\nसदगुण वैभव शालिनी, त्रिभुवन विख्याता॥\n\nचन्द्रवदनि पद्मासिनि, द्युति मंगलकारी।\nसोहे शुभ हंस सवारी, अतुल तेजधारी॥\n\nबाएँ कर में वीणा, दाएँ कर माला।\nशीश मुकुट मणि सोहे, गल मोतियन माला॥\n\nदेवी शरण जो आए, उनका उद्धार किया।\nपैठि मंथरा दासी, रावण संहार किया॥\n\nविद्या ज्ञान प्रदायिनी, ज्ञान प्रकाश भरो।\nमोह अज्ञान तिमिर का, जग से नाश करो॥\n\nधूप दीप फल मेवा, माँ स्वीकार करो।\nज्ञानचक्षु दे माता, जग निस्तार करो॥\n\nमाँ सरस्वती जी की आरती जो कोई नर गाता।\nहितकारी सुखकारी, ज्ञान भक्ति पाता॥",
+          "en": "Jai Saraswati Mata, Maiya Jai Saraswati Mata\nSadgun Vaibhav Shalini, Tribhuvan Vikhyata\n\nChandravadani Padmasini, Dyuti Mangalkari\nSohe Shubh Hansa Savari, Atul Tejdhari\n\nBayein Kar Mein Veena, Dayein Kar Mala\nShish Mukut Mani Sohe, Gal Motiyan Mala\n\nDevi Sharan Jo Aaye, Unka Uddhar Kiya\nPaithi Manthra Dasi, Ravan Sanhar Kiya\n\nVidya Gyan Pradayini, Gyan Prakash Bharo\nMoh Agyan Timir Ka, Jag Se Naash Karo\n\nDhoop Deep Phal Mewa, Ma Svikar Karo\nGyan Chakshu De Mata, Jag Nistar Karo\n\nMaa Saraswati Ji Ki Aarti, Jo Koi Nar Gata\nHitkari Sukhkari, Gyan Bhakti Pata"
         }
       ]
     },
@@ -312,6 +1005,61 @@
       "category": "hindu",
       "primaryMantra": "Om Krim Kalikayei Namaha",
       "devanagariMantra": "ॐ क्रीं कालिकायै नमः",
+      "phrases": [
+        "krim kalikayei namaha",
+        "kalikayai namaha",
+        "jai maa kali",
+        "om maha kali",
+        "adya shakti",
+        "क्रीं कालिकायै नमः",
+        "जय माँ काली"
+      ],
+      "keywords": [
+        {
+          "word": "kalikayei",
+          "weight": 13
+        },
+        {
+          "word": "kalikayai",
+          "weight": 13
+        },
+        {
+          "word": "kalika",
+          "weight": 12
+        },
+        {
+          "word": "mahakali",
+          "weight": 13
+        },
+        {
+          "word": "kali",
+          "weight": 11
+        },
+        {
+          "word": "dakshinakali",
+          "weight": 12
+        },
+        {
+          "word": "bhadrakali",
+          "weight": 12
+        },
+        {
+          "word": "krim",
+          "weight": 8
+        },
+        {
+          "word": "काली",
+          "weight": 12
+        },
+        {
+          "word": "कालिकायै",
+          "weight": 13
+        },
+        {
+          "word": "महाकाली",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "kali_wiki_1.jpg",
@@ -323,12 +1071,18 @@
         {
           "tabLabel": "Maha Kali",
           "title": "Goddess Kali · Maha Kali",
-          "nativeTitle": "माँ काली · Maha Kali"
+          "nativeTitle": "माँ काली · Maha Kali",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ क्रीं क्रीं क्रीं हूँ हूँ ह्रीं ह्रीं दक्षिणे कालिके",
+          "en": "Om Kreem Kreem Kreem Hum Hum Hreem Hreem Dakshine Kalike"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Goddess Kali · Gayatri",
-          "nativeTitle": "माँ काली · Gayatri"
+          "nativeTitle": "माँ काली · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ कालिकायै विद्महे श्मशानवासिन्यै धीमहि तन्नो अघोरः प्रचोदयात्",
+          "en": "Om Kalikayai Vidmahe Smashana Vasinyai Dheemahi Tanno Aghora Prachodayat"
         }
       ]
     },
@@ -339,6 +1093,64 @@
       "category": "hindu",
       "primaryMantra": "Om Shri Ramaya Namaha",
       "devanagariMantra": "ॐ श्री रामाय नमः",
+      "phrases": [
+        "shri ram jai ram",
+        "jai shri ram",
+        "om shri ramaya namaha",
+        "om ram ramaya namaha",
+        "ramaya namah",
+        "ram ram",
+        "raghupati raghav raja ram",
+        "श्री राम जय राम",
+        "जय श्री राम",
+        "ॐ रामाय नमः"
+      ],
+      "keywords": [
+        {
+          "word": "ramaya",
+          "weight": 13
+        },
+        {
+          "word": "rama",
+          "weight": 11
+        },
+        {
+          "word": "ram",
+          "weight": 7
+        },
+        {
+          "word": "raghupati",
+          "weight": 11
+        },
+        {
+          "word": "raghav",
+          "weight": 10
+        },
+        {
+          "word": "ramachandra",
+          "weight": 12
+        },
+        {
+          "word": "maryada",
+          "weight": 9
+        },
+        {
+          "word": "sitaram",
+          "weight": 11
+        },
+        {
+          "word": "राम",
+          "weight": 12
+        },
+        {
+          "word": "रामाय",
+          "weight": 12
+        },
+        {
+          "word": "रघुपति",
+          "weight": 11
+        }
+      ],
       "images": [
         {
           "file": "rama_1.jpg",
@@ -350,22 +1162,34 @@
         {
           "tabLabel": "Ram Stuti",
           "title": "Shri Ramchandra Kripalu (Ram Stuti)",
-          "nativeTitle": "श्री रामचन्द्र कृपालु भजुमन"
+          "nativeTitle": "श्री रामचन्द्र कृपालु भजुमन",
+          "nativeLangLabel": "हिंदी / संस्कृत",
+          "native": "१. श्रीरामचन्द्र कृपालु भजुमन हरण भवभय दारुणम्।\nनवकंज लोचन कंजमुख कर कंज पद कंजारुणम्॥\n\n२. कन्दर्प अगणित अमित छवि नव नील नीरद सुन्दरम्।\nपटपीत मानहुँ तडित रुचि शुचि नौमि जनक सुतावरम्॥\n\n३. भजु दीनबन्धु दिनेश दानव दैत्यवंश निकन्दनम्।\nरघुनन्द आनन्दकन्द कोशलचन्द्र दशरथ नन्दनम्॥\n\n४. सिर मुकुट कुण्डल तिलक चारु उदारु अङ्ग विभूषणम्।\nआजानुभुज शर चाप धर संग्राम जित खरदूषणम्॥\n\n५. इति वदति तुलसीदास शंकर शेष मुनि मन रंजनम्।\nमम हृदय कंज निवास कुरु कामादि खलदल गंजनम्॥\n\nदोहा\nमनु जाहिं राचेउ मिलिहि सो बरु सहज सुन्दर साँवरो।\nकरुना निधान सुजान सीलु सनेहु जानत रावरो॥",
+          "en": "1. Shri Ramachandra Kripalu Bhajman\nHaran Bhav Bhay Darunam\nNavkanj Lochan Kanjmukh\nKar Kanj Pad Kanjarunam\n\n2. Kandarp Aganit Amit Chhavi\nNav Neel Neeraj Sundaram\nPat Peet Manahu Tadit Ruchi Shuchi\nNaumi Janak Sutavaram\n\n3. Bhaju Dinabandhu Dinesh Danava\nDaitya Vansha Nikandanam\nRaghunand Anand Kand Kaushal\nChand Dasharath Nandanam\n\n4. Sir Mukut Kundal Tilak Charu\nUdaru Anga Vibhushanam\nAjanubhuj Shar Chap Dhar\nSangram Jit Khar Dushanam\n\n5. Iti Vadati Tulsidas Shankar\nShesh Muni Man Ranjanam\nMama Hriday Kanj Nivas Kuru\nKamadi Khal Dal Ganjanam\n\nDoha\nManu Jahi Rachehu Milihi So Bar Sahaj Sundar Sanvaro\nKaruna Nidhan Sujan Silu Sanehu Janat Ravaro"
         },
         {
           "tabLabel": "Taraka",
           "title": "Shri Ram Taraka Mantra",
-          "nativeTitle": "श्री राम तारक मंत्र"
+          "nativeTitle": "श्री राम तारक मंत्र",
+          "nativeLangLabel": "हिंदी",
+          "native": "श्री राम जय राम जय जय राम॥",
+          "en": "Shri Ram Jai Ram Jai Jai Ram"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Ram Beej Mantra",
-          "nativeTitle": "राम बीज मंत्र"
+          "nativeTitle": "राम बीज मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ रां रामाय नमः॥\nॐ श्री रामाय नमः॥",
+          "en": "Om Ram Ramaya Namaha\nOm Shri Ramaya Namaha"
         },
         {
           "tabLabel": "Raghupati",
           "title": "Raghupati Raghav Raja Ram",
-          "nativeTitle": "रघुपति राघव राजा राम"
+          "nativeTitle": "रघुपति राघव राजा राम",
+          "nativeLangLabel": "हिंदी",
+          "native": "रघुपति राघव राजा राम\nपतित पावन सीता राम॥\n\nसीता राम सीता राम\nभज प्यारे तू सीता राम॥\n\nईश्वर अल्लाह तेरो नाम\nसबको सन्मति दे भगवान॥",
+          "en": "Raghupati Raghav Raja Ram\nPatit Pavan Sita Ram\n\nSita Ram Sita Ram\nBhaj Pyare Tu Sita Ram\n\nIshwar Allah Tero Naam\nSabko Sanmati De Bhagwan"
         }
       ]
     },
@@ -376,6 +1200,84 @@
       "category": "hindu",
       "primaryMantra": "Om Namo Narayanaya",
       "devanagariMantra": "ॐ नमो नारायणाय",
+      "phrases": [
+        "om namo narayanaya",
+        "namo narayana",
+        "om namo bhagavate vasudevaya",
+        "namo bhagavate vasudevaya",
+        "shriman narayan narayana hari hari",
+        "shriman narayan",
+        "narayan narayan hari hari",
+        "shantakaram bhujagashayanam",
+        "om vishnave namaha",
+        "vishnu sahasranama",
+        "नमो नारायणाय",
+        "विष्णवे नमः",
+        "ॐ नमो भगवते वासुदेवाय",
+        "श्रीमन्नारायण नारायण हरि हरि"
+      ],
+      "keywords": [
+        {
+          "word": "narayanaya",
+          "weight": 13
+        },
+        {
+          "word": "narayana",
+          "weight": 12
+        },
+        {
+          "word": "narayan",
+          "weight": 11
+        },
+        {
+          "word": "shriman",
+          "weight": 12
+        },
+        {
+          "word": "vasudevaya",
+          "weight": 13
+        },
+        {
+          "word": "bhagavate",
+          "weight": 10
+        },
+        {
+          "word": "vishnave",
+          "weight": 13
+        },
+        {
+          "word": "vishnu",
+          "weight": 12
+        },
+        {
+          "word": "shantakaram",
+          "weight": 11
+        },
+        {
+          "word": "padmanabha",
+          "weight": 11
+        },
+        {
+          "word": "achyuta",
+          "weight": 10
+        },
+        {
+          "word": "damodara",
+          "weight": 9
+        },
+        {
+          "word": "विष्णु",
+          "weight": 12
+        },
+        {
+          "word": "नारायण",
+          "weight": 12
+        },
+        {
+          "word": "नारायणाय",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "vishnu_upload_1.jpg",
@@ -407,22 +1309,34 @@
         {
           "tabLabel": "Om Jai Jagdish",
           "title": "Om Jai Jagdish Hare",
-          "nativeTitle": "ॐ जय जगदीश हरे"
+          "nativeTitle": "ॐ जय जगदीश हरे",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ जय जगदीश हरे, स्वामी जय जगदीश हरे।\nभक्त जनों के संकट, क्षण में दूर करे॥\nॐ जय जगदीश हरे॥\n\nजो ध्यावे फल पावे, दुःख बिनसे मन का।\nसुख सम्पत्ति घर आवे, कष्ट मिटे तन का॥\nॐ जय जगदीश हरे॥\n\nमात-पिता तुम मेरे, शरण गहूँ मैं किसकी।\nतुम बिन और न दूजा, आस करूँ मैं जिसकी॥\nॐ जय जगदीश हरे॥\n\nतुम पूरण परमात्मा, तुम अन्तर्यामी।\nपारब्रह्म परमेश्वर, तुम सबके स्वामी॥\nॐ जय जगदीश हरे॥\n\nतुम करुणा के सागर, तुम पालनकर्ता।\nमैं मूरख खल कामी, कृपा करो भर्ता॥\nॐ जय जगदीश हरे॥\n\nतुम हो एक अगोचर, सबके प्राणपति।\nकिस विधि मिलूँ दयामय, तुमको मैं कुमति॥\nॐ जय जगदीश हरे॥\n\nदीनबन्धु दुःखहर्ता, तुम ठाकुर मेरे।\nअपने हाथ उठाओ, द्वार पड़ा तेरे॥\nॐ जय जगदीश हरे॥\n\nविषय-विकार मिटाओ, पाप हरो देवा।\nश्रद्धा-भक्ति बढ़ाओ, सन्तन की सेवा॥\nॐ जय जगदीश हरे॥\n\nतन मन धन सब है तेरा, स्वामी सब कुछ है तेरा।\nतेरा तुझको अर्पण, क्या लागे मेरा॥\nॐ जय जगदीश हरे॥",
+          "en": "Om Jai Jagdish Hare, Swami Jai Jagdish Hare\nBhakt Jano Ke Sankat, Kshan Mein Door Kare\nOm Jai Jagdish Hare\n\nJo Dhyave Phal Pave, Dukh Binse Man Ka\nSukh Sampati Ghar Aave, Kasht Mite Tan Ka\nOm Jai Jagdish Hare\n\nMat Pita Tum Mere, Sharan Gahun Main Kiski\nTum Bin Aur Na Dooja, Aas Karun Main Jiski\nOm Jai Jagdish Hare\n\nTum Puran Paramatma, Tum Antaryami\nPara Brahma Parameshwar, Tum Sab Ke Swami\nOm Jai Jagdish Hare\n\nTum Karuna Ke Sagar, Tum Palankarta\nMain Moorakh Khal Kami, Kripa Karo Bharta\nOm Jai Jagdish Hare\n\nTum Ho Ek Agochar, Sab Ke Pran Pati\nKis Vidhi Milun Dayamaya, Tum Ko Main Kumati\nOm Jai Jagdish Hare\n\nDinabandhu Dukh Harta, Tum Thakur Mere\nApne Haath Uthao, Dwar Pada Tere\nOm Jai Jagdish Hare\n\nVishaya Vikar Mitao, Paap Haro Deva\nShraddha Bhakti Badhao, Santan Ki Seva\nOm Jai Jagdish Hare\n\nTan Man Dhan Sab Hai Tera, Swami Sab Kuchh Hai Tera\nTera Tujhko Arpan, Kya Lage Mera\nOm Jai Jagdish Hare"
         },
         {
           "tabLabel": "Shantakaram",
           "title": "Vishnu Dhyana Shloka",
-          "nativeTitle": "श्री विष्णु ध्यान श्लोक"
+          "nativeTitle": "श्री विष्णु ध्यान श्लोक",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं\nविश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम्।\nलक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यं\nवन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम्॥\n\nशुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्।\nप्रसन्नवदनं ध्यायेत्सर्वविघ्नोपशान्तये॥",
+          "en": "Shantakaram Bhujagashayanam Padmanabham Suresham\nVishvadharam Gaganasadrisham Meghavarnam Shubhangam\nLakshmikantham Kamalanayanam Yogibhir Dhyanagamyam\nVande Vishnum Bhavabhayaharam Sarvalokaikanatham\n\nShuklam Baradharam Vishnum Shashivarnam Chaturbhujam\nPrasanna Vadanam Dhyayet Sarva Vighnopa Shantaye"
         },
         {
           "tabLabel": "Narayan",
           "title": "Ashtakshari Narayan Mantra",
-          "nativeTitle": "अष्टाक्षरी नारायण मंत्र"
+          "nativeTitle": "अष्टाक्षरी नारायण मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ नमो नारायणाय॥\nश्रीमन् नारायण नारायण हरि हरि॥",
+          "en": "Om Namo Narayanaya\nShriman Narayan Narayan Hari Hari"
         },
         {
           "tabLabel": "Vasudevaya",
           "title": "Dwadashakshari Mantra",
-          "nativeTitle": "द्वादशाक्षरी मंत्र"
+          "nativeTitle": "द्वादशाक्षरी मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ नमो भगवते वासुदेवाय॥",
+          "en": "Om Namo Bhagavate Vasudevaya"
         }
       ]
     },
@@ -433,6 +1347,41 @@
       "category": "hindu",
       "primaryMantra": "Om Brahmane Namaha",
       "devanagariMantra": "ॐ ब्रह्मणे नमः",
+      "phrases": [
+        "om brahmane namaha",
+        "jai brahma dev",
+        "ब्रह्मणे नमः"
+      ],
+      "keywords": [
+        {
+          "word": "brahmane",
+          "weight": 13
+        },
+        {
+          "word": "brahma",
+          "weight": 12
+        },
+        {
+          "word": "prajapati",
+          "weight": 10
+        },
+        {
+          "word": "chaturmukha",
+          "weight": 11
+        },
+        {
+          "word": "vedatmanaya",
+          "weight": 10
+        },
+        {
+          "word": "ब्रह्मा",
+          "weight": 12
+        },
+        {
+          "word": "ब्रह्मणे",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "brahma_wiki_1.jpg",
@@ -444,7 +1393,10 @@
         {
           "tabLabel": "Gayatri",
           "title": "Lord Brahma · Gayatri",
-          "nativeTitle": "भगवान ब्रह्मा · Gayatri"
+          "nativeTitle": "भगवान ब्रह्मा · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ वेदात्मनाय विद्महे हिरण्यगर्भाय धीमहि तन्नो ब्रह्मा प्रचोदयात्\n\nॐ चतुर्मुखाय विद्महे",
+          "en": "Om Vedatmanaya Vidmahe Hiranyagarbhaya Dheemahi Tanno Brahma Prachodayat\n\nOm Chaturmukhaya Vidmahe Kamandalu Dharaya Dheemahi Tanno Brahma Prachodayat"
         }
       ]
     },
@@ -455,6 +1407,60 @@
       "category": "hindu",
       "primaryMantra": "Om Saravana Bhavaya Namaha",
       "devanagariMantra": "ॐ शरवण भवाय नमः",
+      "phrases": [
+        "saravana bhavaya",
+        "om saravanabhava",
+        "vel vel muruga",
+        "om skandaya namaha",
+        "शरवण भवाय",
+        "स्कन्दाय नमः"
+      ],
+      "keywords": [
+        {
+          "word": "kartikeya",
+          "weight": 12
+        },
+        {
+          "word": "murugan",
+          "weight": 12
+        },
+        {
+          "word": "muruga",
+          "weight": 12
+        },
+        {
+          "word": "saravana",
+          "weight": 12
+        },
+        {
+          "word": "saravanabhava",
+          "weight": 13
+        },
+        {
+          "word": "skanda",
+          "weight": 11
+        },
+        {
+          "word": "subramanya",
+          "weight": 12
+        },
+        {
+          "word": "shanmukha",
+          "weight": 11
+        },
+        {
+          "word": "कार्तिकेय",
+          "weight": 12
+        },
+        {
+          "word": "मुरुगन",
+          "weight": 12
+        },
+        {
+          "word": "स्कन्द",
+          "weight": 11
+        }
+      ],
       "images": [
         {
           "file": "kartikeya_wiki_1.jpg",
@@ -466,7 +1472,10 @@
         {
           "tabLabel": "Gayatri",
           "title": "Lord Kartikeya (Murugan) · Gayatri",
-          "nativeTitle": "श्री कार्तिकेय · Gayatri"
+          "nativeTitle": "श्री कार्तिकेय · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ तत्पुरुषाय विद्महे महासेनाय धीमहि तन्नो स्कन्दः प्रचोदयात्",
+          "en": "Om Tatpurushaya Vidmahe Mahasenaya Dheemahi Tanno Skandah Prachodayat"
         }
       ]
     },
@@ -477,6 +1486,38 @@
       "category": "hindu",
       "primaryMantra": "Om Namo Bhagavate Narasimhaya",
       "devanagariMantra": "ॐ नमो भगवते नरसिंहाय",
+      "phrases": [
+        "ugram viram maha vishnum",
+        "narasimhaya namaha",
+        "jai narasimha",
+        "नरसिंहाय नमः"
+      ],
+      "keywords": [
+        {
+          "word": "narasimha",
+          "weight": 13
+        },
+        {
+          "word": "narasimhaya",
+          "weight": 13
+        },
+        {
+          "word": "narsingh",
+          "weight": 12
+        },
+        {
+          "word": "nrusimha",
+          "weight": 12
+        },
+        {
+          "word": "ugram",
+          "weight": 10
+        },
+        {
+          "word": "नरसिंह",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "narasimha_wiki_1.jpg",
@@ -488,12 +1529,18 @@
         {
           "tabLabel": "Ugram Viram",
           "title": "Lord Narasimha · Ugram Viram",
-          "nativeTitle": "श्री नरसिंह · Ugram Viram"
+          "nativeTitle": "श्री नरसिंह · Ugram Viram",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ उग्रं वीरं महाविष्णुं ज्वलन्तं सर्वतोमुखम्",
+          "en": "Om Ugram Viram Maha Vishnum Jvalantam Sarvato Mukham Nrisimham Bhishanam Bhadram Mrityu Mrityum Namamyaham"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Lord Narasimha · Gayatri",
-          "nativeTitle": "श्री नरसिंह · Gayatri"
+          "nativeTitle": "श्री नरसिंह · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ वज्रनखाय विद्महे तीक्ष्णदंष्ट्राय धीमहि तन्नो नरसिंहः प्रचोदयात्",
+          "en": "Om Vajranakhaya Vidmahe Tikshnadamshtraya Dheemahi Tanno Narasimhah Prachodayat"
         }
       ]
     },
@@ -504,6 +1551,39 @@
       "category": "hindu",
       "primaryMantra": "Om Dram Dattatreyaya Namaha",
       "devanagariMantra": "ॐ द्रां दत्तात्रेयाय नमः",
+      "phrases": [
+        "dram dattatreyaya namaha",
+        "dattatreyaya namah",
+        "digambara digambara",
+        "jai gurudev datta",
+        "द्रां दत्तात्रेयाय नमः"
+      ],
+      "keywords": [
+        {
+          "word": "dattatreya",
+          "weight": 13
+        },
+        {
+          "word": "dattatreyaya",
+          "weight": 13
+        },
+        {
+          "word": "datta",
+          "weight": 10
+        },
+        {
+          "word": "avadhoota",
+          "weight": 10
+        },
+        {
+          "word": "digambara",
+          "weight": 9
+        },
+        {
+          "word": "दत्तात्रेय",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "dattatreya_wiki_1.jpg",
@@ -515,12 +1595,18 @@
         {
           "tabLabel": "Gayatri",
           "title": "Lord Dattatreya · Gayatri",
-          "nativeTitle": "श्री दत्तात्रेय · Gayatri"
+          "nativeTitle": "श्री दत्तात्रेय · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ दिगम्बराय विद्महे योगिराजाय धीमहि तन्नो दत्तः प्रचोदयात्",
+          "en": "Om Digambaraya Vidmahe Yogirajaya Dheemahi Tanno Dattah Prachodayat"
         },
         {
           "tabLabel": "Gurudev Datta",
           "title": "Lord Dattatreya · Gurudev Datta",
-          "nativeTitle": "श्री दत्तात्रेय · Gurudev Datta"
+          "nativeTitle": "श्री दत्तात्रेय · Gurudev Datta",
+          "nativeLangLabel": "हिंदी",
+          "native": "श्री गुरुदेव दत्त",
+          "en": "Shri Gurudev Datta Jai Gurudev Datta"
         }
       ]
     },
@@ -531,6 +1617,44 @@
       "category": "hindu",
       "primaryMantra": "Om Uma Maheswarabhyam Namaha",
       "devanagariMantra": "ॐ उमा महेश्वराभ्यां नमः",
+      "phrases": [
+        "om parvatyai namaha",
+        "om hreem yogini yogeswari",
+        "swayamvara parvati",
+        "uma maheswara",
+        "jai maa parvati",
+        "पार्वत्यै नमः"
+      ],
+      "keywords": [
+        {
+          "word": "parvati",
+          "weight": 12
+        },
+        {
+          "word": "parvatyai",
+          "weight": 13
+        },
+        {
+          "word": "gauri",
+          "weight": 11
+        },
+        {
+          "word": "uma",
+          "weight": 5
+        },
+        {
+          "word": "shailaputri",
+          "weight": 10
+        },
+        {
+          "word": "पार्वती",
+          "weight": 12
+        },
+        {
+          "word": "गौरी",
+          "weight": 11
+        }
+      ],
       "images": [
         {
           "file": "parvati_1.jpg",
@@ -547,12 +1671,18 @@
         {
           "tabLabel": "Gauri Mantra",
           "title": "Goddess Parvati · Gauri Mantra",
-          "nativeTitle": "माँ पार्वती · Gauri Mantra"
+          "nativeTitle": "माँ पार्वती · Gauri Mantra",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ गौर्यै नमः",
+          "en": "Om Gauriyai Namaha"
         },
         {
           "tabLabel": "Swayamvara Parva",
           "title": "Goddess Parvati · Swayamvara Parva",
-          "nativeTitle": "माँ पार्वती · Swayamvara Parva"
+          "nativeTitle": "माँ पार्वती · Swayamvara Parva",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ ह्रीं योगिनि योगेश्वरि",
+          "en": "Om Hreem Yogini Yogeswari Yoga Bhayankari Sakala Sthavara Jangamasya"
         }
       ]
     },
@@ -563,6 +1693,46 @@
       "category": "hindu",
       "primaryMantra": "Om Hreem Radhikayei Namaha",
       "devanagariMantra": "ॐ ह्रीं राधिकायै नमः",
+      "phrases": [
+        "radhe radhe",
+        "radhikayei namaha",
+        "om radhayai namaha",
+        "radhayai namah",
+        "jai shri radhe",
+        "राधे राधे",
+        "राधिकायै नमः",
+        "राधायै नमः"
+      ],
+      "keywords": [
+        {
+          "word": "radhika",
+          "weight": 12
+        },
+        {
+          "word": "radhikayei",
+          "weight": 13
+        },
+        {
+          "word": "radharani",
+          "weight": 12
+        },
+        {
+          "word": "radhe",
+          "weight": 10
+        },
+        {
+          "word": "radha",
+          "weight": 11
+        },
+        {
+          "word": "राधा",
+          "weight": 12
+        },
+        {
+          "word": "राधे",
+          "weight": 11
+        }
+      ],
       "images": [
         {
           "file": "radha_wiki_1.jpg",
@@ -574,7 +1744,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Goddess Radha Mantra",
-          "nativeTitle": "श्री राधा"
+          "nativeTitle": "श्री राधा",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ ह्रीं राधिकायै नमः",
+          "en": "Om Hreem Radhikayei Namaha"
         }
       ]
     },
@@ -585,6 +1758,49 @@
       "category": "hindu",
       "primaryMantra": "Om Bhur Bhuvah Svah Tat Savitur Varenyam",
       "devanagariMantra": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं",
+      "phrases": [
+        "bhur bhuvah svah",
+        "tat savitur varenyam",
+        "bhargo devasya dhimahi",
+        "dhiyo yo nah prachodayat",
+        "gayatri mantra",
+        "भूर्भुवः स्वः",
+        "तत्सवितुर्वरेण्यं"
+      ],
+      "keywords": [
+        {
+          "word": "gayatri",
+          "weight": 13
+        },
+        {
+          "word": "savitur",
+          "weight": 12
+        },
+        {
+          "word": "varenyam",
+          "weight": 12
+        },
+        {
+          "word": "bhargo",
+          "weight": 11
+        },
+        {
+          "word": "dhimahi",
+          "weight": 11
+        },
+        {
+          "word": "prachodayat",
+          "weight": 12
+        },
+        {
+          "word": "bhuvah",
+          "weight": 10
+        },
+        {
+          "word": "गायत्री",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "gayatri_wiki_1.jpg",
@@ -596,7 +1812,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Goddess Gayatri Mantra",
-          "nativeTitle": "गायत्री माता"
+          "nativeTitle": "गायत्री माता",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं",
+          "en": "Om Bhur Bhuvah Svah Tat Savitur Varenyam"
         }
       ]
     },
@@ -607,6 +1826,48 @@
       "category": "hindu",
       "primaryMantra": "Om Aim Hreem Shreem Lalita Ambikayai Namaha",
       "devanagariMantra": "ॐ ऐं ह्रीं श्रीं ललिताम्बिकायै नमः",
+      "phrases": [
+        "tripura sundari",
+        "lalita sahasranama",
+        "lalita ambikayai",
+        "shri vidya",
+        "ललिता सहस्रनाम",
+        "त्रिपुर सुन्दरी"
+      ],
+      "keywords": [
+        {
+          "word": "lalita",
+          "weight": 12
+        },
+        {
+          "word": "lalitambika",
+          "weight": 13
+        },
+        {
+          "word": "tripurasundari",
+          "weight": 13
+        },
+        {
+          "word": "rajarajeshwari",
+          "weight": 12
+        },
+        {
+          "word": "shodashi",
+          "weight": 11
+        },
+        {
+          "word": "sriyantra",
+          "weight": 11
+        },
+        {
+          "word": "ललिता",
+          "weight": 12
+        },
+        {
+          "word": "त्रिपुरा",
+          "weight": 11
+        }
+      ],
       "images": [
         {
           "file": "lalita_wiki_1.jpg",
@@ -618,12 +1879,18 @@
         {
           "tabLabel": "Tripura Sundari",
           "title": "Lalita Tripura Sundari · Tripura Sundari",
-          "nativeTitle": "ललिता त्रिपुर सुन्दरी · Tripura Sundari"
+          "nativeTitle": "ललिता त्रिपुर सुन्दरी · Tripura Sundari",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ ऐं ह्रीं श्रीं त्रिपुरसुन्दर्यै नमः",
+          "en": "Om Aim Hreem Shreem Tripura Sundaryai Namaha"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Lalita Tripura Sundari · Gayatri",
-          "nativeTitle": "ललिता त्रिपुर सुन्दरी · Gayatri"
+          "nativeTitle": "ललिता त्रिपुर सुन्दरी · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ महाभागायै च विद्महे",
+          "en": "Om Sri Mahabhagayai Cha Vidmahe Kamarajayai Dheemahi Tanno Lalita Prachodayat"
         }
       ]
     },
@@ -634,6 +1901,33 @@
       "category": "hindu",
       "primaryMantra": "Om Annapurnaye Namaha",
       "devanagariMantra": "ॐ अन्नपूर्णायै नमः",
+      "phrases": [
+        "annapurne sadapurne",
+        "annapurnaye namaha",
+        "अन्नपूर्णायै नमः"
+      ],
+      "keywords": [
+        {
+          "word": "annapurna",
+          "weight": 13
+        },
+        {
+          "word": "annapurne",
+          "weight": 13
+        },
+        {
+          "word": "annapurnaye",
+          "weight": 13
+        },
+        {
+          "word": "sadapurne",
+          "weight": 11
+        },
+        {
+          "word": "अन्नपूर्णा",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "annapurna_wiki_1.jpg",
@@ -645,7 +1939,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Goddess Annapurna Mantra",
-          "nativeTitle": "माँ अन्नपूर्णा"
+          "nativeTitle": "माँ अन्नपूर्णा",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ अन्नपूर्णायै नमः",
+          "en": "Om Annapurnaye Namaha"
         }
       ]
     },
@@ -656,6 +1953,40 @@
       "category": "hindu",
       "primaryMantra": "Om Hlreem Bagalamukhi Sarva Dushtanam",
       "devanagariMantra": "ॐ ह्लीं बगलामुखि सर्वदुष्टानां",
+      "phrases": [
+        "hlreem bagalamukhi",
+        "hleem bagalamukhi",
+        "sarva dushtanam",
+        "pitambara devi",
+        "stambhaya jihvaam",
+        "बगलामुखि"
+      ],
+      "keywords": [
+        {
+          "word": "bagalamukhi",
+          "weight": 14
+        },
+        {
+          "word": "bagla",
+          "weight": 11
+        },
+        {
+          "word": "pitambara",
+          "weight": 11
+        },
+        {
+          "word": "hlreem",
+          "weight": 10
+        },
+        {
+          "word": "hleem",
+          "weight": 10
+        },
+        {
+          "word": "बगलामुखी",
+          "weight": 14
+        }
+      ],
       "images": [
         {
           "file": "bagalamukhi_wiki_1.jpg",
@@ -667,7 +1998,10 @@
         {
           "tabLabel": "Beej Mantra",
           "title": "Goddess Bagalamukhi · Beej Mantra",
-          "nativeTitle": "माँ बगलामुखी · Beej Mantra"
+          "nativeTitle": "माँ बगलामुखी · Beej Mantra",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ ह्लीं बगलामुखि नमः",
+          "en": "Om Hleem Bagalamukhi Namaha"
         }
       ]
     },
@@ -678,6 +2012,104 @@
       "category": "hindu",
       "primaryMantra": "Om Kaal Bhairavaya Namaha",
       "devanagariMantra": "ॐ काल भैरवाय नमः",
+      "phrases": [
+        "kaal bhairavaya namaha",
+        "om bhairavaya namaha",
+        "om bhram bhairavaya",
+        "kal bhairav",
+        "kala bhairava",
+        "kaal bhairav ashtakam",
+        "jai kaal bhairav",
+        "काल भैरवाय नमः",
+        "काल भैरव",
+        "ॐ भैरवाय नमः"
+      ],
+      "keywords": [
+        {
+          "word": "kaalbhairav",
+          "weight": 14
+        },
+        {
+          "word": "kalabhairava",
+          "weight": 14
+        },
+        {
+          "word": "bhairavaya",
+          "weight": 12
+        },
+        {
+          "word": "bhairavay",
+          "weight": 12
+        },
+        {
+          "word": "bhairava",
+          "weight": 11
+        },
+        {
+          "word": "bhairav",
+          "weight": 11
+        },
+        {
+          "word": "bhrave",
+          "weight": 12
+        },
+        {
+          "word": "bhairave",
+          "weight": 12
+        },
+        {
+          "word": "bherave",
+          "weight": 11
+        },
+        {
+          "word": "bhairo",
+          "weight": 11
+        },
+        {
+          "word": "bheru",
+          "weight": 10
+        },
+        {
+          "word": "bharava",
+          "weight": 10
+        },
+        {
+          "word": "byrava",
+          "weight": 10
+        },
+        {
+          "word": "kaal",
+          "weight": 7
+        },
+        {
+          "word": "kashi",
+          "weight": 6
+        },
+        {
+          "word": "kotwal",
+          "weight": 8
+        },
+        {
+          "word": "भैरव",
+          "weight": 12
+        },
+        {
+          "word": "भैरवाय",
+          "weight": 13
+        },
+        {
+          "word": "कालभैरव",
+          "weight": 14
+        },
+        {
+          "word": "भैरो",
+          "weight": 11
+        },
+        {
+          "word": "बैरव",
+          "weight": 11
+        }
+      ],
       "images": [
         {
           "file": "kaal_bhairav_drive_1.jpg",
@@ -704,7 +2136,10 @@
         {
           "tabLabel": "Bhairavashtakam",
           "title": "Kalabhairavashtakam",
-          "nativeTitle": "श्री कालभैरवाष्टकम्"
+          "nativeTitle": "श्री कालभैरवाष्टकम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. देवराजसेव्यमानपावनाङ्घ्रिपङ्कजं\nव्यालयज्ञसूत्रमिन्दुशेखरं कृपाकरम्।\nनारदादियोगिवृन्दवन्दितं दिगम्बरं\nकाशिकापुराधिनाथकालभैरवं भजे॥\n\n२. भानुकोटिभास्वरं भवाब्धितारकं परं\nनीलकण्ठमीप्सितार्थदायकं त्रिलोचनम्।\nकालकालमम्बुजाक्षमक्षशूलमक्षरं\nकाशिकापुराधिनाथकालभैरवं भजे॥\n\n३. शूलटङ्कपाददण्डपाणिमादिकारणं\nश्यामकायमादिदेवमक्षरं निरामयम्।\nभीमविक्रमं प्रभुं विचित्रताण्डवप्रियं\nकाशिकापुराधिनाथकालभैरवं भजे॥\n\n४. भुक्तिमुक्तिदायकं प्रशस्तचारुविग्रहं\nभक्तवत्सलं स्थितं समस्तलोकविग्रहम्।\nविनिक्वणन्मनोज्ञहेमकिङ्किणीलसत्कटिं\nकाशिकापुराधिनाथकालभैरवं भजे॥\n\n५. धर्मसेतुपालकं त्वधर्ममार्गनाशकं\nकर्मपाशमोचकं सुशर्मदायकं विभुम्।\nस्वर्णवर्णशेषपाशशोभिताङ्गमण्डलं\nकाशिकापुराधिनाथकालभैरवं भजे॥\n\n६. रत्नपादुकाप्रभाभिरामपादयुग्मकं\nनित्यमद्वितीयमिष्टदैवतं निरञ्जनम्।\nमृत्युदर्पनाशनं करालदंष्ट्रमोक्षणं\nकाशिकापुराधिनाथकालभैरवं भजे॥\n\n७. अट्टहासभिन्नपद्मजाण्डकोशसन्ततिं\nदृष्टिपातनष्टपापजालमुग्रशासनम्।\nअष्टसिद्धिदायकं कपालमालिकाधरं\nकाशिकापुराधिनाथकालभैरवं भजे॥\n\n८. भूतसङ्घनायकं विशालकीर्तिदायकं\nकाशिवासलोकपुण्यपापशोधकं विभुम्।\nनीतिमार्गकोविदं पुरातनं जगत्पतिं\nकाशिकापुराधिनाथकालभैरवं भजे॥\n\nफलश्रुति\nकालभैरवाष्टकं पठन्ति ये मनोहरं\nज्ञानमुक्तिसाधनं विचित्रपुण्यवर्धनम्।\nशोकमोहदैन्यलोभकोपतापनाशनं\nप्रयान्ति कालभैरवाङ्घ्रिसन्निधिं नरा ध्रुवम्॥",
+          "en": "1. Deva Raja Sevyamana Pavana Anghri Pankajam\nVyala Yajna Sutram Indu Shekharam Kripakaram\nNaradadi Yogi Vrinda Vanditam Digambaram\nKashika Pura Adhinatha Kalabhairavam Bhaje\n\n2. Bhanu Koti Bhasvaram Bhavabdhi Tarakam Param\nNeela Kantham Ipsitartha Dayakam Trilochanam\nKalakalam Ambujaksham Aksha Shulam Aksharam\nKashika Pura Adhinatha Kalabhairavam Bhaje\n\n3. Shula Tanka Pasha Danda Pani Madi Karanam\nShyama Kayam Adi Devam Aksharam Niramayam\nBhima Vikramam Prabhum Vichitra Tandava Priyam\nKashika Pura Adhinatha Kalabhairavam Bhaje\n\n4. Bhukti Mukti Dayakam Prashasta Charu Vigraham\nBhakta Vatsalam Sthitam Samasta Loka Vigraham\nVinikvanan Manojna Hema Kinkini Lasat Katim\nKashika Pura Adhinatha Kalabhairavam Bhaje\n\n5. Dharma Setu Palakam Tvadhama Marga Nashakam\nKarma Pasha Mochakam Su Sharma Dayakam Vibhum\nSvarna Varna Shesha Pasha Shobhitanga Mandalam\nKashika Pura Adhinatha Kalabhairavam Bhaje\n\n6. Ratna Paduka Prabhabhirama Pada Yugmakam\nNityam Advitiyam Ishta Daivatam Niranjanam\nMrityu Darpa Nashanam Karala Damshtra Mokshanam\nKashika Pura Adhinatha Kalabhairavam Bhaje\n\n7. Attahasa Bhinna Padmaja Anda Kosha Santatim\nDrishti Pata Nashta Papa Jalam Ugra Shasanam\nAshta Siddhi Dayakam Kapala Malika Dharam\nKashika Pura Adhinatha Kalabhairavam Bhaje\n\n8. Bhuta Sangha Nayakam Vishala Kirti Dayakam\nKashi Vasa Loka Punya Papa Shodhakam Vibhum\nNiti Marga Kovidam Puratanam Jagat Patim\nKashika Pura Adhinatha Kalabhairavam Bhaje\n\nPhala Shruti\nKalabhairavashtakam Pathamti Ye Manoharam\nJnana Mukti Sadhanam Vichitra Punya Vardhanam\nShoka Moha Dainya Lobha Kopa Tapa Nashanam\nPrayanti Kalabhairava Anghri Sannidhim Nara Dhruvam"
         }
       ]
     },
@@ -715,6 +2150,69 @@
       "category": "hindu",
       "primaryMantra": "Om Hreem Batukaya Apad Uddharanaya Kuru Kuru Batukaya Hreem Om",
       "devanagariMantra": "ॐ ह्रीं बटुकाय आपदुद्धारणाय कुरु कुरु बटुकाय ह्रीं ॐ",
+      "phrases": [
+        "batuk bhairav",
+        "batuka bhairava",
+        "batuk bhairvaya",
+        "batuk bharav",
+        "batuk bhairavaya",
+        "batukaya apad uddharanaya",
+        "kuru kuru batukaya",
+        "om hreem batukaya",
+        "om batuk",
+        "बटुक भैरव",
+        "बटुकाय आपदुद्धारणाय"
+      ],
+      "keywords": [
+        {
+          "word": "batuk",
+          "weight": 14
+        },
+        {
+          "word": "batuka",
+          "weight": 14
+        },
+        {
+          "word": "batukaya",
+          "weight": 14
+        },
+        {
+          "word": "batook",
+          "weight": 14
+        },
+        {
+          "word": "batuck",
+          "weight": 13
+        },
+        {
+          "word": "butuk",
+          "weight": 13
+        },
+        {
+          "word": "vatuk",
+          "weight": 13
+        },
+        {
+          "word": "vatuka",
+          "weight": 13
+        },
+        {
+          "word": "uddharanaya",
+          "weight": 12
+        },
+        {
+          "word": "apad",
+          "weight": 8
+        },
+        {
+          "word": "बटुक",
+          "weight": 14
+        },
+        {
+          "word": "बटुकाय",
+          "weight": 14
+        }
+      ],
       "images": [
         {
           "file": "batuk_bhairav_drive_1.jpg",
@@ -741,7 +2239,10 @@
         {
           "tabLabel": "Apad Uddharana",
           "title": "Batuk Bhairav Apad Uddharana Mantra",
-          "nativeTitle": "बटुक भैरव आपदुद्धारण मंत्र"
+          "nativeTitle": "बटुक भैरव आपदुद्धारण मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ ह्रीं बटुकाय आपदुद्धारणाय\nकुरु कुरु बटुकाय ह्रीं ॐ॥\n\nकराल दण्ड धारिणे कराल काल रूपिणे।\nत्रिशूल डमरू धरा नमोऽस्तु बटुकाय ते॥\n\nॐ बटुक भैरवाय नमः॥",
+          "en": "Om Hreem Batukaya Apad Uddharanaya\nKuru Kuru Batukaya Hreem Om\n\nKarala Danda Dharine Karala Kala Rupine\nTrishula Damaru Dhara Namostu Batukaya Te\n\nOm Batuk Bhairavaya Namaha"
         }
       ]
     },
@@ -752,6 +2253,126 @@
       "category": "navagraha",
       "primaryMantra": "Om Hram Hreem Hraum Sah Suryaya Namaha",
       "devanagariMantra": "ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः",
+      "phrases": [
+        "hram hreem hraum sah suryaya",
+        "om ghrini suryaya",
+        "ghrini suryaya namaha",
+        "om suryaya namaha",
+        "suryaya namah",
+        "om surya devaya",
+        "surya devaya namaha",
+        "om suri devayam",
+        "suri devayam",
+        "om surya dev",
+        "om bhur bhuvah svah",
+        "om bhur bhuvah suva",
+        "tat savitur varenyam",
+        "tat savittur vareneyam",
+        "bhargo devasya dhimahi",
+        "dhiyo yo nah prachodayat",
+        "gayatri mantra",
+        "aditya hridayam",
+        "om adityaya namaha",
+        "jai surya dev",
+        "सूर्याय नमः",
+        "ॐ घृणि सूर्याय नमः",
+        "आदित्य हृदय",
+        "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं"
+      ],
+      "keywords": [
+        {
+          "word": "suryaya",
+          "weight": 14
+        },
+        {
+          "word": "surya",
+          "weight": 12
+        },
+        {
+          "word": "suryadev",
+          "weight": 14
+        },
+        {
+          "word": "suryadevaya",
+          "weight": 14
+        },
+        {
+          "word": "suryadevayam",
+          "weight": 14
+        },
+        {
+          "word": "suri",
+          "weight": 11
+        },
+        {
+          "word": "devayam",
+          "weight": 8
+        },
+        {
+          "word": "ghrini",
+          "weight": 12
+        },
+        {
+          "word": "savitur",
+          "weight": 13
+        },
+        {
+          "word": "savittur",
+          "weight": 13
+        },
+        {
+          "word": "varenyam",
+          "weight": 13
+        },
+        {
+          "word": "vareneyam",
+          "weight": 13
+        },
+        {
+          "word": "bhargo",
+          "weight": 12
+        },
+        {
+          "word": "bhuvah",
+          "weight": 11
+        },
+        {
+          "word": "aditya",
+          "weight": 11
+        },
+        {
+          "word": "adityaya",
+          "weight": 12
+        },
+        {
+          "word": "bhaskara",
+          "weight": 11
+        },
+        {
+          "word": "ravi",
+          "weight": 9
+        },
+        {
+          "word": "savita",
+          "weight": 9
+        },
+        {
+          "word": "सूर्य",
+          "weight": 12
+        },
+        {
+          "word": "सूर्याय",
+          "weight": 14
+        },
+        {
+          "word": "घृणि",
+          "weight": 12
+        },
+        {
+          "word": "आदित्य",
+          "weight": 11
+        }
+      ],
       "images": [
         {
           "file": "surya_1.jpg",
@@ -783,17 +2404,26 @@
         {
           "tabLabel": "Gayatri",
           "title": "Gayatri Mahamantra",
-          "nativeTitle": "गायत्री महामंत्र"
+          "nativeTitle": "गायत्री महामंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ भूर्भुवः स्वः\nतत्सवितुर्वरेण्यं\nभर्गो देवस्य धीमहि\nधियो यो नः प्रचोदयात्॥",
+          "en": "Om Bhur Bhuvah Svah\nTat Savitur Varenyam\nBhargo Devasya Dhimahi\nDhiyo Yo Nah Prachodayat"
         },
         {
           "tabLabel": "Surya Ashtakam",
           "title": "Surya Ashtakam",
-          "nativeTitle": "श्री सूर्याष्टकम्"
+          "nativeTitle": "श्री सूर्याष्टकम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. आदिदेव नमस्तुभ्यं प्रसीद मम भास्कर।\nदिवाकर नमस्तुभ्यं प्रभाकर नमोऽस्तु ते॥\n\n२. सप्ताश्वरथमारूढं प्रचण्डं कश्यपात्मजम्।\nश्वेतपद्मधरं देवं तं सूर्यं प्रणमाम्यहम्॥\n\n३. लोहितं रथमारूढं सर्वलोकपितामहम्।\nमहापापहरं देवं तं सूर्यं प्रणमाम्यहम्॥\n\n४. त्रैगुण्यं च महाशूरं ब्रह्माविष्णुमहेश्वरम्।\nमहापापहरं देवं तं सूर्यं प्रणमाम्यहम्॥\n\n५. बृंहितं तेजःपुञ्जं च वायुमाकाशमेव च।\nप्रभुं च सर्वलोकानां तं सूर्यं प्रणमाम्यहम्॥\n\n६. बन्धूकपुष्पसङ्काशं हारकुण्डलभूषितम्।\nएकचक्रधरं देवं तं सूर्यं प्रणमाम्यहम्॥\n\n७. तं सूर्यं जगत्कर्तारं महातेजःप्रदीपनम्।\nमहापापहरं देवं तं सूर्यं प्रणमाम्यहम्॥\n\n८. तं सूर्यं जगतां नाथं ज्ञानप्रकाशकं परम्।\nमहापापहरं देवं तं सूर्यं प्रणमाम्यहम्॥",
+          "en": "1. Adideva Namastubhyam, Prasida Mama Bhaskara\nDivakara Namastubhyam, Prabhakara Namostute\n\n2. Saptashva Ratha Marudham, Prachandam Kashyapatmajam\nShveta Padma Dharam Devam, Tam Suryam Pranamamyaham\n\n3. Lohitam Ratha Marudham, Sarva Loka Pitamaham\nMahapapa Haram Devam, Tam Suryam Pranamamyaham\n\n4. Traigunyam Cha Mahashuram, Brahma Vishnu Maheshvaram\nMahapapa Haram Devam, Tam Suryam Pranamamyaham\n\n5. Brimhitam Tejah Punjam Cha, Vayum Akasham Eva Cha\nPrabhum Cha Sarva Lokanam, Tam Suryam Pranamamyaham\n\n6. Bandhuka Pushpa Sankasham, Hara Kundala Bhushitam\nEkachakra Dharam Devam, Tam Suryam Pranamamyaham\n\n7. Tam Suryam Jagat Kartaram, Maha Tejah Pradipanama\nMahapapa Haram Devam, Tam Suryam Pranamamyaham\n\n8. Tam Suryam Jagatam Natham, Jnana Prakashakam Param\nMahapapa Haram Devam, Tam Suryam Pranamamyaham"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Surya Beej Mantra",
-          "nativeTitle": "सूर्य बीज मंत्र"
+          "nativeTitle": "सूर्य बीज मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः॥\nॐ घृणि सूर्याय नमः॥",
+          "en": "Om Hram Hreem Hraum Sah Suryaya Namaha\nOm Ghrini Suryaya Namaha"
         }
       ]
     },
@@ -804,6 +2434,79 @@
       "category": "navagraha",
       "primaryMantra": "Om Shram Shreem Shraum Sah Chandraya Namaha",
       "devanagariMantra": "ॐ श्रां श्रीं श्रौं सः चन्द्राय नमः",
+      "phrases": [
+        "shram shreem shraum sah chandraya",
+        "om chan chandraye",
+        "chan chandraye namah",
+        "om chandraye namah",
+        "om som somaya",
+        "som somaya namaha",
+        "om chandraya namaha",
+        "om somaya namaha",
+        "somaya namah",
+        "चन्द्राय नमः",
+        "सोमाय नमः",
+        "ॐ सों सोमाय नमः",
+        "ॐ चं चन्द्राय नमः"
+      ],
+      "keywords": [
+        {
+          "word": "chandraya",
+          "weight": 14
+        },
+        {
+          "word": "chandraye",
+          "weight": 14
+        },
+        {
+          "word": "chandray",
+          "weight": 14
+        },
+        {
+          "word": "chandrai",
+          "weight": 14
+        },
+        {
+          "word": "chandramase",
+          "weight": 13
+        },
+        {
+          "word": "chandra",
+          "weight": 12
+        },
+        {
+          "word": "chandradev",
+          "weight": 13
+        },
+        {
+          "word": "chand",
+          "weight": 8
+        },
+        {
+          "word": "somaya",
+          "weight": 13
+        },
+        {
+          "word": "soma",
+          "weight": 10
+        },
+        {
+          "word": "shashi",
+          "weight": 10
+        },
+        {
+          "word": "चन्द्र",
+          "weight": 12
+        },
+        {
+          "word": "चन्द्राय",
+          "weight": 14
+        },
+        {
+          "word": "सोमाय",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "chandra_drive_1.jpg",
@@ -825,17 +2528,26 @@
         {
           "tabLabel": "Stotram",
           "title": "Chandra Navagraha Stotram",
-          "nativeTitle": "चन्द्र नवग्रह स्तोत्रम्"
+          "nativeTitle": "चन्द्र नवग्रह स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "दधिशङ्खतुषाराभं क्षीरोदार्णवसम्भवम्।\nनमामि शशिनं सोमं शम्भोर्मुकुटभूषणम्॥\n\nॐ श्रां श्रीं श्रौं सः चन्द्राय नमः॥\nॐ सों सोमाय नमः॥",
+          "en": "Dadhi Shankha Tusharabham\nKshirodarnava Sambhavam\nNamami Shashinam Somam\nShambhor Mukuta Bhushanam\n\nOm Shram Shreem Shraum Sah Chandraya Namaha\nOm Som Somaya Namaha"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Chandra Dev (Moon) · Beej Mantra",
-          "nativeTitle": "चन्द्र देव · Beej Mantra"
+          "nativeTitle": "चन्द्र देव · Beej Mantra",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ श्रां श्रीं श्रौं सः चन्द्राय नमः\n\nॐ चं चन्द्राय नमः\n\nॐ सों सोमाय नमः",
+          "en": "Om Shram Shreem Shraum Sah Chandraya Namaha\n\nOm Chan Chandraye Namah\n\nOm Som Somaya Namaha"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Chandra Dev (Moon) · Gayatri",
-          "nativeTitle": "चन्द्र देव · Gayatri"
+          "nativeTitle": "चन्द्र देव · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ पद्मध्वजाय विद्महे हेमरूपाय धीमहि तन्नो चन्द्रः प्रचोदयात्",
+          "en": "Om Padmadhwajaya Vidmahe Hema Roopaya Dheemahi Tanno Chandrah Prachodayat"
         }
       ]
     },
@@ -846,6 +2558,90 @@
       "category": "navagraha",
       "primaryMantra": "Om Kram Kreem Kraum Sah Bhaumaya Namaha",
       "devanagariMantra": "ॐ क्रां क्रीं क्रौं सः भौमाय नमः",
+      "phrases": [
+        "kram kreem kraum sah bhaumaya",
+        "om mam mangalaya",
+        "om mam mangalay",
+        "mam mangalay namah",
+        "mam mangalaya",
+        "mangalaya namah",
+        "mangalay namah",
+        "om mangalaya namaha",
+        "om ang angarakaya",
+        "om angarakaya namaha",
+        "angarakaya namah",
+        "bhaumaya namah",
+        "भौमाय नमः",
+        "मंगलाय नमः",
+        "ॐ मं मंगलाय नमः",
+        "ॐ अं अंगारकाय नमः"
+      ],
+      "keywords": [
+        {
+          "word": "mangalaya",
+          "weight": 14
+        },
+        {
+          "word": "mangalay",
+          "weight": 14
+        },
+        {
+          "word": "mangalai",
+          "weight": 14
+        },
+        {
+          "word": "mangala",
+          "weight": 13
+        },
+        {
+          "word": "mangal",
+          "weight": 12
+        },
+        {
+          "word": "mangale",
+          "weight": 12
+        },
+        {
+          "word": "mongal",
+          "weight": 11
+        },
+        {
+          "word": "bhaumaya",
+          "weight": 14
+        },
+        {
+          "word": "bhauma",
+          "weight": 12
+        },
+        {
+          "word": "angarakaya",
+          "weight": 13
+        },
+        {
+          "word": "angaraka",
+          "weight": 12
+        },
+        {
+          "word": "kuja",
+          "weight": 11
+        },
+        {
+          "word": "मंगल",
+          "weight": 13
+        },
+        {
+          "word": "मंगलाय",
+          "weight": 14
+        },
+        {
+          "word": "भौमाय",
+          "weight": 14
+        },
+        {
+          "word": "अंगारकाय",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "mangala_drive_1.jpg",
@@ -867,17 +2663,26 @@
         {
           "tabLabel": "Stotram",
           "title": "Mangala Navagraha Stotram",
-          "nativeTitle": "मंगल नवग्रह स्तोत्रम्"
+          "nativeTitle": "मंगल नवग्रह स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "धरणीगर्भसम्भूतं विद्युत्कान्तिसमप्रभम्।\nकुमारं शक्तिहस्तं तं मङ्गलं प्रणमाम्यहम्॥\n\nॐ क्रां क्रीं क्रौं सः भौमाय नमः॥\nॐ मं मङ्गलाय नमः॥",
+          "en": "Dharani Garbha Sambhutam\nVidyut Kanti Samaprabham\nKumaram Shakti Hastam Tam\nMangalam Pranamamyaham\n\nOm Kram Kreem Kraum Sah Bhaumaya Namaha\nOm Mam Mangalaya Namaha"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Mangala Dev (Mars) · Beej Mantra",
-          "nativeTitle": "मंगल देव · Beej Mantra"
+          "nativeTitle": "मंगल देव · Beej Mantra",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ मं मंगलाय नमः\n\nॐ क्रां क्रीं क्रौं सः भौमाय नमः",
+          "en": "Om Mam Mangalaya Namaha\n\nOm Kram Kreem Kraum Sah Bhaumaya Namaha"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Mangala Dev (Mars) · Gayatri",
-          "nativeTitle": "मंगल देव · Gayatri"
+          "nativeTitle": "मंगल देव · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ वीरध्वजाय विद्महे विघ्नहस्ताय धीमहि तन्नो भौमः प्रचोदयात्",
+          "en": "Om Veeradhawajaya Vidmahe Vighnahastaya Dheemahi Tanno Bhaumah Prachodayat"
         }
       ]
     },
@@ -888,6 +2693,45 @@
       "category": "navagraha",
       "primaryMantra": "Om Bram Breem Braum Sah Budhaya Namaha",
       "devanagariMantra": "ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः",
+      "phrases": [
+        "bram breem braum sah budhaya",
+        "om bum budhaya",
+        "bum budhaya namaha",
+        "om budhaya namaha",
+        "budhaya namah",
+        "बुधाय नमः",
+        "ॐ बुं बुधाय नमः"
+      ],
+      "keywords": [
+        {
+          "word": "budhaya",
+          "weight": 14
+        },
+        {
+          "word": "budhay",
+          "weight": 13
+        },
+        {
+          "word": "budha",
+          "weight": 11
+        },
+        {
+          "word": "budh",
+          "weight": 10
+        },
+        {
+          "word": "saumya",
+          "weight": 10
+        },
+        {
+          "word": "बुध",
+          "weight": 12
+        },
+        {
+          "word": "बुधाय",
+          "weight": 14
+        }
+      ],
       "images": [
         {
           "file": "budha_wiki_1.jpg",
@@ -899,17 +2743,26 @@
         {
           "tabLabel": "Stotram",
           "title": "Budha Navagraha Stotram",
-          "nativeTitle": "बुध नवग्रह स्तोत्रम्"
+          "nativeTitle": "बुध नवग्रह स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "प्रियङ्गुकलिकाश्यामं रूपेणाप्रतिमं बुधम्।\nसौम्यं सौम्यगुणोपेतं तं बुधं प्रणमाम्यहम्॥\n\nॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः॥\nॐ बुं बुधाय नमः॥",
+          "en": "Priyangu Kalika Shyamam\nRupenapratimam Budham\nSaumyam Saumya Gunopetam\nTam Budham Pranamamyaham\n\nOm Bram Breem Braum Sah Budhaya Namaha\nOm Bum Budhaya Namaha"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Budha Dev (Mercury) · Beej Mantra",
-          "nativeTitle": "बुध देव · Beej Mantra"
+          "nativeTitle": "बुध देव · Beej Mantra",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ ब्रां ब्रीं ब्रौं सः बुधाय नमः\n\nॐ बुं बुधाय नमः",
+          "en": "Om Bram Breem Braum Sah Budhaya Namaha\n\nOm Bum Budhaya Namaha"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Budha Dev (Mercury) · Gayatri",
-          "nativeTitle": "बुध देव · Gayatri"
+          "nativeTitle": "बुध देव · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ गजध्वजाय विद्महे सुखहस्ताय धीमहि तन्नो बुधः प्रचोदयात्",
+          "en": "Om Gajadhwajaya Vidmahe Sukhahastaya Dheemahi Tanno Budhah Prachodayat"
         }
       ]
     },
@@ -920,6 +2773,122 @@
       "category": "navagraha",
       "primaryMantra": "Om Gram Greem Graum Sah Gurave Namaha",
       "devanagariMantra": "ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः",
+      "phrases": [
+        "gram greem graum sah gurave",
+        "om gram greem graum",
+        "om brim brihaspataye",
+        "brim brihaspataye namaha",
+        "om brihaspataye namaha",
+        "om brihaspati",
+        "om gurave namaha",
+        "om guruve namaha",
+        "om gum guruve namah",
+        "om gum gurave namah",
+        "gum guruve",
+        "gum gurave",
+        "om gumbhavaena maha",
+        "gumbhavaena",
+        "gumbhavae",
+        "gumbhav",
+        "gurave namah",
+        "guruve namah",
+        "gurur brahma gurur vishnuh",
+        "akhanda mandalakaram",
+        "devanam cha rishinam cha",
+        "om jai brihaspati deva",
+        "om jai guru deva",
+        "jai guru dev",
+        "guru dev",
+        "deva guru",
+        "गुरुवे नमः",
+        "गुरवे नमः",
+        "बृहस्पतये नमः",
+        "ॐ बृं बृहस्पतये नमः",
+        "ॐ गुं गुरुवे नमः",
+        "गुरुर्ब्रह्मा गुरुर्विष्णुः"
+      ],
+      "keywords": [
+        {
+          "word": "brihaspati",
+          "weight": 14
+        },
+        {
+          "word": "brihaspataye",
+          "weight": 14
+        },
+        {
+          "word": "brihaspatye",
+          "weight": 14
+        },
+        {
+          "word": "brhaspati",
+          "weight": 14
+        },
+        {
+          "word": "bruhaspati",
+          "weight": 14
+        },
+        {
+          "word": "gurave",
+          "weight": 13
+        },
+        {
+          "word": "guruve",
+          "weight": 13
+        },
+        {
+          "word": "gurav",
+          "weight": 12
+        },
+        {
+          "word": "gumbhavaena",
+          "weight": 15
+        },
+        {
+          "word": "gumbhavae",
+          "weight": 14
+        },
+        {
+          "word": "devaguru",
+          "weight": 13
+        },
+        {
+          "word": "gurudev",
+          "weight": 10
+        },
+        {
+          "word": "gurur",
+          "weight": 12
+        },
+        {
+          "word": "guru",
+          "weight": 9
+        },
+        {
+          "word": "jupiter",
+          "weight": 11
+        },
+        {
+          "word": "brim",
+          "weight": 8
+        },
+        {
+          "word": "बृहस्पति",
+          "weight": 13
+        },
+        {
+          "word": "बृहस्पतये",
+          "weight": 14
+        },
+        {
+          "word": "गुरवे",
+          "weight": 13
+        },
+        {
+          "word": "गुरु",
+          "weight": 10
+        }
+      ],
       "images": [
         {
           "file": "brihaspati_wiki_1.jpg",
@@ -931,17 +2900,26 @@
         {
           "tabLabel": "Guru Stotram",
           "title": "Guru Stotram (Guru Vandana)",
-          "nativeTitle": "श्री गुरु स्तोत्रम्"
+          "nativeTitle": "श्री गुरु स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. गुरुर्ब्रह्मा गुरुर्विष्णुः\nगुरुर्देवो महेश्वरः।\nगुरुः साक्षात्परं ब्रह्म\nतस्मै श्रीगुरवे नमः॥\n\n२. अखण्डमण्डलाकारं\nव्याप्तं येन चराचरम्।\nतत्पदं दर्शितं येन\nतस्मै श्रीगुरवे नमः॥\n\n३. अज्ञानतिमिरान्धस्य\nज्ञानाञ्जनशलाकया।\nचक्षुरुन्मीलितं येन\nतस्मै श्रीगुरवे नमः॥\n\n४. देवानां च ऋषीणां च\nगुरुं काञ्चनसन्निभम्।\nबुद्धिभूतं त्रिलोकेशं\nतं नमामि बृहस्पतिम्॥",
+          "en": "1. Gurur Brahma Gurur Vishnuh\nGurur Devo Maheshvarah\nGuru Sakshat Para Brahma\nTasmai Shri Gurave Namah\n\n2. Akhanda Mandalakaram\nVyaptam Yena Characharam\nTatpadam Darshitam Yena\nTasmai Shri Gurave Namah\n\n3. Ajnana Timirandhasya\nJnananjana Shalakaya\nChakshur Unmilitam Yena\nTasmai Shri Gurave Namah\n\n4. Devanam Cha Rishinam Cha\nGurum Kanchan Sannibham\nBuddhi Bhutam Trilokesham\nTam Namami Brihaspatim"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Guru Beej Mantra",
-          "nativeTitle": "गुरु बीज मंत्र"
+          "nativeTitle": "गुरु बीज मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ ग्रां ग्रीं ग्रौं सः गुरवे नमः॥\nॐ गुं गुरुवे नमः॥\nॐ बृं बृहस्पतये नमः॥",
+          "en": "Om Gram Greem Graum Sah Gurave Namaha\nOm Gum Guruve Namaha\nOm Brim Brihaspataye Namaha"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Guru Gayatri Mantra",
-          "nativeTitle": "गुरु गायत्री मंत्र"
+          "nativeTitle": "गुरु गायत्री मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ वृषभध्वजाय विद्महे\nकृणिहस्ताय धीमहि।\nतन्नो गुरुः प्रचोदयात्॥",
+          "en": "Om Vrishabhadwajaya Vidmahe\nKrunihastaya Dheemahi\nTanno Guruh Prachodayat"
         }
       ]
     },
@@ -952,6 +2930,45 @@
       "category": "navagraha",
       "primaryMantra": "Om Dram Dreem Draum Sah Shukraya Namaha",
       "devanagariMantra": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः",
+      "phrases": [
+        "dram dreem draum sah shukraya",
+        "om shum shukraya",
+        "shum shukraya namaha",
+        "om shukraya namaha",
+        "shukraya namah",
+        "शुक्राय नमः",
+        "ॐ शुं शुक्राय नमः"
+      ],
+      "keywords": [
+        {
+          "word": "shukraya",
+          "weight": 14
+        },
+        {
+          "word": "shukray",
+          "weight": 13
+        },
+        {
+          "word": "shukra",
+          "weight": 12
+        },
+        {
+          "word": "shukracharya",
+          "weight": 13
+        },
+        {
+          "word": "bhargava",
+          "weight": 10
+        },
+        {
+          "word": "शुक्र",
+          "weight": 12
+        },
+        {
+          "word": "शुक्राय",
+          "weight": 14
+        }
+      ],
       "images": [
         {
           "file": "shukra_wiki_1.jpg",
@@ -963,17 +2980,26 @@
         {
           "tabLabel": "Stotram",
           "title": "Shukra Navagraha Stotram",
-          "nativeTitle": "शुक्र नवग्रह स्तोत्रम्"
+          "nativeTitle": "शुक्र नवग्रह स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "हिमकुन्दमृणालाभं दैत्यानां परमं गुरुम्।\nसर्वशास्त्रप्रवक्तारं भार्गवं प्रणमाम्यहम्॥\n\nॐ द्रां द्रीं द्रौं सः शुक्राय नमः॥\nॐ शुं शुक्राय नमः॥",
+          "en": "Hima Kunda Mrinalabham\nDaityanam Paramam Gurum\nSarva Shastra Pravaktaram\nBhargavam Pranamamyaham\n\nOm Dram Dreem Draum Sah Shukraya Namaha\nOm Shum Shukraya Namaha"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Shukra Dev (Venus) · Beej Mantra",
-          "nativeTitle": "शुक्र देव · Beej Mantra"
+          "nativeTitle": "शुक्र देव · Beej Mantra",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ द्रां द्रीं द्रौं सः शुक्राय नमः\n\nॐ शुं शुक्राय नमः",
+          "en": "Om Dram Dreem Draum Sah Shukraya Namaha\n\nOm Shum Shukraya Namaha"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Shukra Dev (Venus) · Gayatri",
-          "nativeTitle": "शुक्र देव · Gayatri"
+          "nativeTitle": "शुक्र देव · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ अश्वध्वजाय विद्महे धनुर्हस्ताय धीमहि तन्नो शुक्रः प्रचोदयात्",
+          "en": "Om Ashwadhwajaya Vidmahe Dhanurhastaya Dheemahi Tanno Shukrah Prachodayat"
         }
       ]
     },
@@ -984,6 +3010,87 @@
       "category": "navagraha",
       "primaryMantra": "Om Pram Preem Praum Sah Shanaischaraya Namaha",
       "devanagariMantra": "ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः",
+      "phrases": [
+        "om sam shanishcharaya",
+        "sam shanishcharaya namah",
+        "sam shanishcharaya",
+        "om sham shanishcharaya",
+        "sham shanishcharaya namah",
+        "shanishcharaya namah",
+        "sham shanicharaya namaha",
+        "om sham shanaishcharaya",
+        "shani charaya",
+        "pram preem praum sah shanaischaraya",
+        "om shani devaya",
+        "jai shani dev",
+        "शनैश्चराय नमः",
+        "शनिश्चराय नमः",
+        "शं शनैश्चराय नमः",
+        "सं शनैश्चराय नमः",
+        "ॐ शं शनैश्चराय नमः"
+      ],
+      "keywords": [
+        {
+          "word": "shanishcharaya",
+          "weight": 15
+        },
+        {
+          "word": "shanishchara",
+          "weight": 14
+        },
+        {
+          "word": "shanaischaraya",
+          "weight": 15
+        },
+        {
+          "word": "shanaishcharaya",
+          "weight": 15
+        },
+        {
+          "word": "shanicharaya",
+          "weight": 15
+        },
+        {
+          "word": "sanicharaya",
+          "weight": 14
+        },
+        {
+          "word": "shanichar",
+          "weight": 13
+        },
+        {
+          "word": "shanishchar",
+          "weight": 14
+        },
+        {
+          "word": "shanidev",
+          "weight": 13
+        },
+        {
+          "word": "shani",
+          "weight": 12
+        },
+        {
+          "word": "sani",
+          "weight": 11
+        },
+        {
+          "word": "saturn",
+          "weight": 10
+        },
+        {
+          "word": "शनि",
+          "weight": 12
+        },
+        {
+          "word": "शनैश्चराय",
+          "weight": 15
+        },
+        {
+          "word": "शनिश्चराय",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "shani_drive_1.jpg",
@@ -1005,22 +3112,34 @@
         {
           "tabLabel": "Shani Stotram",
           "title": "Dasharatha Shani Stotram",
-          "nativeTitle": "श्री दशरथकृत शनि स्तोत्रम्"
+          "nativeTitle": "श्री दशरथकृत शनि स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. कोणस्थः पिङ्गलो बभ्रुः कृष्णो रौद्रोऽन्तको यमः।\nसौरिः शनैश्चरो मन्दः पिप्पलादेन संस्तुतः॥\n\n२. एतानि दश नामानि प्रातरुत्थाय यः पठेत्।\nशनैश्चरकृता पीडा न कदाचिद्भविष्यति॥\n\n३. नीलाञ्जनसमाभासं रविपुत्रं यमाग्रजम्।\nछायामार्तण्डसम्भूतं तं नमामि शनैश्चरम्॥\n\n४. नमस्ते कोणसंस्थाय पिङ्गलाय नमोऽस्तु ते।\nनमस्ते बभ्रुरूपाय कृष्णाय च नमोऽस्तु ते॥\n\n५. नमस्ते रौद्रदेहाय नमस्ते चान्तकाय च।\nनमस्ते यमसंज्ञाय नमस्ते सौरये विभो॥\n\n६. नमस्ते मन्दसंज्ञाय शनैश्चर नमोऽस्तु ते।\nप्रसादं कुरु देवेश दीनस्य प्रणतस्य च॥",
+          "en": "1. Konastho Pingalo Babhruh Krishno Raudro'ntako Yamah\nSaurih Shanaishcharo Mandah Pippaladena Samstutah\n\n2. Etani Dasha Namani Pratar Utthaya Yah Pathet\nShanaishchara Krita Pida Na Kadachit Bhavishyati\n\n3. Nilanjana Samabhasam Raviputram Yamagrajam\nChhaya Martanda Sambhutam Tam Namami Shanaishcharam\n\n4. Namaste Konasamsthaya Pingalaya Namo'stu Te\nNamaste Babhrurupaya Krishnaya Cha Namo'stu Te\n\n5. Namaste Raudradehaya Namaste Chantakaya Cha\nNamaste Yamasamjnaya Namaste Sauraye Vibho\n\n6. Namaste Mandasamjnaya Shanaishchara Namo'stu Te\nPrasada Kuru Devesha Dinasya Pranatasya Cha"
         },
         {
           "tabLabel": "Aarti",
           "title": "Shri Shani Dev Aarti",
-          "nativeTitle": "श्री शनि देव आरती"
+          "nativeTitle": "श्री शनि देव आरती",
+          "nativeLangLabel": "हिंदी",
+          "native": "जय जय श्री शनि देव भक्तन हितकारी।\nसूर्य पुत्र प्रभु छाया महतारी॥\n\nश्याम अंग वक्र दृष्टि चतुर्भुजा धारी।\nनीलाम्बर धार नाथ गज की असवारी॥\n\nकिरीट मुकुट शीश राजित दीपत है लिलारी।\nमुक्तनि की माल गले शोभित बलिहारी॥\n\nमोदक मिष्ठान पान चढ़त है सुपारी।\nलोहा तिल तेल उड़द महिषी अति प्यारी॥\n\nदेव दनुज ऋषि मुनि सुमिरत नर नारी।\nविश्वनाथ धरत ध्यान शरण है तुम्हारी॥\n\nजय जय श्री शनि देव भक्तन हितकारी।\nसूर्य पुत्र प्रभु छाया महतारी॥",
+          "en": "Jai Jai Shri Shani Dev Bhaktan Hitkari\nSurya Putra Prabhu Chhaya Mahtari\n\nShyam Ang Vakra Drishti Chaturbhuja Dhari\nNilambar Dhar Nath Gaj Ki Asvari\n\nKirit Mukut Shish Rajit Dipat Hai Lilari\nMuktani Ki Mal Gale Shobhit Balihari\n\nModak Mishthan Pan Chadhat Hai Supari\nLoha Til Tel Udad Mahishi Ati Pyari\n\nDev Danuj Rishi Muni Sumirat Nar Nari\nVishvanath Dharat Dhyan Sharan Hai Tumhari\n\nJai Jai Shri Shani Dev Bhaktan Hitkari\nSurya Putra Prabhu Chhaya Mahtari"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Shani Beej Mantra",
-          "nativeTitle": "शनि बीज मंत्र"
+          "nativeTitle": "शनि बीज मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ प्रां प्रीं प्रौं सः शनैश्चराय नमः॥\nॐ शं शनैश्चराय नमः॥",
+          "en": "Om Pram Preem Praum Sah Shanaischaraya Namaha\nOm Sham Shanishcharaya Namaha"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Shani Gayatri Mantra",
-          "nativeTitle": "शनि गायत्री मंत्र"
+          "nativeTitle": "शनि गायत्री मंत्र",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "ॐ काकध्वजाय विद्महे\nखड्गहस्ताय धीमहि।\nतन्नो मन्दः प्रचोदयात्॥",
+          "en": "Om Kakadhwajaya Vidmahe\nKhadgahastaya Dheemahi\nTanno Mandah Prachodayat"
         }
       ]
     },
@@ -1031,6 +3150,91 @@
       "category": "navagraha",
       "primaryMantra": "Om Bhram Bhreem Bhraum Sah Rahave Namaha",
       "devanagariMantra": "ॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+      "phrases": [
+        "om rang rahave",
+        "rang rahave namah",
+        "rang rahave",
+        "om ram rahave",
+        "om rangrave namaham",
+        "om rangrave namah",
+        "rangrave",
+        "rangrahve",
+        "ranrave",
+        "ram rahave namah",
+        "raam rahave",
+        "rahave namah",
+        "rahave namaha",
+        "bhram bhreem bhraum sah rahave",
+        "om rahave namaha",
+        "om rang rah",
+        "om ran rahave",
+        "om raang rahave",
+        "राहवे नमः",
+        "ॐ रां राहवे नमः",
+        "ॐ रं राहवे नमः"
+      ],
+      "keywords": [
+        {
+          "word": "rahave",
+          "weight": 15
+        },
+        {
+          "word": "rahve",
+          "weight": 14
+        },
+        {
+          "word": "rahav",
+          "weight": 14
+        },
+        {
+          "word": "rangrave",
+          "weight": 15
+        },
+        {
+          "word": "rangrahve",
+          "weight": 15
+        },
+        {
+          "word": "ranrave",
+          "weight": 14
+        },
+        {
+          "word": "rangrav",
+          "weight": 14
+        },
+        {
+          "word": "rahu",
+          "weight": 14
+        },
+        {
+          "word": "rahava",
+          "weight": 14
+        },
+        {
+          "word": "rahaway",
+          "weight": 13
+        },
+        {
+          "word": "rahuve",
+          "weight": 14
+        },
+        {
+          "word": "rang",
+          "weight": 8
+        },
+        {
+          "word": "राहु",
+          "weight": 13
+        },
+        {
+          "word": "राहवे",
+          "weight": 15
+        },
+        {
+          "word": "रां",
+          "weight": 9
+        }
+      ],
       "images": [
         {
           "file": "rahu_drive_1.jpg",
@@ -1067,17 +3271,26 @@
         {
           "tabLabel": "Stotram",
           "title": "Rahu Navagraha Stotram",
-          "nativeTitle": "राहु नवग्रह स्तोत्रम्"
+          "nativeTitle": "राहु नवग्रह स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "अर्धकायं महावीर्यं चन्द्रादित्यविमर्दनम्।\nसिंहिकागर्भसम्भूतं तं राहुं प्रणमाम्यहम्॥\n\nॐ भ्रां भ्रीं भ्रौं सः राहवे नमः॥\nॐ रां राहवे नमः॥",
+          "en": "Ardhakayam Mahaviryam\nChandraditya Vimardanam\nSimhika Garbha Sambhutam\nTam Rahum Pranamamyaham\n\nOm Bhram Bhreem Bhraum Sah Rahave Namaha\nOm Rang Rahave Namaha"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Rahu Dev · Beej Mantra",
-          "nativeTitle": "राहु देव · Beej Mantra"
+          "nativeTitle": "राहु देव · Beej Mantra",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ रां राहवे नमः\n\nॐ भ्रां भ्रीं भ्रौं सः राहवे नमः",
+          "en": "Om Rang Rahave Namaha\n\nOm Bhram Bhreem Bhraum Sah Rahave Namaha"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Rahu Dev · Gayatri",
-          "nativeTitle": "राहु देव · Gayatri"
+          "nativeTitle": "राहु देव · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ नागध्वजाय विद्महे पद्महस्ताय धीमहि तन्नो राहुः प्रचोदयात्",
+          "en": "Om Nagadhwajaya Vidmahe Padmahastaya Dheemahi Tanno Rahuh Prachodayat"
         }
       ]
     },
@@ -1088,6 +3301,112 @@
       "category": "navagraha",
       "primaryMantra": "Om Stram Streem Straum Sah Ketave Namaha",
       "devanagariMantra": "ॐ स्त्रां स्त्रीं स्त्रौं सः केतवे नमः",
+      "phrases": [
+        "om kem ketve",
+        "kem ketve namah",
+        "om kem ketave",
+        "kem ketave namah",
+        "omkeemketrenama",
+        "keemketre",
+        "ketrenama",
+        "om keem ketre",
+        "kemketave",
+        "kemketve",
+        "ketve namah",
+        "ketave namah",
+        "om ketve namah",
+        "om ketave namaha",
+        "om ke tu",
+        "ke tu namah",
+        "stram streem straum sah ketave",
+        "sram sreem sraum sah ketave",
+        "om kem",
+        "om cane ket",
+        "om ken ketve",
+        "om k2",
+        "केतवे नमः",
+        "केत्वे नमः",
+        "ॐ कें केतवे नमः",
+        "ॐ कं केतवे नमः"
+      ],
+      "keywords": [
+        {
+          "word": "ketave",
+          "weight": 15
+        },
+        {
+          "word": "ketve",
+          "weight": 15
+        },
+        {
+          "word": "ketva",
+          "weight": 14
+        },
+        {
+          "word": "omkeemketrenama",
+          "weight": 15
+        },
+        {
+          "word": "keemketre",
+          "weight": 15
+        },
+        {
+          "word": "ketre",
+          "weight": 14
+        },
+        {
+          "word": "ketava",
+          "weight": 14
+        },
+        {
+          "word": "ketway",
+          "weight": 14
+        },
+        {
+          "word": "ketu",
+          "weight": 14
+        },
+        {
+          "word": "kettu",
+          "weight": 13
+        },
+        {
+          "word": "keto",
+          "weight": 12
+        },
+        {
+          "word": "kitu",
+          "weight": 12
+        },
+        {
+          "word": "khetu",
+          "weight": 13
+        },
+        {
+          "word": "khetve",
+          "weight": 13
+        },
+        {
+          "word": "kem",
+          "weight": 8
+        },
+        {
+          "word": "केतु",
+          "weight": 13
+        },
+        {
+          "word": "केतवे",
+          "weight": 15
+        },
+        {
+          "word": "केत्वे",
+          "weight": 15
+        },
+        {
+          "word": "कें",
+          "weight": 10
+        }
+      ],
       "images": [
         {
           "file": "ketu_drive_1.jpg",
@@ -1124,17 +3443,26 @@
         {
           "tabLabel": "Stotram",
           "title": "Ketu Navagraha Stotram",
-          "nativeTitle": "केतु नवग्रह स्तोत्रम्"
+          "nativeTitle": "केतु नवग्रह स्तोत्रम्",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "पलाशपुष्पसंकाशं तारकाग्रहमस्तकम्।\nरौद्रं रौद्रात्मकं घोरं तं केतुं प्रणमाम्यहम्॥\n\nॐ स्त्रां स्त्रीं स्त्रौं सः केतवे नमः॥\nॐ कें केतवे नमः॥",
+          "en": "Palasha Pushpa Sankasham\nTarakagraha Mastakam\nRaudram Raudratmakam Ghoram\nTam Ketum Pranamamyaham\n\nOm Stram Streem Straum Sah Ketave Namaha\nOm Kem Ketave Namaha"
         },
         {
           "tabLabel": "Beej Mantra",
           "title": "Ketu Dev · Beej Mantra",
-          "nativeTitle": "केतु देव · Beej Mantra"
+          "nativeTitle": "केतु देव · Beej Mantra",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ कें केतवे नमः\n\nॐ स्त्रां स्त्रीं स्त्रौं सः केतवे नमः",
+          "en": "Om Kem Ketave Namaha\n\nOm Stram Streem Straum Sah Ketave Namaha"
         },
         {
           "tabLabel": "Gayatri",
           "title": "Ketu Dev · Gayatri",
-          "nativeTitle": "केतु देव · Gayatri"
+          "nativeTitle": "केतु देव · Gayatri",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ अश्वध्वजाय विद्महे शूलहस्ताय धीमहि तन्नो केतुः प्रचोदयात्",
+          "en": "Om Ashwadhwajaya Vidmahe Shoolahastaya Dheemahi Tanno Ketuh Prachodayat"
         }
       ]
     },
@@ -1145,6 +3473,52 @@
       "category": "buddhist",
       "primaryMantra": "Om Mani Padme Hum",
       "devanagariMantra": "ॐ मणि पद्मे हूँ",
+      "phrases": [
+        "om mani padme hum",
+        "om mani peme hung",
+        "mani padme hum",
+        "mani peme hung",
+        "namo guan shi yin",
+        "ॐ मणि पद्मे हूँ"
+      ],
+      "keywords": [
+        {
+          "word": "avalokiteshvara",
+          "weight": 13
+        },
+        {
+          "word": "chenrezig",
+          "weight": 13
+        },
+        {
+          "word": "chenresi",
+          "weight": 12
+        },
+        {
+          "word": "mani",
+          "weight": 7
+        },
+        {
+          "word": "padme",
+          "weight": 10
+        },
+        {
+          "word": "peme",
+          "weight": 10
+        },
+        {
+          "word": "guanyin",
+          "weight": 11
+        },
+        {
+          "word": "मणि",
+          "weight": 8
+        },
+        {
+          "word": "पद्मे",
+          "weight": 10
+        }
+      ],
       "images": [
         {
           "file": "avalokiteshvara_wiki_1.jpg",
@@ -1156,7 +3530,10 @@
         {
           "tabLabel": "Heart Mantra",
           "title": "Avalokiteshvara (Chenrezig) · Heart Mantra",
-          "nativeTitle": "अवलोकितेश्वर · Heart Mantra"
+          "nativeTitle": "अवलोकितेश्वर · Heart Mantra",
+          "nativeLangLabel": "བོད་ཡིག / हिंदी",
+          "native": "ॐ मणि पद्मे हूँ",
+          "en": "Om Mani Padme Hum"
         }
       ]
     },
@@ -1167,6 +3544,47 @@
       "category": "buddhist",
       "primaryMantra": "Om Tare Tuttare Ture Soha",
       "devanagariMantra": "ॐ तारे तुत्तारे तुरे स्वाहा",
+      "phrases": [
+        "om tare tuttare ture soha",
+        "om tare tuttare ture svaha",
+        "tare tuttare ture",
+        "green tara",
+        "ॐ तारे तुत्तारे तुरे स्वाहा"
+      ],
+      "keywords": [
+        {
+          "word": "tuttare",
+          "weight": 14
+        },
+        {
+          "word": "tare",
+          "weight": 10
+        },
+        {
+          "word": "ture",
+          "weight": 9
+        },
+        {
+          "word": "syamatara",
+          "weight": 13
+        },
+        {
+          "word": "greentara",
+          "weight": 13
+        },
+        {
+          "word": "tara",
+          "weight": 9
+        },
+        {
+          "word": "तारे",
+          "weight": 11
+        },
+        {
+          "word": "तुत्तारे",
+          "weight": 14
+        }
+      ],
       "images": [
         {
           "file": "green_tara_wiki_1.jpg",
@@ -1178,7 +3596,10 @@
         {
           "tabLabel": "Heart Mantra",
           "title": "Green Tara (Syamatara) · Heart Mantra",
-          "nativeTitle": "हरित तारा · Heart Mantra"
+          "nativeTitle": "हरित तारा · Heart Mantra",
+          "nativeLangLabel": "བོད་ཡིག / हिंदी",
+          "native": "ॐ तारे तुत्तारे तुरे स्वाहा",
+          "en": "Om Tare Tuttare Ture Soha"
         }
       ]
     },
@@ -1189,6 +3610,34 @@
       "category": "buddhist",
       "primaryMantra": "Om Tare Tuttare Ture Mama Ayuh Punya Jnana Pushtim Kuru Soha",
       "devanagariMantra": "ॐ तारे तुत्तारे तुरे मम आयुः पुण्य ज्ञान पुष्टिं कुरु स्वाहा",
+      "phrases": [
+        "mama ayuh punya jnana",
+        "pushtim kuru soha",
+        "white tara",
+        "sita tara"
+      ],
+      "keywords": [
+        {
+          "word": "whitetara",
+          "weight": 14
+        },
+        {
+          "word": "sitatara",
+          "weight": 14
+        },
+        {
+          "word": "ayuh",
+          "weight": 11
+        },
+        {
+          "word": "pushtim",
+          "weight": 12
+        },
+        {
+          "word": "dolkar",
+          "weight": 12
+        }
+      ],
       "images": [
         {
           "file": "white_tara_wiki_1.jpg",
@@ -1200,7 +3649,10 @@
         {
           "tabLabel": "Longevity Mantra",
           "title": "White Tara (Sitatara) · Longevity Mantra",
-          "nativeTitle": "श्वेत तारा · Longevity Mantra"
+          "nativeTitle": "श्वेत तारा · Longevity Mantra",
+          "nativeLangLabel": "བོད་ཡིག / हिंदी",
+          "native": "ॐ तारे तुत्तारे तुरे मम आयुः पुण्य ज्ञान पुष्टिं कुरु स्वाहा",
+          "en": "Om Tare Tuttare Ture Mama Ayuh Punya Jnana Pushtim Kuru Soha"
         }
       ]
     },
@@ -1211,6 +3663,43 @@
       "category": "buddhist",
       "primaryMantra": "Tayata Om Bekandze Bekandze Maha Bekandze Radza Samudgate Soha",
       "devanagariMantra": "तद्यथा ॐ भैषज्ये भैषज्ये महाभैषज्ये राज समुद्गते स्वाहा",
+      "phrases": [
+        "tayata om bekandze",
+        "bekandze bekandze maha bekandze",
+        "radza samudgate soha",
+        "medicine buddha",
+        "bhaisajyaguru"
+      ],
+      "keywords": [
+        {
+          "word": "bekandze",
+          "weight": 14
+        },
+        {
+          "word": "bekanze",
+          "weight": 14
+        },
+        {
+          "word": "bhaisajyaguru",
+          "weight": 14
+        },
+        {
+          "word": "bhaishajye",
+          "weight": 13
+        },
+        {
+          "word": "samudgate",
+          "weight": 12
+        },
+        {
+          "word": "tayata",
+          "weight": 9
+        },
+        {
+          "word": "menla",
+          "weight": 11
+        }
+      ],
       "images": [
         {
           "file": "medicine_buddha_wiki_1.jpg",
@@ -1222,7 +3711,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Medicine Buddha (Bhaisajyaguru) Mantra",
-          "nativeTitle": "भैषज्यगुरु · སྨན་བླ"
+          "nativeTitle": "भैषज्यगुरु · སྨན་བླ",
+          "nativeLangLabel": "བོད་ཡིག / हिंदी",
+          "native": "तद्यथा ॐ भैषज्ये भैषज्ये महाभैषज्ये राज समुद्गते स्वाहा",
+          "en": "Tayata Om Bekandze Bekandze Maha Bekandze Radza Samudgate Soha"
         }
       ]
     },
@@ -1233,6 +3725,39 @@
       "category": "buddhist",
       "primaryMantra": "Om A Ra Pa Ca Na Dhih",
       "devanagariMantra": "ॐ अ र प च न धीः",
+      "phrases": [
+        "om a ra pa ca na dhih",
+        "om ah ra pa tsa na dhih",
+        "arapachana",
+        "arapacana",
+        "om arapacana dhi"
+      ],
+      "keywords": [
+        {
+          "word": "manjushri",
+          "weight": 14
+        },
+        {
+          "word": "manjusri",
+          "weight": 14
+        },
+        {
+          "word": "arapachana",
+          "weight": 13
+        },
+        {
+          "word": "arapacana",
+          "weight": 13
+        },
+        {
+          "word": "jampel",
+          "weight": 11
+        },
+        {
+          "word": "dhih",
+          "weight": 9
+        }
+      ],
       "images": [
         {
           "file": "manjushri_wiki_1.jpg",
@@ -1244,7 +3769,10 @@
         {
           "tabLabel": "Wisdom Mantra",
           "title": "Manjushri (Wisdom Bodhisattva) · Wisdom Mantra",
-          "nativeTitle": "मञ्जुश्री · Wisdom Mantra"
+          "nativeTitle": "मञ्जुश्री · Wisdom Mantra",
+          "nativeLangLabel": "བོད་ཡིག / हिंदी",
+          "native": "ॐ अ र प च न धीः",
+          "en": "Om A Ra Pa Ca Na Dhih"
         }
       ]
     },
@@ -1255,6 +3783,34 @@
       "category": "buddhist",
       "primaryMantra": "Om Ah Hum Vajra Guru Padma Siddhi Hum",
       "devanagariMantra": "ॐ आः हूँ वज्र गुरु पद्म सिद्धि हूँ",
+      "phrases": [
+        "vajra guru padma siddhi hum",
+        "om ah hum vajra guru",
+        "benza guru pema siddhi hung",
+        "guru rinpoche"
+      ],
+      "keywords": [
+        {
+          "word": "padmasambhava",
+          "weight": 14
+        },
+        {
+          "word": "rinpoche",
+          "weight": 12
+        },
+        {
+          "word": "vajraguru",
+          "weight": 13
+        },
+        {
+          "word": "pema",
+          "weight": 9
+        },
+        {
+          "word": "siddhi",
+          "weight": 7
+        }
+      ],
       "images": [
         {
           "file": "padmasambhava_wiki_1.jpg",
@@ -1266,7 +3822,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Padmasambhava (Guru Rinpoche) Mantra",
-          "nativeTitle": "पद्मसम्भव · གུ་རུ་རིན་པོ་ཆེ"
+          "nativeTitle": "पद्मसम्भव · གུ་རུ་རིན་པོ་ཆེ",
+          "nativeLangLabel": "བོད་ཡིག / हिंदी",
+          "native": "ॐ आः हूँ वज्र गुरु पद्म सिद्धि हूँ",
+          "en": "Om Ah Hum Vajra Guru Padma Siddhi Hum"
         }
       ]
     },
@@ -1277,6 +3836,47 @@
       "category": "buddhist",
       "primaryMantra": "Om Muni Muni Maha Muniye Soha",
       "devanagariMantra": "ॐ मुनि मुनि महामुनये स्वाहा",
+      "phrases": [
+        "om muni muni maha muniye soha",
+        "buddham sharanam gacchami",
+        "namo tassa bhagavato",
+        "dhammam sharanam gacchami",
+        "sangham sharanam gacchami"
+      ],
+      "keywords": [
+        {
+          "word": "shakyamuni",
+          "weight": 14
+        },
+        {
+          "word": "muniye",
+          "weight": 12
+        },
+        {
+          "word": "muni",
+          "weight": 9
+        },
+        {
+          "word": "buddham",
+          "weight": 12
+        },
+        {
+          "word": "buddha",
+          "weight": 10
+        },
+        {
+          "word": "gautama",
+          "weight": 11
+        },
+        {
+          "word": "tathagata",
+          "weight": 11
+        },
+        {
+          "word": "बुद्धं",
+          "weight": 12
+        }
+      ],
       "images": [
         {
           "file": "shakyamuni_wiki_1.jpg",
@@ -1288,12 +3888,18 @@
         {
           "tabLabel": "Heart Mantra",
           "title": "Shakyamuni Buddha · Heart Mantra",
-          "nativeTitle": "शाक्यमुनि बुद्ध · Heart Mantra"
+          "nativeTitle": "शाक्यमुनि बुद्ध · Heart Mantra",
+          "nativeLangLabel": "བོད་ཡིག / हिंदी",
+          "native": "ॐ मुनि मुनि महामुनये स्वाहा",
+          "en": "Om Muni Muni Maha Muniye Soha"
         },
         {
           "tabLabel": "Three Refuges",
           "title": "Shakyamuni Buddha · Three Refuges",
-          "nativeTitle": "शाक्यमुनि बुद्ध · Three Refuges"
+          "nativeTitle": "शाक्यमुनि बुद्ध · Three Refuges",
+          "nativeLangLabel": "བོད་ཡིག / हिंदी",
+          "native": "बुद्धं शरणं गच्छामि",
+          "en": "Buddham Sharanam Gacchami Dhammam Sharanam Gacchami Sangham Sharanam Gacchami"
         }
       ]
     },
@@ -1304,6 +3910,38 @@
       "category": "buddhist",
       "primaryMantra": "Om Ami Dewa Hrih",
       "devanagariMantra": "ॐ अमि देवा ह्रीः",
+      "phrases": [
+        "om ami dewa hrih",
+        "namo amitabha",
+        "namo amituofo",
+        "namu amida butsu"
+      ],
+      "keywords": [
+        {
+          "word": "amitabha",
+          "weight": 14
+        },
+        {
+          "word": "amituofo",
+          "weight": 14
+        },
+        {
+          "word": "amida",
+          "weight": 12
+        },
+        {
+          "word": "dewa",
+          "weight": 10
+        },
+        {
+          "word": "hrih",
+          "weight": 8
+        },
+        {
+          "word": "opame",
+          "weight": 11
+        }
+      ],
       "images": [
         {
           "file": "amitabha_wiki_1.jpg",
@@ -1315,12 +3953,18 @@
         {
           "tabLabel": "Heart Mantra",
           "title": "Amitabha Buddha · Heart Mantra",
-          "nativeTitle": "अमिताभ बुद्ध · Heart Mantra"
+          "nativeTitle": "अमिताभ बुद्ध · Heart Mantra",
+          "nativeLangLabel": "བོད་ཡིག / हिंदी",
+          "native": "ॐ अमि देवा ह्रीः",
+          "en": "Om Ami Dewa Hrih"
         },
         {
           "tabLabel": "Pure Land",
           "title": "Amitabha Buddha · Pure Land",
-          "nativeTitle": "अमिताभ बुद्ध · Pure Land"
+          "nativeTitle": "अमिताभ बुद्ध · Pure Land",
+          "nativeLangLabel": "བོད་ཡིག / हिंदी",
+          "native": "Namo Amitabha Buddha",
+          "en": "Namo Amitabha Buddha"
         }
       ]
     },
@@ -1331,6 +3975,134 @@
       "category": "sikh",
       "primaryMantra": "Ik Onkar Satnam Karta Purakh",
       "devanagariMantra": "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ · वाहेगुरु",
+      "phrases": [
+        "ik onkar satnam",
+        "ek onkar satnam",
+        "ek omkar satnam",
+        "ik omkar satnam",
+        "ek omkar",
+        "ik omkar",
+        "wahe guru",
+        "satnam shri waheguru",
+        "satnam waheguru",
+        "waheguru waheguru",
+        "waheguru ji ka khalsa",
+        "waheguru ji ki fateh",
+        "aad sach jugad sach",
+        "nanak hosi bhi sach",
+        "sukhmani sukh amrit",
+        "simrau simar simar sukh pavau",
+        "hamri karo haath dai racha",
+        "anand bhaya meri maye",
+        "kirtan sohila",
+        "japji sahib",
+        "rehras sahib",
+        "chaupai sahib",
+        "sukhmani sahib",
+        "anand sahib",
+        "ੴ",
+        "वाहेगुरु",
+        "सतनाम वाहेगुरु",
+        "एक ओंकार"
+      ],
+      "keywords": [
+        {
+          "word": "waheguru",
+          "weight": 15
+        },
+        {
+          "word": "vaheguru",
+          "weight": 15
+        },
+        {
+          "word": "satnam",
+          "weight": 14
+        },
+        {
+          "word": "onkar",
+          "weight": 14
+        },
+        {
+          "word": "omkar",
+          "weight": 13
+        },
+        {
+          "word": "oankar",
+          "weight": 14
+        },
+        {
+          "word": "ekonkar",
+          "weight": 14
+        },
+        {
+          "word": "ekomkar",
+          "weight": 14
+        },
+        {
+          "word": "nibhau",
+          "weight": 13
+        },
+        {
+          "word": "ikonkar",
+          "weight": 14
+        },
+        {
+          "word": "karta",
+          "weight": 7
+        },
+        {
+          "word": "nirbhau",
+          "weight": 14
+        },
+        {
+          "word": "nirvair",
+          "weight": 14
+        },
+        {
+          "word": "saibhang",
+          "weight": 14
+        },
+        {
+          "word": "khalsa",
+          "weight": 12
+        },
+        {
+          "word": "fateh",
+          "weight": 10
+        },
+        {
+          "word": "sukhmani",
+          "weight": 14
+        },
+        {
+          "word": "japji",
+          "weight": 14
+        },
+        {
+          "word": "chaupai",
+          "weight": 12
+        },
+        {
+          "word": "rehras",
+          "weight": 14
+        },
+        {
+          "word": "sohila",
+          "weight": 13
+        },
+        {
+          "word": "ਵਾਹਿਗੁਰੂ",
+          "weight": 15
+        },
+        {
+          "word": "ਸਤਿਨਾਮ",
+          "weight": 14
+        },
+        {
+          "word": "वाहेगुरु",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "waheguru_wiki_1.jpg",
@@ -1342,7 +4114,10 @@
         {
           "tabLabel": "Mool Mantar",
           "title": "Mool Mantar",
-          "nativeTitle": "ਮੂਲ ਮੰਤਰ"
+          "nativeTitle": "ਮੂਲ ਮੰਤਰ",
+          "nativeLangLabel": "ਪੰਜਾਬੀ",
+          "native": "ੴ ਸਤਿ ਨਾਮੁ\nਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ\nਅਕਾਲ ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ\nਗੁਰ ਪ੍ਰਸਾਦਿ ॥\n\n॥ ਜਪੁ ॥\nਆਦਿ ਸਚੁ ਜੁਗਾਦਿ ਸਚੁ ॥\nਹੈ ਭੀ ਸਚੁ ਨਾਨਕ ਹੋਸੀ ਭੀ ਸਚੁ ॥",
+          "en": "Ik Onkar Satnam\nKarta Purakh Nirbhau Nirvair\nAkal Murat Ajuni Saibhang\nGur Prasad\n\nJap:\nAad Sach Jugad Sach\nHai Bhi Sach Nanak Hosi Bhi Sach"
         }
       ]
     },
@@ -1353,6 +4128,48 @@
       "category": "sikh",
       "primaryMantra": "Dhan Guru Nanak · Satguru Nanak Pargatya",
       "devanagariMantra": "ਧੰਨ ਗੁਰੂ ਨਾਨਕ · धन गुरु नानक",
+      "phrases": [
+        "dhan guru nanak",
+        "satguru nanak pargatya",
+        "miti dhundh jag chanan hoa",
+        "nanak naam jahaj hai",
+        "pavan guru pani pita",
+        "mata dharat mahat",
+        "tera tera",
+        "jai guru nanak",
+        "धन गुरु नानक",
+        "ਗੁਰੂ ਨਾਨਕ"
+      ],
+      "keywords": [
+        {
+          "word": "nanak",
+          "weight": 15
+        },
+        {
+          "word": "pargatya",
+          "weight": 14
+        },
+        {
+          "word": "dhundh",
+          "weight": 12
+        },
+        {
+          "word": "jahaj",
+          "weight": 10
+        },
+        {
+          "word": "kartarpur",
+          "weight": 11
+        },
+        {
+          "word": "ਨਾਨਕ",
+          "weight": 15
+        },
+        {
+          "word": "नानक",
+          "weight": 14
+        }
+      ],
       "images": [
         {
           "file": "guru_nanak_wiki_1.jpg",
@@ -1364,7 +4181,10 @@
         {
           "tabLabel": "Pavan Guru",
           "title": "Slok — Pavan Guru Pani Pita",
-          "nativeTitle": "ਸਲੋਕੁ — ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ"
+          "nativeTitle": "ਸਲੋਕੁ — ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ",
+          "nativeLangLabel": "ਪੰਜਾਬੀ",
+          "native": "ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ ਮਾਤਾ ਧਰਤਿ ਮਹਤੁ ॥\nਦਿਵਸੁ ਰਾਤਿ ਦੁਇ ਦਾਈ ਦਾਇਆ ਖੇਲੈ ਸਗਲ ਜਗਤੁ ॥\nਚੰਗਿਆਈਆ ਬੁਰਿਆਈਆ ਵਾਚੈ ਧਰਮੁ ਹਦੂਰਿ ॥\nਕਰਮੀ ਆਪੋ ਆਪਣੀ ਕੇ ਨੇੜੈ ਕੇ ਦੂਰਿ ॥\nਜਿਨੀ ਨਾਮੁ ਧਿਆਇਆ ਗਏ ਮਸਕਤਿ ਘਾਲਿ ॥\nਨਾਨਕ ਤੇ ਮੁਖ ਉਜਲੇ ਕੇਤੀ ਛੁਟੀ ਨਾਲਿ ॥",
+          "en": "Pavan Guru Pani Pita Mata Dharat Mahat\nDivas Raat Doi Daya Daya Khelai Sagal Jagat\nChangiaiyan Buriaiyan Vachai Dharam Hadur\nKarmi Aapo Aapni Ke Nede Ke Door\nJini Naam Dhiaia Gaye Masakat Ghal\nNanak Te Mukh Ujle Keti Chhuti Nal"
         }
       ]
     },
@@ -1375,6 +4195,71 @@
       "category": "sikh",
       "primaryMantra": "Deh Shiva Bar Mohe Ehai · Bole So Nihal",
       "devanagariMantra": "ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ · ਬੋਲੇ ਸੋ ਨਿਹਾਲ",
+      "phrases": [
+        "deh shiva bar mohe ehai",
+        "shubh karman te kabhu na taron",
+        "bole so nihal",
+        "sat sri akal",
+        "sat shri akal",
+        "pritham bhagauti simar kai",
+        "chandi di var",
+        "jaap sahib",
+        "chakkar chihan ar baran jat",
+        "tav prasad savaiye",
+        "sravag sudh samuh sidhan",
+        "mitar pyare nu",
+        "haal mureedan da kehna",
+        "guru gobind singh",
+        "बोले सो निहाल",
+        "सत श्री अकाल",
+        "ਦੇਹ ਸਿਵਾ"
+      ],
+      "keywords": [
+        {
+          "word": "gobind",
+          "weight": 14
+        },
+        {
+          "word": "nihal",
+          "weight": 14
+        },
+        {
+          "word": "akal",
+          "weight": 11
+        },
+        {
+          "word": "bhagauti",
+          "weight": 14
+        },
+        {
+          "word": "chandi",
+          "weight": 10
+        },
+        {
+          "word": "savaiye",
+          "weight": 14
+        },
+        {
+          "word": "mureedan",
+          "weight": 13
+        },
+        {
+          "word": "taron",
+          "weight": 10
+        },
+        {
+          "word": "shiva bar",
+          "weight": 13
+        },
+        {
+          "word": "ਗੋਬਿੰਦ",
+          "weight": 15
+        },
+        {
+          "word": "गोबिंद",
+          "weight": 14
+        }
+      ],
       "images": [
         {
           "file": "guru_gobind_singh_wiki_1.jpg",
@@ -1386,7 +4271,10 @@
         {
           "tabLabel": "Deh Shiva",
           "title": "Deh Shiva Bar Mohe Ehai",
-          "nativeTitle": "ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ"
+          "nativeTitle": "ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ",
+          "nativeLangLabel": "ਪੰਜਾਬੀ",
+          "native": "ਦੇਹ ਸਿਵਾ ਬਰੁ ਮੋਹਿ ਇਹੈ\nਸੁਭ ਕਰਮਨ ਤੇ ਕਬਹੂੰ ਨ ਟਰੋਂ ॥\nਨ ਡਰੋਂ ਅਰਿ ਸੋ ਜਬ ਜਾਇ ਲਰੋਂ\nਨਿਸਚੈ ਕਰਿ ਅਪਨੀ ਜੀਤ ਕਰੋਂ ॥\n\nਅਰੁ ਸਿਖ ਹੋ ਆਪਨੇ ਹੀ ਮਨ ਕੌ\nਇਹ ਲਾਲਚ ਹਉ ਗੁਨ ਤਉ ਉਚਰੋਂ ॥\nਜਬ ਆਵ ਕੀ ਅਉਧ ਨਿਧਾਨ ਬਨੈ\nਅਤਿ ਹੀ ਰਨ ਮੈ ਤਬ ਜੂਝ ਮਰੋਂ ॥\n\nਬੋਲੇ ਸੋ ਨਿਹਾਲ — ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ॥",
+          "en": "Deh Shiva Bar Mohe Ehai\nShubh Karman Te Kabhu Na Taron\nNa Daron Ar So Jab Jae Laron\nNishchai Kar Apni Jeet Karon\n\nAr Sikh Ho Apne Hi Man Kau\nEh Lalach Hau Gun Tau Ucharon\nJab Aav Ki Audh Nidhan Banai\nAt Hi Ran Mein Tab Jujh Maron\n\nBole So Nihal — Sat Sri Akal"
         }
       ]
     },
@@ -1397,6 +4285,63 @@
       "category": "saints",
       "primaryMantra": "Strength is Life · Uttishthat Jagrata",
       "devanagariMantra": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत",
+      "phrases": [
+        "swami vivekananda",
+        "vivekananda",
+        "vivekanand",
+        "uttishthat jagrata",
+        "arise awake",
+        "karma yoga",
+        "inner strength",
+        "fearless",
+        "narendranath"
+      ],
+      "keywords": [
+        {
+          "word": "vivekananda",
+          "weight": 15
+        },
+        {
+          "word": "vivekanand",
+          "weight": 15
+        },
+        {
+          "word": "uttishthat",
+          "weight": 14
+        },
+        {
+          "word": "jagrata",
+          "weight": 12
+        },
+        {
+          "word": "swamiji",
+          "weight": 9
+        },
+        {
+          "word": "karmayoga",
+          "weight": 12
+        },
+        {
+          "word": "strength",
+          "weight": 9
+        },
+        {
+          "word": "fearlessness",
+          "weight": 11
+        },
+        {
+          "word": "courage",
+          "weight": 9
+        },
+        {
+          "word": "विवेकानन्द",
+          "weight": 15
+        },
+        {
+          "word": "विवेकानंद",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "vivekananda_wiki_1.jpg",
@@ -1408,7 +4353,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Swami Vivekananda Mantra",
-          "nativeTitle": "स्वामी विवेकानन्द"
+          "nativeTitle": "स्वामी विवेकानन्द",
+          "nativeLangLabel": "हिंदी",
+          "native": "उत्तिष्ठत जाग्रत प्राप्य वरान्निबोधत",
+          "en": "Strength is Life · Uttishthat Jagrata"
         }
       ]
     },
@@ -1419,6 +4367,52 @@
       "category": "saints",
       "primaryMantra": "Aum Guru · Kriya Inner Light",
       "devanagariMantra": "ॐ गुरु · अन्तर्ज्योति ध्यान",
+      "phrases": [
+        "paramahansa yogananda",
+        "yogananda",
+        "yoganand",
+        "kriya yoga",
+        "kriya",
+        "inner light",
+        "ajna chakra",
+        "autobiography of a yogi",
+        "lahiri mahasaya",
+        "yukteswar"
+      ],
+      "keywords": [
+        {
+          "word": "yogananda",
+          "weight": 15
+        },
+        {
+          "word": "yoganand",
+          "weight": 15
+        },
+        {
+          "word": "paramahansa",
+          "weight": 12
+        },
+        {
+          "word": "kriya",
+          "weight": 13
+        },
+        {
+          "word": "lahiri",
+          "weight": 11
+        },
+        {
+          "word": "yukteswar",
+          "weight": 12
+        },
+        {
+          "word": "योगानन्द",
+          "weight": 15
+        },
+        {
+          "word": "योगानंद",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "yogananda_wiki_1.jpg",
@@ -1430,7 +4424,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Paramahansa Yogananda Mantra",
-          "nativeTitle": "परमहंस योगानन्द"
+          "nativeTitle": "परमहंस योगानन्द",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ गुरु",
+          "en": "Aum Guru · Kriya Inner Light"
         }
       ]
     },
@@ -1441,6 +4438,52 @@
       "category": "saints",
       "primaryMantra": "Who Am I? · Arunachala Stillness",
       "devanagariMantra": "कोऽहम् · अरुणाचल शान्ति",
+      "phrases": [
+        "ramana maharshi",
+        "sri ramana",
+        "raman maharshi",
+        "who am i",
+        "koham",
+        "arunachala",
+        "self inquiry",
+        "stillness",
+        "nisargadatta",
+        "advaita silence"
+      ],
+      "keywords": [
+        {
+          "word": "ramana",
+          "weight": 15
+        },
+        {
+          "word": "maharshi",
+          "weight": 13
+        },
+        {
+          "word": "arunachala",
+          "weight": 14
+        },
+        {
+          "word": "koham",
+          "weight": 14
+        },
+        {
+          "word": "stillness",
+          "weight": 10
+        },
+        {
+          "word": "nisargadatta",
+          "weight": 13
+        },
+        {
+          "word": "रमण",
+          "weight": 14
+        },
+        {
+          "word": "महर्षि",
+          "weight": 12
+        }
+      ],
       "images": [
         {
           "file": "ramana_maharshi_wiki_1.jpg",
@@ -1452,7 +4495,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Sri Ramana Maharshi Mantra",
-          "nativeTitle": "श्री रमण महर्षि"
+          "nativeTitle": "श्री रमण महर्षि",
+          "nativeLangLabel": "हिंदी",
+          "native": "कोऽहम्",
+          "en": "Who Am I? · Arunachala Stillness"
         }
       ]
     },
@@ -1463,6 +4509,51 @@
       "category": "saints",
       "primaryMantra": "Ram Ram · Sub Ek",
       "devanagariMantra": "राम राम · सब एक",
+      "phrases": [
+        "neem karoli baba",
+        "neeb karori baba",
+        "neem karoli",
+        "maharajji",
+        "maharaj ji",
+        "kainchi dham",
+        "sub ek",
+        "kambal wale baba",
+        "hanuman grace"
+      ],
+      "keywords": [
+        {
+          "word": "karoli",
+          "weight": 15
+        },
+        {
+          "word": "karori",
+          "weight": 15
+        },
+        {
+          "word": "neem",
+          "weight": 11
+        },
+        {
+          "word": "kainchi",
+          "weight": 14
+        },
+        {
+          "word": "maharajji",
+          "weight": 15
+        },
+        {
+          "word": "blanket",
+          "weight": 10
+        },
+        {
+          "word": "नीम",
+          "weight": 12
+        },
+        {
+          "word": "करोली",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "neem_karoli_baba_wiki_1.jpg",
@@ -1474,7 +4565,10 @@
         {
           "tabLabel": "Ram Ram",
           "title": "Ram Ram — Grace Anchor",
-          "nativeTitle": "नीम करोली बाबा — राम राम"
+          "nativeTitle": "नीम करोली बाबा — राम राम",
+          "nativeLangLabel": "हिंदी",
+          "native": "राम राम\nसब एक",
+          "en": "Ram Ram\nSub Ek"
         }
       ]
     },
@@ -1485,6 +4579,41 @@
       "category": "saints",
       "primaryMantra": "Om · Quiet Surrender & Peace",
       "devanagariMantra": "ॐ · सहज समर्पण और शान्ति",
+      "phrases": [
+        "anandamayi ma",
+        "anandamayi maa",
+        "anandmayi ma",
+        "anandamayi",
+        "quiet peace",
+        "complete surrender",
+        "sarada devi"
+      ],
+      "keywords": [
+        {
+          "word": "anandamayi",
+          "weight": 15
+        },
+        {
+          "word": "anandmayi",
+          "weight": 15
+        },
+        {
+          "word": "surrender",
+          "weight": 10
+        },
+        {
+          "word": "sarada",
+          "weight": 11
+        },
+        {
+          "word": "आनन्दमयी",
+          "weight": 15
+        },
+        {
+          "word": "आनंदमयी",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "anandamayi_ma_wiki_1.jpg",
@@ -1496,7 +4625,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Anandamayi Ma Mantra",
-          "nativeTitle": "श्री आनन्दमयी माँ"
+          "nativeTitle": "श्री आनन्दमयी माँ",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ",
+          "en": "Om · Quiet Surrender & Peace"
         }
       ]
     },
@@ -1507,6 +4639,37 @@
       "category": "saints",
       "primaryMantra": "Om Shri Ramakrishnaya Namaha",
       "devanagariMantra": "ॐ श्री रामकृष्णाय नमः",
+      "phrases": [
+        "ramakrishna paramahansa",
+        "shri ramakrishna",
+        "ramakrishna",
+        "dakshineshwar",
+        "thakur ramakrishna",
+        "joto mot toto poth",
+        "samadhi harmony"
+      ],
+      "keywords": [
+        {
+          "word": "ramakrishna",
+          "weight": 15
+        },
+        {
+          "word": "ramakrishnaya",
+          "weight": 15
+        },
+        {
+          "word": "dakshineshwar",
+          "weight": 14
+        },
+        {
+          "word": "samadhi",
+          "weight": 11
+        },
+        {
+          "word": "रामकृष्ण",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "ramakrishna_wiki_1.jpg",
@@ -1518,7 +4681,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Ramakrishna Paramahansa Mantra",
-          "nativeTitle": "श्री रामकृष्ण परमहंस"
+          "nativeTitle": "श्री रामकृष्ण परमहंस",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ श्री रामकृष्णाय नमः",
+          "en": "Om Shri Ramakrishnaya Namaha"
         }
       ]
     },
@@ -1529,6 +4695,52 @@
       "category": "saints",
       "primaryMantra": "Om Sai Ram · Sabka Malik Ek",
       "devanagariMantra": "ॐ साईं राम · सबका मालिक एक",
+      "phrases": [
+        "om sai ram",
+        "sai ram",
+        "shirdi sai baba",
+        "sai baba",
+        "sabka malik ek",
+        "shraddha saburi",
+        "dhuni",
+        "om sai nathaya namaha",
+        "साईं राम",
+        "शिरडी साईं"
+      ],
+      "keywords": [
+        {
+          "word": "sai",
+          "weight": 13
+        },
+        {
+          "word": "shirdi",
+          "weight": 14
+        },
+        {
+          "word": "dhuni",
+          "weight": 13
+        },
+        {
+          "word": "saburi",
+          "weight": 14
+        },
+        {
+          "word": "shraddha",
+          "weight": 11
+        },
+        {
+          "word": "sainath",
+          "weight": 14
+        },
+        {
+          "word": "साईं",
+          "weight": 14
+        },
+        {
+          "word": "शिरडी",
+          "weight": 14
+        }
+      ],
       "images": [
         {
           "file": "sai_baba_wiki_1.jpg",
@@ -1540,7 +4752,10 @@
         {
           "tabLabel": "Sai Invocation",
           "title": "Shirdi Sai Invocation",
-          "nativeTitle": "शिरडी साईं प्रार्थना"
+          "nativeTitle": "शिरडी साईं प्रार्थना",
+          "nativeLangLabel": "हिंदी",
+          "native": "ॐ साईं राम\nसबका मालिक एक\nश्रद्धा और सबूरी\n\nॐ साईं नमो नमः\nश्री साईं नमो नमः\nजय जय साईं नमो नमः\nसद्गुरु साईं नमो नमः॥",
+          "en": "Om Sai Ram\nSabka Malik Ek\nShraddha aur Saburi\n\nOm Sai Namo Namah\nShri Sai Namo Namah\nJai Jai Sai Namo Namah\nSadguru Sai Namo Namah"
         }
       ]
     },
@@ -1551,6 +4766,31 @@
       "category": "saints",
       "primaryMantra": "Shri Ram Jai Ram Jai Jai Ram",
       "devanagariMantra": "श्री राम जय राम जय जय राम",
+      "phrases": [
+        "goswami tulsidas",
+        "tulsidas",
+        "tulsi das",
+        "ramcharitmanas",
+        "tulsidas ji"
+      ],
+      "keywords": [
+        {
+          "word": "tulsidas",
+          "weight": 15
+        },
+        {
+          "word": "ramcharitmanas",
+          "weight": 14
+        },
+        {
+          "word": "goswami",
+          "weight": 11
+        },
+        {
+          "word": "तुलसीदास",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "tulsidas_wiki_1.jpg",
@@ -1562,7 +4802,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Goswami Tulsidas Mantra",
-          "nativeTitle": "गोस्वामी तुलसीदास"
+          "nativeTitle": "गोस्वामी तुलसीदास",
+          "nativeLangLabel": "हिंदी",
+          "native": "श्री राम जय राम जय जय राम",
+          "en": "Shri Ram Jai Ram Jai Jai Ram"
         }
       ]
     },
@@ -1573,6 +4816,39 @@
       "category": "saints",
       "primaryMantra": "Sahaj Samadhi · Direct Truth",
       "devanagariMantra": "सहज समाधि · सत्य भीतर है",
+      "phrases": [
+        "sant kabir",
+        "kabir das",
+        "kabir",
+        "kabir ke dohe",
+        "dohe",
+        "ego release",
+        "direct truth",
+        "ravidas",
+        "raidas"
+      ],
+      "keywords": [
+        {
+          "word": "kabir",
+          "weight": 15
+        },
+        {
+          "word": "dohe",
+          "weight": 12
+        },
+        {
+          "word": "ravidas",
+          "weight": 12
+        },
+        {
+          "word": "raidas",
+          "weight": 12
+        },
+        {
+          "word": "कबीर",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "kabir_wiki_1.jpg",
@@ -1584,7 +4860,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Sant Kabir Das Mantra",
-          "nativeTitle": "सन्त कबीर दास"
+          "nativeTitle": "सन्त कबीर दास",
+          "nativeLangLabel": "हिंदी",
+          "native": "सहज समाधि",
+          "en": "Sahaj Samadhi · Direct Truth"
         }
       ]
     },
@@ -1595,6 +4874,41 @@
       "category": "saints",
       "primaryMantra": "Mere To Giridhar Gopal",
       "devanagariMantra": "मेरे तो गिरिधर गोपाल दूसरा न कोई",
+      "phrases": [
+        "meerabai",
+        "mirabai",
+        "meera bai",
+        "mira bai",
+        "mere to giridhar gopal",
+        "payo ji maine ram ratan dhan payo",
+        "devotional longing"
+      ],
+      "keywords": [
+        {
+          "word": "meerabai",
+          "weight": 15
+        },
+        {
+          "word": "mirabai",
+          "weight": 15
+        },
+        {
+          "word": "meera",
+          "weight": 12
+        },
+        {
+          "word": "mira",
+          "weight": 11
+        },
+        {
+          "word": "मीराबाई",
+          "weight": 15
+        },
+        {
+          "word": "मीरा",
+          "weight": 13
+        }
+      ],
       "images": [
         {
           "file": "meerabai_wiki_1.jpg",
@@ -1606,7 +4920,10 @@
         {
           "tabLabel": "Giridhar Gopal",
           "title": "Mere To Giridhar Gopal",
-          "nativeTitle": "मेरे तो गिरिधर गोपाल"
+          "nativeTitle": "मेरे तो गिरिधर गोपाल",
+          "nativeLangLabel": "हिंदी",
+          "native": "मेरे तो गिरिधर गोपाल, दूसरा न कोई।\nजाके सिर मोर मुकुट, मेरो पति सोई॥\n\nसाधु संग बैठि बैठि, लोक लाज खोई।\nअँसुवन जल सींचि सींचि, प्रेम बेल बोई॥",
+          "en": "Mere To Giridhar Gopal, Doosra Na Koi\nJake Sir Mor Mukut, Mero Pati Soi\n\nSadhu Sang Baithi Baithi, Lok Laj Khoi\nAnsuvan Jal Seench Seench, Prem Bel Boi"
         }
       ]
     },
@@ -1617,6 +4934,47 @@
       "category": "saints",
       "primaryMantra": "Chidananda Rupah Shivoham Shivoham",
       "devanagariMantra": "चिदानन्दरूपः शिवोऽहं शिवोऽहम्",
+      "phrases": [
+        "adi shankaracharya",
+        "shankaracharya",
+        "shankara",
+        "shivoham",
+        "chidananda rupah",
+        "nirvana shatakam",
+        "mano buddhi ahankara",
+        "advaita vedanta",
+        "aham brahmasmi"
+      ],
+      "keywords": [
+        {
+          "word": "shankaracharya",
+          "weight": 15
+        },
+        {
+          "word": "shivoham",
+          "weight": 15
+        },
+        {
+          "word": "chidananda",
+          "weight": 14
+        },
+        {
+          "word": "advaita",
+          "weight": 13
+        },
+        {
+          "word": "brahmasmi",
+          "weight": 14
+        },
+        {
+          "word": "शंकराचार्य",
+          "weight": 15
+        },
+        {
+          "word": "शिवोहम्",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "adi_shankaracharya_wiki_1.jpg",
@@ -1628,7 +4986,10 @@
         {
           "tabLabel": "Nirvana Shatakam",
           "title": "Nirvana Shatakam (Atma Shatakam)",
-          "nativeTitle": "निर्वाण षटकम् (आत्म षटकम्)"
+          "nativeTitle": "निर्वाण षटकम् (आत्म षटकम्)",
+          "nativeLangLabel": "संस्कृत / हिंदी",
+          "native": "१. मनोबुद्ध्यहंकारचित्तानि नाहं\nन च श्रोत्रजिह्वे न च घ्राणनेत्रे।\nन च व्योम भूमिर्न तेजो न वायुः\nचिदानन्दरूपः शिवोऽहं शिवोऽहम्॥\n\n२. न च प्राणसंज्ञो न वै पञ्चवायुः\nन वा सप्तधातुर्न वा पञ्चकोशः।\nन वाक्पाणिपादौ न चोपस्थपायू\nचिदानन्दरूपः शिवोऽहं शिवोऽहम्॥\n\n३. न मे द्वेषरागौ न मे लोभमोहौ\nमदो नैव मे नैव मात्सर्यभावः।\nन धर्मो न चार्थो न कामो न मोक्षः\nचिदानन्दरूपः शिवोऽहं शिवोऽहम्॥\n\n४. न पुण्यं न पापं न सौख्यं न दुःखं\nन मन्त्रो न तीर्थं न वेदा न यज्ञाः।\nअहं भोजनं नैव भोज्यं न भोक्ता\nचिदानन्दरूपः शिवोऽहं शिवोऽहम्॥\n\n५. न मृत्युर्न शङ्का न मे जातिभेदः\nपिता नैव मे नैव माता न जन्म।\nन बन्धुर्न मित्रं गुरुर्नैव शिष्यः\nचिदानन्दरूपः शिवोऽहं शिवोऽहम्॥\n\n६. अहं निर्विकल्पो निराकाररूपो\nविभुत्वाच्च सर्वत्र सर्वेन्द्रियाणाम्।\nन चासङ्गतां नैव मुक्तिर्न मेयः\nचिदानन्दरूपः शिवोऽहं शिवोऽहम्॥",
+          "en": "1. Mano Buddhi Ahankara Chittani Naham\nNa Cha Shrotra Jihve Na Cha Ghrana Netre\nNa Cha Vyoma Bhumir Na Tejo Na Vayuh\nChidananda Rupah Shivoham Shivoham\n\n2. Na Cha Prana Samjno Na Vai Pancha Vayuh\nNa Va Sapta Dhatur Na Va Pancha Koshah\nNa Vak Pani Padau Na Chopastha Payu\nChidananda Rupah Shivoham Shivoham\n\n3. Na Me Dvesha Ragau Na Me Lobha Mohau\nMado Naiva Me Naiva Matsarya Bhavah\nNa Dharmo Na Chartho Na Kamo Na Mokshah\nChidananda Rupah Shivoham Shivoham\n\n4. Na Punyam Na Papam Na Saukhyam Na Duhkham\nNa Mantro Na Tirtham Na Veda Na Yajnah\nAham Bhojanam Naiva Bhojyam Na Bhokta\nChidananda Rupah Shivoham Shivoham\n\n5. Na Mrityur Na Shanka Na Me Jati Bhedah\nPita Naiva Me Naiva Mata Na Janma\nNa Bandhur Na Mitram Gurur Naiva Shishyah\nChidananda Rupah Shivoham Shivoham\n\n6. Aham Nirvikalpo Nirakara Rupo\nVibhutvach Cha Sarvatra Sarvendriyanam\nNa Cha Sanghatam Naiva Muktir Na Meyah\nChidananda Rupah Shivoham Shivoham"
         }
       ]
     },
@@ -1639,6 +5000,70 @@
       "category": "saints",
       "primaryMantra": "Jai Jai Ram Krishna Hari · Vitthal",
       "devanagariMantra": "विठ्ठल विठ्ठल · ज्ञानबा तुकाराम",
+      "phrases": [
+        "sant tukaram",
+        "sant dnyaneshwar",
+        "dnyaneshwar",
+        "jnaneshwar",
+        "tukaram",
+        "vitthal vitthal",
+        "pandharpur",
+        "abhanga",
+        "gyanba tukaram",
+        "varkari",
+        "namdev",
+        "eknath"
+      ],
+      "keywords": [
+        {
+          "word": "tukaram",
+          "weight": 15
+        },
+        {
+          "word": "dnyaneshwar",
+          "weight": 15
+        },
+        {
+          "word": "jnaneshwar",
+          "weight": 15
+        },
+        {
+          "word": "vitthal",
+          "weight": 14
+        },
+        {
+          "word": "pandharpur",
+          "weight": 14
+        },
+        {
+          "word": "abhanga",
+          "weight": 14
+        },
+        {
+          "word": "varkari",
+          "weight": 14
+        },
+        {
+          "word": "namdev",
+          "weight": 12
+        },
+        {
+          "word": "eknath",
+          "weight": 12
+        },
+        {
+          "word": "तुकाराम",
+          "weight": 15
+        },
+        {
+          "word": "ज्ञानेश्वर",
+          "weight": 15
+        },
+        {
+          "word": "विठ्ठल",
+          "weight": 14
+        }
+      ],
       "images": [
         {
           "file": "varkari_saints_wiki_1.jpg",
@@ -1650,7 +5075,10 @@
         {
           "tabLabel": "Mantra",
           "title": "Sant Dnyaneshwar & Tukaram Mantra",
-          "nativeTitle": "सन्त ज्ञानेश्वर एवं तुकाराम"
+          "nativeTitle": "सन्त ज्ञानेश्वर एवं तुकाराम",
+          "nativeLangLabel": "हिंदी",
+          "native": "विठ्ठल विठ्ठल",
+          "en": "Jai Jai Ram Krishna Hari · Vitthal"
         }
       ]
     },
@@ -1661,6 +5089,40 @@
       "category": "saints",
       "primaryMantra": "Om · Kriya & Oneness (Manav Ekta)",
       "devanagariMantra": "ॐ · हम सब एक हैं (मानव एकता)",
+      "phrases": [
+        "sri m",
+        "shri m",
+        "mumtaz ali",
+        "madhukarnath",
+        "satsang foundation",
+        "maheshwarnath babaji",
+        "himalayan master",
+        "walk of hope",
+        "manav ekta",
+        "श्री एम"
+      ],
+      "keywords": [
+        {
+          "word": "madhukarnath",
+          "weight": 15
+        },
+        {
+          "word": "maheshwarnath",
+          "weight": 15
+        },
+        {
+          "word": "mumtaz",
+          "weight": 13
+        },
+        {
+          "word": "satsang",
+          "weight": 12
+        },
+        {
+          "word": "श्री एम",
+          "weight": 15
+        }
+      ],
       "images": [
         {
           "file": "sri_m_wiki_1.jpg",
@@ -1672,7 +5134,10 @@
         {
           "tabLabel": "Quiet Oneness",
           "title": "Sri M — Quiet Oneness Anchor",
-          "nativeTitle": "श्री एम — मानव एकता एवं ध्यान"
+          "nativeTitle": "श्री एम — मानव एकता एवं ध्यान",
+          "nativeLangLabel": "हिंदी",
+          "native": "शांत होकर सीधे बैठें।\nधीमी, कोमल श्वास लें और हर विचार के पीछे की निस्तब्धता को अनुभव करें।\n\nएक ही आकाश के नीचे हम सब एक हैं।\nॐ — सभी प्राणियों को शान्ति मिले॥",
+          "en": "Sit quietly with a straight spine.\nTake a slow, gentle breath inward and feel the stillness behind every thought.\n\nWe are one humanity beneath the same sky.\nOm — Peace to all beings."
         }
       ]
     }
