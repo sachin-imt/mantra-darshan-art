@@ -1,6 +1,6 @@
 {
-  "manifestVersion": 6,
-  "updatedAt": "2027-01-01T23:49:14.546Z",
+  "manifestVersion": 7,
+  "updatedAt": "2027-01-01T23:52:09.340Z",
   "baseUrl": "https://sachin-imt.github.io/mantra-darshan-art",
   "notes": "Primary free GitHub Pages artwork library (zero app update required for new art).",
   "images": {
@@ -33,6 +33,10 @@
       },
       {
         "src": "deities/shiva_2.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/shiva_custom_1798847527348.jpg",
         "sourceUrl": ""
       }
     ],
