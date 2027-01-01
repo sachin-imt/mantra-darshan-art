@@ -1,6 +1,6 @@
 {
-  "manifestVersion": 12,
-  "updatedAt": "2027-01-01T23:55:07.313Z",
+  "manifestVersion": 13,
+  "updatedAt": "2027-01-01T23:55:17.654Z",
   "baseUrl": "https://sachin-imt.github.io/mantra-darshan-art",
   "notes": "Primary free GitHub Pages artwork library (zero app update required for new art).",
   "images": {
@@ -109,6 +109,10 @@
       },
       {
         "src": "deities/kali_custom_1798847705440.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/kali_custom_1798847715962.jpg",
         "sourceUrl": ""
       }
     ],
