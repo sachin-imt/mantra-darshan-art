@@ -1,12 +1,24 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T23:08:02.547Z",
+  "updatedAt": "2027-01-01T23:11:07.380Z",
   "addedDeities": [],
   "updatedDeities": {},
   "deletedDeityIds": [],
   "deletedImageSrcs": {},
   "primaryImageSrcs": {},
-  "addedPrayers": {},
+  "addedPrayers": {
+    "durga": [
+      {
+        "id": "remote_1798845067380",
+        "tabLabel": "Saptashati",
+        "title": "Durga Saptashati",
+        "nativeTitle": "दुर्गा सप्तशती",
+        "nativeLangLabel": "हिंदी",
+        "native": "॥ अथ सप्तश्लोकी दुर्गा ॥\n॥ शिव उवाच ॥\nदेवि त्वं भक्तसुलभेसर्वकार्यविधायिनी।\n\nकलौ हि कार्यसिद्ध्यर्थमुपायंब्रूहि यत्नतः॥\n\n॥ देव्युवाच ॥\nश्रृणु देव प्रवक्ष्यामिकलौ सर्वेष्टसाधनम्।\n\nमया तवैव स्नेहेनाप्यम्बास्तुतिः प्रकाश्यते॥\n\n॥ विनियोगः ॥\nॐ अस्य श्रीदुर्गासप्तश्लोकीस्तोत्रमन्त्रस्यनारायण ऋषिः,\n\nअनुष्टुप् छन्दः,श्रीमहाकालीमहालक्ष्मीमहासरस्वत्यो देवताः,\n\nश्रीदुर्गाप्रीत्यर्थं सप्तश्लोकीदुर्गापाठे विनियोगः।\n\nॐ ज्ञानिनामपि चेतांसिदेवी भगवती हि सा।\n\nबलादाकृष्य मोहायमहामाया प्रयच्छति॥1॥\n\nदुर्गे स्मृताहरसि भीतिमशेषजन्तोः\n\nस्वस्थैः स्मृतामतिमतीव शुभां ददासि।\n\nदारिद्र्यदुःखभयहारिणिका त्वदन्या\n\nसर्वोपकारकरणायसदार्द्रचित्ता॥2॥\n\nसर्वमङ्गलमङ्गल्ये शिवे सर्वार्थसाधिके।\n\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते॥3॥\n\nशरणागतदीनार्तपरित्राणपरायणे।\n\nसर्वस्यार्तिहरे देवि नारायणि नमोऽस्तु ते॥4॥\n\nसर्वस्वरूपे सर्वेशेसर्वशक्तिसमन्विते।\n\nभयेभ्यस्त्राहि नो देवि दुर्गेदेवि नमोऽस्तु ते॥5॥\n\nरोगानशेषानपहंसि तुष्टा रूष्टातु कामान् सकलानभीष्टान्।\n\nत्वामाश्रितानां न विपन्नराणांत्वामाश्रिता ह्याश्रयतां प्रयान्ति॥6॥\n\nसर्वाबाधाप्रशमनंत्रैलोक्यस्याखिलेश्वरि।\n\nएवमेव त्वयाकार्यमस्मद्वैरिविनाशनम्॥7॥\n\n॥ इति श्रीसप्तश्लोकी दुर्गा सम्पूर्णा ॥",
+        "en": "॥ Atha Saptashloki Durga ॥\n॥ Shiva Uvacha ॥\nDevi Tvam BhaktasulabheSarvakaryavidhayini।\n\nKalau Hi KaryasiddhyarthamupayamBruhi Yatnatah॥\n\n॥ Devyuvacha ॥\nShrrinu Deva PravakshyamiKalau Sarveshtasadhanam।\n\nMaya Tavaiva Snehenapyambastutih Prakashyate॥\n\n॥ Viniyogah ॥\nOm Asya ShridurgasaptashlokistotramantrasyaNarayana Rishih,\n\nAnushtup Chhandah,Shrimahakalimahalakshmimahasarasvatyo Devatah,\n\nShridurgaprityartham Saptashlokidurgapathe Viniyogah।\n\nOm Jnaninamapi ChetansiDevi Bhagavati Hi Sa।\n\nBaladakrishya MohayaMahamaya Prayachchhati॥1॥\n\nDurge SmritaHarasi Bhitimasheshajantoh\n\nSvasthaih SmritaMatimativa Shubham Dadasi।\n\nDaridryaduhkhabhayahariniKa Tvadanya\n\nSarvopakarakaranayaSadardrachitta॥2॥\n\nSarvamangalamangalye Shive Sarvarthasadhike।\n\nSharanye Tryambake Gauri Narayani Namoastu Te॥3॥\n\nSharanagatadinartaparitranaparayane।\n\nSarvasyartihare Devi Narayani Namoastu Te॥4॥\n\nSarvasvarupe SarvesheSarvashaktisamanvite।\n\nBhayebhyastrahi No Devi DurgeDevi Namoastu Te॥5॥\n\nRoganasheshanapahansi Tushta RushtaTu Kaman Sakalanabhishtan।\n\nTvamashritanam Na VipannaranamTvamashrita Hyashrayatam Prayanti॥6॥\n\nSarvabadhaprashamanamTrailokyasyakhileshvari।\n\nEvameva TvayaKaryamasmadvairivinashanam॥7॥\n\n॥ Iti Shrisaptashloki Durga Sampurna ॥"
+      }
+    ]
+  },
   "updatedPrayers": {
     "shiva": {
       "Rudrashtakam": {
