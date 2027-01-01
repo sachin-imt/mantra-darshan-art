@@ -517,7 +517,7 @@
       $('pic-grid').innerHTML = active.length
         ? active.map((img, idx) => `
           <div class="img-tile">
-            <img src="${escapeHtml(img.url)}" alt="${escapeHtml(img.file)}" loading="lazy" onerror="this.src='https://sachin-imt.github.io/mantra-darshan/assets/deities/${escapeHtml(img.file)}'" />
+            <img src="${escapeHtml(img.url)}" alt="${escapeHtml(img.file)}" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://sachin-imt.github.io/mantra-darshan/assets/deities/${escapeHtml(img.file)}';}else{this.onerror=null;this.alt='Preview unavailable';this.style.opacity='0.25';}" />
             <div class="img-meta">
               <span class="img-name" title="${escapeHtml(img.file)}">${escapeHtml(img.file)}</span>
               <div class="img-actions">
