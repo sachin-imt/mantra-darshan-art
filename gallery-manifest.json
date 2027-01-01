@@ -1,6 +1,6 @@
 {
-  "manifestVersion": 10,
-  "updatedAt": "2027-01-01T23:54:40.389Z",
+  "manifestVersion": 11,
+  "updatedAt": "2027-01-01T23:54:45.863Z",
   "baseUrl": "https://sachin-imt.github.io/mantra-darshan-art",
   "notes": "Primary free GitHub Pages artwork library (zero app update required for new art).",
   "images": {
@@ -89,6 +89,10 @@
       },
       {
         "src": "deities/lakshmi_custom_1798847678124.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/lakshmi_custom_1798847683721.jpg",
         "sourceUrl": ""
       }
     ],
