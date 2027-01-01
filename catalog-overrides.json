@@ -1,12 +1,15 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T23:41:46.779Z",
+  "updatedAt": "2027-01-01T23:58:38.193Z",
   "addedDeities": [],
   "updatedDeities": {},
   "deletedDeityIds": [],
   "deletedImageSrcs": {
     "rama": [
       "rama_custom_1798846869113.jpg"
+    ],
+    "ganesha": [
+      "ganesha_custom_1798847599325.jpg"
     ]
   },
   "primaryImageSrcs": {},
