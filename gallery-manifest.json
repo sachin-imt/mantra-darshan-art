@@ -1,6 +1,6 @@
 {
-  "manifestVersion": 1,
-  "updatedAt": "2026-12-31T23:56:36.655Z",
+  "manifestVersion": 2,
+  "updatedAt": "2027-01-01T23:41:11.003Z",
   "baseUrl": "https://sachin-imt.github.io/mantra-darshan-art",
   "notes": "Primary free GitHub Pages artwork library (zero app update required for new art).",
   "images": {
@@ -91,6 +91,10 @@
     "rama": [
       {
         "src": "deities/rama_1.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/rama_custom_1798846869113.jpg",
         "sourceUrl": ""
       }
     ],
