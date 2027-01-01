@@ -1,6 +1,6 @@
 {
-  "manifestVersion": 15,
-  "updatedAt": "2027-01-01T23:58:40.287Z",
+  "manifestVersion": 16,
+  "updatedAt": "2027-01-01T23:59:10.036Z",
   "baseUrl": "https://sachin-imt.github.io/mantra-darshan-art",
   "notes": "Primary free GitHub Pages artwork library (zero app update required for new art).",
   "images": {
@@ -47,6 +47,10 @@
       },
       {
         "src": "deities/ganesha_custom_1798847603880.jpg",
+        "sourceUrl": ""
+      },
+      {
+        "src": "deities/ganesha_custom_1798847948289.jpg",
         "sourceUrl": ""
       }
     ],
