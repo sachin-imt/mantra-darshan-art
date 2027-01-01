@@ -6,19 +6,15 @@
   "images": {
     "hanuman": [
       {
+        "src": "deities/hanuman_2.jpg",
+        "sourceUrl": ""
+      },
+      {
         "src": "deities/hanuman_upload_1.jpg",
         "sourceUrl": ""
       },
       {
         "src": "deities/hanuman_drive_2.jpg",
-        "sourceUrl": ""
-      },
-      {
-        "src": "deities/hanuman_drive_1.jpg",
-        "sourceUrl": ""
-      },
-      {
-        "src": "deities/hanuman_2.jpg",
         "sourceUrl": ""
       },
       {
